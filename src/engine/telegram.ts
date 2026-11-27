@@ -21,6 +21,7 @@ interface TgUser {
 interface TelegramWebApp {
   ready?: () => void;
   expand?: () => void;
+  disableVerticalSwipes?: () => void;
   setHeaderColor?: (color: string) => void;
   setBackgroundColor?: (color: string) => void;
   openTelegramLink?: (url: string) => void;
@@ -56,6 +57,7 @@ class TelegramBridge {
     try {
       wa.ready?.();
       wa.expand?.();
+      wa.disableVerticalSwipes?.();
       wa.setHeaderColor?.('#DCDCDC');
       wa.setBackgroundColor?.('#DCDCDC');
     } catch {
@@ -119,9 +121,9 @@ class TelegramBridge {
 
   public async shareText(
     text: string
-  ): Promise<'telegram' | 'share' | 'clipboard' | 'failed'> {
+  ): Promise<'telegram' | 'share' | 'clipboard' | 'canceled' | 'failed'> {
     // 1. Inside Telegram Mini App: open native Telegram share sheet
-    if (this.webApp?.openTelegramLink) {
+    if (this.isTelegram() && this.webApp?.openTelegramLink) {
       try {
         const shareUrl = `https://t.me/share/url?url=${encodeURIComponent(
           window.location.href
@@ -138,8 +140,11 @@ class TelegramBridge {
       try {
         await navigator.share({ text });
         return 'share';
-      } catch {
-        // User canceled or unsupported, fallback to clipboard
+      } catch (err) {
+        if (err instanceof DOMException && err.name === 'AbortError') {
+          return 'canceled';
+        }
+        // Fallback to clipboard if unsupported or blocked
       }
     }
 

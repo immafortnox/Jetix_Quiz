@@ -2,7 +2,8 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#DCDCDC" />
   <title>JETIX: КВИЗ / JETIX QUIZ</title>
   <meta name="description" content="Интерактивная двуязычная викторина по культовым мультсериалам телеканала Jetix: 150 выверенных вопросов с фактами, 4 режима, выбор по сериалам, прогресс, достижения и разбор ошибок." />
   <meta property="og:title" content="JETIX: КВИЗ / JETIX QUIZ" />
@@ -17,32 +18,32 @@
 
   <div id="appRoot" class="bg-menu-screen">
     <!-- TOP HEADER -->
-    <header class="top-header">
-      <div id="hudLeftMenu" class="hud-group">
+    <header id="topHeader" class="top-header">
+      <div id="hudLeftMenu" class="hud-group hud-left-menu">
         <span id="menuArchiveHeader" class="menu-archive-kicker tabular-nums"></span>
       </div>
 
-      <div id="hudLeftGame" class="hud-stat-box hidden">
+      <div id="hudLeftGame" class="hud-stat-box hud-score-box hidden">
         <div id="lblScoreHud" class="hud-label font-jetix-display">БАЛЛЫ</div>
         <div id="hudScoreVal" class="hud-value font-jetix-display tabular-nums">0</div>
         <div id="hudComboBadge" class="combo-badge font-jetix-body hidden tabular-nums">СЕРИЯ x2</div>
       </div>
 
-      <div id="hudCenterGame" class="hud-stat-box hidden">
-        <div id="lblQuestionHud" class="hud-label font-jetix-display" style="font-size: clamp(11px, 2.7vw, 15px);">ВОПРОС</div>
-        <div id="hudQuestionCounter" class="hud-value font-jetix-display tabular-nums" style="font-size: clamp(15px, 3.6vw, 22px);">1/50</div>
+      <div id="hudCenterGame" class="hud-stat-box hud-center-box hidden">
+        <div id="lblQuestionHud" class="hud-label hud-label-sm font-jetix-display">ВОПРОС</div>
+        <div id="hudQuestionCounter" class="hud-value hud-value-sm font-jetix-display tabular-nums">1/50</div>
         <div id="hudTimerWrap" class="timer-wrap hidden">
-          <div id="hudTimerBar" class="timer-bar" style="transform: scaleX(1);"></div>
+          <div id="hudTimerBar" class="timer-bar"></div>
         </div>
-        <div id="hudLivesWrap" class="hidden" style="margin-top: 4px; font-size: 13px; letter-spacing: 2px;"></div>
+        <div id="hudLivesWrap" class="hud-lives hidden"></div>
       </div>
 
-      <div class="hud-group">
+      <div class="hud-group hud-actions">
         <button id="btnToggleLang" type="button" class="jetix-btn-sm" title="RU / EN">
           <span id="langBtnTxt">RU</span>
         </button>
         <button id="btnToggleSound" type="button" class="jetix-btn-sm icon-only" aria-label="Sound" title="Звук">
-          <span id="soundIconWrap" style="display: inline-flex; width: 17px; height: 17px;"></span>
+          <span id="soundIconWrap" class="btn-svg-wrap"></span>
         </button>
         <button id="btnOpenProgress" type="button" class="jetix-btn-sm" title="Прогресс">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -67,7 +68,7 @@
     </header>
 
     <!-- ================= SCREEN 1: MAIN MENU ================= -->
-    <main id="screenMenu" class="screen-container">
+    <main id="screenMenu" class="screen-container menu-screen">
       <div class="hero-logo-wrap">
         <img id="heroMascotImg" src="" alt="Jetix Mascot" class="hero-mascot-img" />
         <img id="heroTitleImg" src="" alt="JETIX QUIZ" class="hero-title-img" />
@@ -89,8 +90,8 @@
           </div>
 
           <div class="mode-meta-strip font-jetix-body">
-            <div id="menuHighScoreBadge" class="tabular-nums" style="font-size: 12.5px; font-weight: 800; color: #F50A0A;"></div>
-            <div id="modeRuleNote" style="font-size: 11.5px; font-weight: 600; color: #6B7280;"></div>
+            <div id="menuHighScoreBadge" class="mode-record-line tabular-nums"></div>
+            <div id="modeRuleNote" class="mode-rule-line"></div>
           </div>
         </div>
 
@@ -101,7 +102,7 @@
 
         <div class="fact-toggle-row">
           <label class="fact-toggle-label font-jetix-body">
-            <input id="chkShowFacts" type="checkbox" checked style="width: 17px; height: 17px; accent-color: #F50A0A; cursor: pointer;" />
+            <input id="chkShowFacts" type="checkbox" checked class="fact-checkbox" />
             <span id="lblShowFacts">Показывать факты после ответа</span>
           </label>
         </div>
@@ -113,24 +114,28 @@
     </main>
 
     <!-- ================= SCREEN 2: ACTIVE GAMEPLAY ================= -->
-    <main id="screenGame" class="screen-container hidden" style="justify-content: space-between;">
+    <main id="screenGame" class="screen-container game-screen hidden">
       <div class="lifelines-bar">
-        <button id="btnHint5050" type="button" class="jetix-btn-sm">
+        <button id="btnHint5050" type="button" class="jetix-btn-sm lifeline-btn">
           50/50 (<span id="count5050" class="tabular-nums">3</span>)
         </button>
-        <button id="btnHintShield" type="button" class="jetix-btn-sm">
+        <button id="btnHintShield" type="button" class="jetix-btn-sm lifeline-btn">
           <span id="lblHintShield">ШАНС x2</span> (<span id="countShield" class="tabular-nums">2</span>)
         </button>
-        <button id="btnHintSkip" type="button" class="jetix-btn-sm">
+        <button id="btnHintSkip" type="button" class="jetix-btn-sm lifeline-btn">
           <span id="lblHintSkip">ПРОПУСК</span> (<span id="countSkip" class="tabular-nums">2</span>)
         </button>
       </div>
 
+      <!-- ORIGINAL REFERENCE JETIX VISUAL CARD -->
       <div class="jetix-frame-wrap">
         <div id="questionVisualBox" class="visual-screen-box">
+          <div class="pulse-ring-1" aria-hidden="true"></div>
+          <div class="pulse-ring-2" aria-hidden="true"></div>
           <div id="floatScoreLayer" class="float-score-layer"></div>
           <div id="visualShowBadge" class="show-badge font-jetix-display">ШАМАН КИНГ</div>
           <img id="visualMascotImg" src="" alt="Jetix" class="visual-mascot-img" />
+          <img id="visualTitleImg" src="" alt="JETIX QUIZ" class="visual-title-img" />
           <div id="shieldActiveBanner" class="shield-banner hidden">ШАНС x2 АКТИВЕН</div>
         </div>
       </div>
@@ -139,7 +144,7 @@
 
       <div id="factBanner" class="fact-banner hidden">
         <div class="fact-text-wrap font-jetix-body">
-          <span id="factStatusBadge" style="font-weight: 900; color: #F50A0A; text-transform: uppercase; margin-right: 6px;">ВЕРНО!</span>
+          <span id="factStatusBadge" class="fact-status-badge">ВЕРНО!</span>
           <span id="factTextContent"></span>
         </div>
         <button id="btnNextQuestion" type="button" class="jetix-btn-sm next-btn">ДАЛЕЕ →</button>
@@ -166,43 +171,43 @@
     </main>
 
     <!-- ================= SCREEN 3: RESULTS ================= -->
-    <main id="screenResults" class="screen-container hidden">
+    <main id="screenResults" class="screen-container results-screen hidden">
       <div class="results-card">
-        <div>
-          <span id="lblYourRank" class="show-badge font-jetix-display" style="display: inline-block; margin-bottom: 8px; --show-accent: #F50A0A;">ТВОЙ РАНГ</span>
+        <div class="results-rank-row">
+          <span id="lblYourRank" class="show-badge font-jetix-display results-rank-pill">ТВОЙ РАНГ</span>
           <span id="resNewRecordBadge" class="new-record-tag font-jetix-display hidden">НОВЫЙ РЕКОРД</span>
         </div>
-        <h2 id="resRankTitle" class="font-jetix-display" style="font-size: clamp(20px, 4.8vw, 28px); margin: 0 0 6px;">ДЖОНИН</h2>
-        <p id="resSubText" class="font-jetix-body" style="font-size: 13.5px; font-weight: 600; color: #4B5563; margin: 0;"></p>
+        <h2 id="resRankTitle" class="results-rank-title font-jetix-display">ДЖОНИН</h2>
+        <p id="resSubText" class="results-subtext font-jetix-body"></p>
 
         <div id="resStatsGrid" class="results-stats-grid">
           <div class="results-stat-item">
-            <div id="lblResScore" class="font-jetix-body" style="font-size: 11px; font-weight: 800; color: #6B7280;">БАЛЛЫ</div>
-            <div id="resScore" class="font-jetix-display tabular-nums" style="font-size: clamp(20px, 4.8vw, 28px); color: #F50A0A; margin-top: 4px;">0</div>
+            <div id="lblResScore" class="results-stat-label font-jetix-body">БАЛЛЫ</div>
+            <div id="resScore" class="results-stat-val results-stat-red font-jetix-display tabular-nums">0</div>
           </div>
           <div class="results-stat-item">
-            <div id="lblResAccuracy" class="font-jetix-body" style="font-size: 11px; font-weight: 800; color: #6B7280;">ТОЧНОСТЬ</div>
-            <div id="resAccuracy" class="font-jetix-display tabular-nums" style="font-size: clamp(20px, 4.8vw, 28px); color: #111827; margin-top: 4px;">0%</div>
+            <div id="lblResAccuracy" class="results-stat-label font-jetix-body">ТОЧНОСТЬ</div>
+            <div id="resAccuracy" class="results-stat-val results-stat-dark font-jetix-display tabular-nums">0%</div>
           </div>
           <div class="results-stat-item">
-            <div id="lblResStreak" class="font-jetix-body" style="font-size: 11px; font-weight: 800; color: #6B7280;">СЕРИЯ</div>
-            <div id="resBestStreak" class="font-jetix-display tabular-nums" style="font-size: clamp(20px, 4.8vw, 28px); color: #15803D; margin-top: 4px;">0</div>
+            <div id="lblResStreak" class="results-stat-label font-jetix-body">СЕРИЯ</div>
+            <div id="resBestStreak" class="results-stat-val results-stat-green font-jetix-display tabular-nums">0</div>
           </div>
           <div id="resSpeedCard" class="results-stat-item hidden">
-            <div id="lblResSpeed" class="font-jetix-body" style="font-size: 11px; font-weight: 800; color: #6B7280;">СКОРОСТЬ</div>
-            <div id="resSpeedCount" class="font-jetix-display tabular-nums" style="font-size: clamp(20px, 4.8vw, 28px); color: #D97706; margin-top: 4px;">+0</div>
+            <div id="lblResSpeed" class="results-stat-label font-jetix-body">СКОРОСТЬ</div>
+            <div id="resSpeedCount" class="results-stat-val results-stat-amber font-jetix-display tabular-nums">+0</div>
           </div>
         </div>
 
         <div class="results-actions">
-          <button id="btnPlayAgain" type="button" class="jetix-btn" style="flex: 1.1; font-size: 15px;">ЕЩЁ РАЗ</button>
-          <button id="btnShareResult" type="button" class="jetix-btn jetix-btn-secondary" style="flex: 1; font-size: 15px;">ПОДЕЛИТЬСЯ</button>
-          <button id="btnResToMenu" type="button" class="jetix-btn jetix-btn-secondary" style="flex: 0.85; font-size: 15px;">В МЕНЮ</button>
+          <button id="btnPlayAgain" type="button" class="jetix-btn results-action-primary">ЕЩЁ РАЗ</button>
+          <button id="btnShareResult" type="button" class="jetix-btn jetix-btn-secondary results-action-sec">ПОДЕЛИТЬСЯ</button>
+          <button id="btnResToMenu" type="button" class="jetix-btn jetix-btn-secondary results-action-menu">В МЕНЮ</button>
         </div>
 
         <div id="mistakeReviewFooter" class="mistake-review-footer">
-          <div id="noMistakesBanner" class="font-jetix-body hidden" style="font-size: 13px; font-weight: 700; color: #15803D;"></div>
-          <div id="mistakeToggleRow" class="hidden" style="display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap;">
+          <div id="noMistakesBanner" class="no-mistakes-banner font-jetix-body hidden"></div>
+          <div id="mistakeToggleRow" class="mistake-toggle-row hidden">
             <button id="btnToggleMistakes" type="button" class="jetix-btn-sm is-muted"></button>
             <button id="btnRetryMistakes" type="button" class="jetix-btn-sm"></button>
           </div>
@@ -213,23 +218,23 @@
       </div>
     </main>
 
-    <div style="height: 6px;"></div>
+    <div class="bottom-spacer" aria-hidden="true"></div>
   </div>
 
   <!-- ================= MODAL: PROGRESS & ACHIEVEMENTS ================= -->
-  <div id="modalProgress" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+  <div id="modalProgress" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="lblModalProgressTitle">
     <div class="modal-card modal-card-wide">
       <div class="modal-header">
-        <h3 id="lblModalProgressTitle" class="font-jetix-display" style="font-size: 17px; color: #F50A0A; margin: 0;">ПРОГРЕСС</h3>
+        <h3 id="lblModalProgressTitle" class="modal-title font-jetix-display">ПРОГРЕСС</h3>
         <button type="button" data-close-modal="modalProgress" class="jetix-btn-sm icon-only" aria-label="Close">✕</button>
       </div>
 
-      <div class="segmented-tabs" style="margin-bottom: 10px;">
+      <div class="segmented-tabs modal-tabs">
         <button id="tabBtnOverview" type="button" class="seg-tab active">РЕКОРДЫ И ШОУ</button>
         <button id="tabBtnAchievements" type="button" class="seg-tab">ДОСТИЖЕНИЯ</button>
       </div>
 
-      <div id="progressSummaryLine" class="font-jetix-body tabular-nums" style="font-size: 12px; font-weight: 700; color: #4B5563; margin-bottom: 10px;"></div>
+      <div id="progressSummaryLine" class="progress-summary-line font-jetix-body tabular-nums"></div>
 
       <div class="modal-scroll-body">
         <div id="panelProgressOverview"></div>
@@ -239,18 +244,18 @@
   </div>
 
   <!-- ================= MODAL: AUTHORS ================= -->
-  <div id="modalAuthors" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+  <div id="modalAuthors" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="lblModalAuthorsTitle">
     <div class="modal-card">
       <div class="modal-header">
-        <h3 id="lblModalAuthorsTitle" class="font-jetix-display" style="font-size: 17px; color: #F50A0A; margin: 0;">АВТОРЫ</h3>
+        <h3 id="lblModalAuthorsTitle" class="modal-title font-jetix-display">АВТОРЫ</h3>
         <button type="button" data-close-modal="modalAuthors" class="jetix-btn-sm icon-only" aria-label="Close">✕</button>
       </div>
 
-      <div style="display: flex; flex-direction: column; gap: 10px;">
-        <a href="https://t.me/immafortnox" target="_blank" rel="noopener noreferrer" class="jetix-btn" style="width: 100%; font-size: 15px; padding: 13px;">
+      <div class="authors-links">
+        <a href="https://t.me/immafortnox" target="_blank" rel="noopener noreferrer" class="jetix-btn author-link-btn">
           TG: @immafortnox
         </a>
-        <a href="https://instagram.com/immafortnox" target="_blank" rel="noopener noreferrer" class="jetix-btn" style="width: 100%; font-size: 15px; padding: 13px;">
+        <a href="https://instagram.com/immafortnox" target="_blank" rel="noopener noreferrer" class="jetix-btn author-link-btn">
           INSTA: @immafortnox
         </a>
       </div>

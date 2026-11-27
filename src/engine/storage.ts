@@ -74,7 +74,15 @@ export function loadPlayerStats(): PlayerStats {
           blitz20: { ...emptyModeRecord(), ...(parsed.modeRecords?.blitz20 ?? {}) },
           survival: { ...emptyModeRecord(), ...(parsed.modeRecords?.survival ?? {}) },
         },
-        masteredIds: Array.isArray(parsed.masteredIds) ? parsed.masteredIds : [],
+        masteredIds: Array.isArray(parsed.masteredIds)
+          ? Array.from(
+              new Set(
+                parsed.masteredIds.filter(
+                  (id): id is number => typeof id === 'number' && Number.isInteger(id) && id > 0
+                )
+              )
+            )
+          : [],
         achievements:
           parsed.achievements && typeof parsed.achievements === 'object'
             ? parsed.achievements

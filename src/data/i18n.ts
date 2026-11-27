@@ -55,6 +55,7 @@ export interface I18nStrings {
   modeRecordsTitle: string;
   showsMasteryTitle: string;
   overallArchiveLbl: (m: number, t: number, pct: number) => string;
+  overallArchiveCompact: (m: number, t: number) => string;
   achievementsUnlockedLbl: (u: number, t: number) => string;
   achievementToastPrefix: string;
   modeNames: Record<GameModeId, string>;
@@ -120,6 +121,7 @@ export const I18N: Record<Lang, I18nStrings> = {
     modeRecordsTitle: 'Рекорды по режимам',
     showsMasteryTitle: 'Знание мультсериалов',
     overallArchiveLbl: (m, t, pct) => `Изучено ${m} из ${t} вопросов · ${pct}%`,
+    overallArchiveCompact: (m, t) => `${m} / ${t}`,
     achievementsUnlockedLbl: (u, t) => `Открыто ${u} из ${t}`,
     achievementToastPrefix: 'ДОСТИЖЕНИЕ',
     modeNames: {
@@ -190,6 +192,7 @@ export const I18N: Record<Lang, I18nStrings> = {
     modeRecordsTitle: 'Best Scores by Mode',
     showsMasteryTitle: 'Show Mastery',
     overallArchiveLbl: (m, t, pct) => `Mastered ${m} of ${t} questions · ${pct}%`,
+    overallArchiveCompact: (m, t) => `${m} / ${t}`,
     achievementsUnlockedLbl: (u, t) => `Unlocked ${u} of ${t}`,
     achievementToastPrefix: 'ACHIEVEMENT',
     modeNames: {

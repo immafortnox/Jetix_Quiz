@@ -6,7 +6,6 @@ import {
   SHOW_GROUPS,
   computeShowMastery,
   getQuestionsForShowGroup,
-  getShowGroupForQuestion,
   type ShowGroupId,
 } from './data/shows';
 import { ACHIEVEMENTS, type AchievementDef } from './data/achievements';
@@ -131,6 +130,14 @@ function clearTimers(): void {
   if (gameState.autoAdvanceTimer !== null) {
     clearTimeout(gameState.autoAdvanceTimer);
     gameState.autoAdvanceTimer = null;
+  }
+}
+
+function scrollToTop(): void {
+  try {
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  } catch {
+    window.scrollTo(0, 0);
   }
 }
 
@@ -267,6 +274,7 @@ function openModal(id: string): void {
   sfx.click();
   tg.impact('light');
   el(id).classList.remove('hidden');
+  document.body.classList.add('modal-open');
   if (id === 'modalProgress') renderProgressModal();
   syncTelegramBackButton();
 }
@@ -274,6 +282,9 @@ function openModal(id: string): void {
 function closeModal(id: string): void {
   sfx.click();
   el(id).classList.add('hidden');
+  if (!getOpenModalId()) {
+    document.body.classList.remove('modal-open');
+  }
   syncTelegramBackButton();
 }
 
@@ -344,11 +355,19 @@ function updateMenuStateUI(): void {
   el('menuPaneModes').classList.toggle('hidden', !isModesTab);
   el('menuPaneShows').classList.toggle('hidden', isModesTab);
 
-  // Header subtle archive progress
+  // Header subtle archive progress (compact on mobile, full on desktop)
   const mastered = playerStats.masteredIds.length;
   const total = QUESTIONS_DB.length;
   const pct = Math.round((mastered / total) * 100);
-  el('menuArchiveHeader').textContent = t.overallArchiveLbl(mastered, total, pct);
+  const isWide = window.matchMedia('(min-width: 640px)').matches;
+  el('menuArchiveHeader').textContent = isWide
+    ? t.overallArchiveLbl(mastered, total, pct)
+    : `${t.overallArchiveCompact(mastered, total)} · ${pct}%`;
+
+  // Sync active pill with selectedClassicMode
+  document.querySelectorAll<HTMLButtonElement>('.mode-pill[data-mode]').forEach((btn) => {
+    btn.classList.toggle('active', btn.getAttribute('data-mode') === gameState.selectedClassicMode);
+  });
 
   // Mode tab meta + Start button label
   const mode = gameState.selectedClassicMode;
@@ -382,6 +401,7 @@ function applyLanguageUI(): void {
 
   const logoSrc = lang === 'en' ? LOGO_TITLE_EN : LOGO_TITLE_RU;
   el<HTMLImageElement>('heroTitleImg').src = logoSrc;
+  el<HTMLImageElement>('visualTitleImg').src = logoSrc;
   el<HTMLImageElement>('heroMascotImg').src = MASCOT_SVG;
   el<HTMLImageElement>('visualMascotImg').src = MASCOT_SVG;
 
@@ -471,6 +491,7 @@ function setHeaderForScreen(screen: AppScreen): void {
   const inGame = screen === 'PLAYING';
   const inMenu = screen === 'TITLE_MENU';
 
+  el('topHeader').classList.toggle('is-playing', inGame);
   el('hudLeftMenu').classList.toggle('hidden', !inMenu);
   el('hudLeftGame').classList.toggle('hidden', !inGame);
   el('hudCenterGame').classList.toggle('hidden', !inGame);
@@ -552,6 +573,7 @@ function startGame(options?: {
 
   setHeaderForScreen('PLAYING');
   syncTelegramBackButton();
+  scrollToTop();
   renderQuestion();
 }
 
@@ -570,7 +592,6 @@ function renderQuestion(): void {
 
   const lang = playerStats.lang;
   const t = I18N[lang];
-  const showMeta = getShowGroupForQuestion(qObj);
   const catText = lang === 'en' ? qObj.cat_en : qObj.cat;
   const qText = lang === 'en' ? qObj.q_en : qObj.q;
   const optsList = lang === 'en' ? qObj.opts_en : qObj.opts;
@@ -580,14 +601,12 @@ function renderQuestion(): void {
 
   const vbox = el('questionVisualBox');
   vbox.className = 'visual-screen-box';
-  vbox.style.setProperty('--show-bg-start', showMeta.bgStart);
-  vbox.style.setProperty('--show-bg-end', showMeta.bgEnd);
-  vbox.style.setProperty('--show-accent', showMeta.accent);
   el('visualShowBadge').textContent = catText.toUpperCase();
   el('shieldActiveBanner').classList.add('hidden');
   el('floatScoreLayer').innerHTML = '';
 
   setMascotMood(gameState.streak >= 3 ? 'streak' : 'idle');
+  scrollToTop();
 
   const comboEl = el('hudComboBadge');
   if (gameState.streak >= 3) {
@@ -732,6 +751,7 @@ function handleAnswer(clickedIdx: number): void {
 
   clearTimers();
   gameState.answeredCurrent = true;
+  gameState.shieldActive = false;
   gameState.answeredCount++;
 
   el<HTMLButtonElement>('btnHint5050').disabled = true;
@@ -855,14 +875,14 @@ function finishGame(): void {
   gameState.screen = 'ROUND_SUMMARY';
 
   const lang = playerStats.lang;
-  const totalAnswered = Math.max(1, gameState.answeredCount);
-  const acc = Math.round((gameState.correctCount / totalAnswered) * 100);
+  const answered = gameState.answeredCount;
+  const acc = answered > 0 ? Math.round((gameState.correctCount / answered) * 100) : 0;
   const rank = getRankForSession({
     mode: gameState.mode,
     score: gameState.score,
     correctCount: gameState.correctCount,
     totalQuestions:
-      gameState.mode === 'survival' ? totalAnswered : gameState.pool.length,
+      gameState.mode === 'survival' ? Math.max(1, answered) : gameState.pool.length,
     lang,
   });
 
@@ -906,19 +926,20 @@ function finishGame(): void {
   el('screenResults').classList.remove('hidden');
   setHeaderForScreen('ROUND_SUMMARY');
   syncTelegramBackButton();
+  scrollToTop();
 }
 
 function renderResultsDetails(): void {
   const lang = playerStats.lang;
   const t = I18N[lang];
-  const totalAnswered = Math.max(1, gameState.answeredCount);
-  const acc = Math.round((gameState.correctCount / totalAnswered) * 100);
+  const answered = gameState.answeredCount;
+  const acc = answered > 0 ? Math.round((gameState.correctCount / answered) * 100) : 0;
   const rank = getRankForSession({
     mode: gameState.mode,
     score: gameState.score,
     correctCount: gameState.correctCount,
     totalQuestions:
-      gameState.mode === 'survival' ? totalAnswered : gameState.pool.length,
+      gameState.mode === 'survival' ? Math.max(1, answered) : gameState.pool.length,
     lang,
   });
 
@@ -927,7 +948,7 @@ function renderResultsDetails(): void {
   el('resBestStreak').textContent = String(gameState.maxStreakSession);
   el('resRankTitle').textContent = rank.title;
   el('resSubText').textContent =
-    `${rank.sub} (${t.guessedSummary(gameState.correctCount, totalAnswered)})`;
+    `${rank.sub} (${t.guessedSummary(gameState.correctCount, answered)})`;
 
   el('resNewRecordBadge').classList.toggle('hidden', !gameState.lastRunWasNewRecord);
 
@@ -943,18 +964,26 @@ function renderResultsDetails(): void {
   }
 
   const mistakes = gameState.sessionMistakes;
+  const footer = el('mistakeReviewFooter');
   const noMistakes = el('noMistakesBanner');
   const toggleRow = el('mistakeToggleRow');
   const drawer = el('mistakeDrawer');
   const list = el('mistakeList');
 
   if (mistakes.length === 0) {
-    noMistakes.classList.remove('hidden');
     toggleRow.classList.add('hidden');
     drawer.classList.add('hidden');
+    if (gameState.correctCount > 0) {
+      footer.classList.remove('hidden');
+      noMistakes.classList.remove('hidden');
+    } else {
+      footer.classList.add('hidden');
+      noMistakes.classList.add('hidden');
+    }
     return;
   }
 
+  footer.classList.remove('hidden');
   noMistakes.classList.add('hidden');
   toggleRow.classList.remove('hidden');
   el('btnToggleMistakes').textContent = gameState.mistakesExpanded
@@ -1030,14 +1059,14 @@ async function handleShareResult(): Promise<void> {
   tg.impact('light');
   const lang = playerStats.lang;
   const t = I18N[lang];
-  const totalAnswered = Math.max(1, gameState.answeredCount);
-  const acc = Math.round((gameState.correctCount / totalAnswered) * 100);
+  const answered = gameState.answeredCount;
+  const acc = answered > 0 ? Math.round((gameState.correctCount / answered) * 100) : 0;
   const rank = getRankForSession({
     mode: gameState.mode,
     score: gameState.score,
     correctCount: gameState.correctCount,
     totalQuestions:
-      gameState.mode === 'survival' ? totalAnswered : gameState.pool.length,
+      gameState.mode === 'survival' ? Math.max(1, answered) : gameState.pool.length,
     lang,
   });
 
@@ -1080,6 +1109,7 @@ function returnToMenu(): void {
   renderShowsPickerGrid();
   updateMenuStateUI();
   syncTelegramBackButton();
+  scrollToTop();
 }
 
 /* ==================== PROGRESS MODAL ==================== */
@@ -1165,7 +1195,8 @@ function renderProgressModal(): void {
 
     const mastery = computeShowMastery(QUESTIONS_DB, playerStats.masteredIds);
     for (const row of mastery) {
-      const item = document.createElement('div');
+      const item = document.createElement('button');
+      item.type = 'button';
       item.className = 'mastery-row';
 
       const topRow = document.createElement('div');
@@ -1185,7 +1216,7 @@ function renderProgressModal(): void {
       right.style.fontSize = '11.5px';
       right.style.fontWeight = '800';
       right.style.color = row.percent === 100 ? '#15803D' : '#374151';
-      right.textContent = `${row.mastered}/${row.total} · ${row.percent}%`;
+      right.textContent = `${row.mastered}/${row.total} · ${row.percent}% ›`;
 
       topRow.append(name, right);
 
@@ -1372,6 +1403,13 @@ function bootstrap(): void {
     if (gameState.answeredCurrent || gameState.hints5050 <= 0 || gameState.used5050Current) {
       return;
     }
+    const btns = document.querySelectorAll<HTMLButtonElement>('.ans-btn');
+    const wrongIndices = gameState.currentOptionsMap
+      .map((o, idx) => (!o.isCorrect && !btns[idx].disabled ? idx : -1))
+      .filter((idx) => idx !== -1);
+    const removeCount = Math.min(2, Math.max(0, wrongIndices.length - 1));
+    if (removeCount <= 0) return;
+
     sfx.fiftyFifty();
     tg.impact('medium');
     gameState.hints5050--;
@@ -1380,12 +1418,8 @@ function bootstrap(): void {
     el('count5050').textContent = String(gameState.hints5050);
     el<HTMLButtonElement>('btnHint5050').disabled = true;
 
-    const btns = document.querySelectorAll<HTMLButtonElement>('.ans-btn');
-    const wrongIndices = gameState.currentOptionsMap
-      .map((o, idx) => (!o.isCorrect && !btns[idx].disabled ? idx : -1))
-      .filter((idx) => idx !== -1);
     shuffleArray(wrongIndices)
-      .slice(0, 2)
+      .slice(0, removeCount)
       .forEach((i) => {
         btns[i].classList.add('ans-hidden-5050');
         btns[i].disabled = true;
@@ -1447,8 +1481,15 @@ function bootstrap(): void {
     });
   });
 
+  // Sync compact vs full header archive label when viewport crosses 640px
+  const wideMedia = window.matchMedia('(min-width: 640px)');
+  wideMedia.addEventListener?.('change', () => {
+    if (gameState.screen === 'TITLE_MENU') updateMenuStateUI();
+  });
+
   // Keyboard shortcuts
   window.addEventListener('keydown', (e) => {
+    if (e.repeat) return;
     if (e.key === 'Escape') {
       const openId = getOpenModalId();
       if (openId) closeModal(openId);
