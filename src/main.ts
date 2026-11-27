@@ -63,6 +63,7 @@ interface ActiveGameState {
   mistakesExpanded: boolean;
   timerIv: number | null;
   autoAdvanceTimer: number | null;
+  pendingAutoAdvance: boolean;
   timerPaused: boolean;
   timeLeft: number;
   lastTickSecond: number;
@@ -105,6 +106,7 @@ const gameState: ActiveGameState = {
   mistakesExpanded: false,
   timerIv: null,
   autoAdvanceTimer: null,
+  pendingAutoAdvance: false,
   timerPaused: false,
   timeLeft: 15,
   lastTickSecond: 15,
@@ -291,13 +293,18 @@ function openModal(id: string): void {
 function closeModal(id: string): void {
   sfx.click();
   el(id).classList.add('hidden');
+  const shouldResumeAutoAdvance = id === 'modalConfirmExit' && gameState.pendingAutoAdvance;
   if (id === 'modalConfirmExit') {
     gameState.timerPaused = false;
+    gameState.pendingAutoAdvance = false;
   }
   if (!getOpenModalId()) {
     document.body.classList.remove('modal-open');
   }
   syncTelegramBackButton();
+  if (shouldResumeAutoAdvance && gameState.screen === 'PLAYING') {
+    advanceQuestion();
+  }
 }
 
 function requestReturnToMenu(): void {
@@ -306,6 +313,11 @@ function requestReturnToMenu(): void {
     (gameState.answeredCount > 0 || gameState.mode === 'blitz20' || gameState.usedAnyLifeline)
   ) {
     gameState.timerPaused = true;
+    if (gameState.autoAdvanceTimer !== null) {
+      clearTimeout(gameState.autoAdvanceTimer);
+      gameState.autoAdvanceTimer = null;
+      gameState.pendingAutoAdvance = true;
+    }
     openModal('modalConfirmExit');
     return;
   }
@@ -544,6 +556,7 @@ function startGame(options?: {
   clearTimers();
   confetti.stop();
   gameState.timerPaused = false;
+  gameState.pendingAutoAdvance = false;
 
   let targetMode: GameModeId;
   if (options?.overrideMode) {
@@ -621,6 +634,7 @@ function replayQuestionTransition(): void {
 function renderQuestion(): void {
   clearTimers();
   gameState.timerPaused = false;
+  gameState.pendingAutoAdvance = false;
   gameState.answeredCurrent = false;
   gameState.shieldActive = false;
   gameState.used5050Current = false;
@@ -915,6 +929,26 @@ function advanceQuestion(): void {
 
 /* ==================== RESULTS & COLLAPSIBLE MISTAKE REVIEW ==================== */
 
+function computeSessionRank(lang: Lang) {
+  const answered = gameState.answeredCount;
+  if (answered === 0) {
+    return getRankForSession({
+      mode: gameState.mode,
+      score: 0,
+      correctCount: 0,
+      totalQuestions: 1,
+      lang,
+    });
+  }
+  return getRankForSession({
+    mode: gameState.mode,
+    score: gameState.score,
+    correctCount: gameState.correctCount,
+    totalQuestions: answered,
+    lang,
+  });
+}
+
 function finishGame(): void {
   clearTimers();
   gameState.screen = 'ROUND_SUMMARY';
@@ -922,14 +956,7 @@ function finishGame(): void {
   const lang = playerStats.lang;
   const answered = gameState.answeredCount;
   const acc = answered > 0 ? Math.round((gameState.correctCount / answered) * 100) : 0;
-  const rank = getRankForSession({
-    mode: gameState.mode,
-    score: gameState.score,
-    correctCount: gameState.correctCount,
-    totalQuestions:
-      gameState.mode === 'survival' ? Math.max(1, answered) : gameState.pool.length,
-    lang,
-  });
+  const rank = computeSessionRank(lang);
 
   playerStats.gamesPlayed++;
   if (gameState.score > playerStats.highScore) {
@@ -954,6 +981,7 @@ function finishGame(): void {
   }
 
   gameState.timerPaused = false;
+  gameState.pendingAutoAdvance = false;
   gameState.lastRunWasNewRecord = isNewRecord;
   gameState.mistakesExpanded = false;
   savePlayerStats(playerStats, true);
@@ -984,14 +1012,7 @@ function renderResultsDetails(): void {
   const t = I18N[lang];
   const answered = gameState.answeredCount;
   const acc = answered > 0 ? Math.round((gameState.correctCount / answered) * 100) : 0;
-  const rank = getRankForSession({
-    mode: gameState.mode,
-    score: gameState.score,
-    correctCount: gameState.correctCount,
-    totalQuestions:
-      gameState.mode === 'survival' ? Math.max(1, answered) : gameState.pool.length,
-    lang,
-  });
+  const rank = computeSessionRank(lang);
 
   el('resScore').textContent = String(gameState.score);
   el('resAccuracy').textContent = `${acc}%`;
@@ -1111,14 +1132,7 @@ async function handleShareResult(): Promise<void> {
   const t = I18N[lang];
   const answered = gameState.answeredCount;
   const acc = answered > 0 ? Math.round((gameState.correctCount / answered) * 100) : 0;
-  const rank = getRankForSession({
-    mode: gameState.mode,
-    score: gameState.score,
-    correctCount: gameState.correctCount,
-    totalQuestions:
-      gameState.mode === 'survival' ? Math.max(1, answered) : gameState.pool.length,
-    lang,
-  });
+  const rank = computeSessionRank(lang);
 
   let modeLabel = t.modeNames[gameState.mode];
   if (gameState.mode === 'show') {
@@ -1147,6 +1161,7 @@ function returnToMenu(): void {
   clearTimers();
   confetti.stop();
   gameState.timerPaused = false;
+  gameState.pendingAutoAdvance = false;
   el('modalConfirmExit').classList.add('hidden');
   if (!getOpenModalId()) {
     document.body.classList.remove('modal-open');
@@ -1358,10 +1373,17 @@ function bootstrap(): void {
 
   // Background non-blocking sync with Telegram CloudStorage
   void syncStatsWithTelegramCloud(playerStats, (merged) => {
+    const activeLang = playerStats.lang;
     playerStats = merged;
-    sfx.enabled = playerStats.soundEnabled;
-    el<HTMLInputElement>('chkShowFacts').checked = playerStats.showFacts;
-    applyLanguageUI();
+    if (gameState.screen === 'TITLE_MENU') {
+      sfx.enabled = playerStats.soundEnabled;
+      el<HTMLInputElement>('chkShowFacts').checked = playerStats.showFacts;
+      applyLanguageUI();
+    } else {
+      // Keep active session language uninterrupted while merging progress cleanly
+      playerStats.lang = activeLang;
+      updateMenuStateUI();
+    }
   });
 
   // Header controls
