@@ -20,12 +20,25 @@ function emitStandaloneRootAndDist(): Plugin {
       let html = fs.readFileSync(builtHtml, 'utf-8');
       // Clean non-standard attributes emitted by singlefile inliner
       html = html.replace(/<style[^>]*>/g, '<style>');
-      // Convert inline module script (zero external imports) to classic IIFE script
-      // so it works identically on GitHub Pages, Telegram WebView, and local file://
+
+      // Extract the inline module bundle and move it to the very end of <body>
+      // as a classic IIFE script so CSS paints first and the full DOM already exists
+      // on GitHub Pages, Telegram WebView (iOS/Android/Desktop), and local file://.
+      let inlineCode = '';
       html = html.replace(
         /<script type="module"[^>]*>([\s\S]*?)<\/script>/,
-        (_match, code: string) => `<script>(function(){"use strict";\n${code}\n})();</script>`
+        (_match, code: string) => {
+          inlineCode = code;
+          return '';
+        }
       );
+
+      if (inlineCode) {
+        // Guard against any literal </script> inside bundled strings
+        const safeCode = inlineCode.replace(/<\/script>/gi, '<\\/script>');
+        const scriptTag = `\n  <script>(function(){"use strict";\n${safeCode}\n})();</script>\n</body>`;
+        html = html.replace(/<\/body>/i, () => scriptTag);
+      }
 
       fs.writeFileSync(distIndex, html, 'utf-8');
       fs.writeFileSync(rootIndex, html, 'utf-8');
@@ -41,6 +54,10 @@ export default defineConfig(({ command }) => ({
     ...(command === 'build' ? [viteSingleFile(), emitStandaloneRootAndDist()] : []),
   ],
   build: {
+    target: 'es2018',
+    minify: 'esbuild',
+    cssMinify: true,
+    modulePreload: false,
     rollupOptions: {
       input: path.resolve(__dirname, 'src/template.html'),
     },

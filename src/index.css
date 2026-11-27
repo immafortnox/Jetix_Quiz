@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: light;
   --jetix-red: #F50A0A;
   --jetix-red-dark: #C20000;
   --jetix-grey-btn: #DCDCDC;

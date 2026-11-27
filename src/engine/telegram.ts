@@ -28,6 +28,8 @@ interface TgCloudStorage {
 }
 
 interface TelegramWebApp {
+  initData?: string;
+  platform?: string;
   ready?: () => void;
   expand?: () => void;
   disableVerticalSwipes?: () => void;
@@ -59,7 +61,13 @@ class TelegramBridge {
   }
 
   public isTelegram(): boolean {
-    return Boolean(this.webApp && (this.webApp.initDataUnsafe?.user || this.webApp.HapticFeedback));
+    const wa = this.webApp;
+    if (!wa) return false;
+    return Boolean(
+      (wa.initData && wa.initData.length > 0) ||
+        wa.initDataUnsafe?.user ||
+        (wa.platform && wa.platform !== 'unknown')
+    );
   }
 
   public hasCloudStorage(): boolean {
@@ -75,16 +83,24 @@ class TelegramBridge {
         resolve(null);
         return;
       }
+      let settled = false;
+      const done = (val: Record<string, string> | null) => {
+        if (settled) return;
+        settled = true;
+        window.clearTimeout(timer);
+        resolve(val);
+      };
+      const timer = window.setTimeout(() => done(null), 5000);
       try {
         this.webApp.CloudStorage.getItems(keys, (err, values) => {
           if (err || !values) {
-            resolve(null);
+            done(null);
             return;
           }
-          resolve(values);
+          done(values);
         });
       } catch {
-        resolve(null);
+        done(null);
       }
     });
   }
@@ -99,12 +115,20 @@ class TelegramBridge {
         resolve(false);
         return;
       }
+      let settled = false;
+      const done = (ok: boolean) => {
+        if (settled) return;
+        settled = true;
+        window.clearTimeout(timer);
+        resolve(ok);
+      };
+      const timer = window.setTimeout(() => done(false), 5000);
       try {
         this.webApp.CloudStorage.setItem(key, value, (err, stored) => {
-          resolve(!err && stored !== false);
+          done(!err && stored !== false);
         });
       } catch {
-        resolve(false);
+        done(false);
       }
     });
   }
@@ -112,15 +136,26 @@ class TelegramBridge {
   public init(): void {
     const wa = this.webApp;
     if (!wa) return;
-    try {
-      wa.ready?.();
-      wa.expand?.();
-      wa.disableVerticalSwipes?.();
-      wa.setHeaderColor?.('#DCDCDC');
-      wa.setBackgroundColor?.('#DCDCDC');
-    } catch {
-      // Safe fallback outside Telegram
-    }
+    const safeCall = (fn?: () => void) => {
+      try {
+        fn?.();
+      } catch {
+        // Ignore unsupported Telegram WebApp methods on older clients
+      }
+    };
+    safeCall(() => wa.ready?.());
+    safeCall(() => wa.expand?.());
+    safeCall(() => {
+      if (!wa.isVersionAtLeast || wa.isVersionAtLeast('7.7')) {
+        wa.disableVerticalSwipes?.();
+      }
+    });
+    safeCall(() => {
+      if (!wa.isVersionAtLeast || wa.isVersionAtLeast('6.1')) {
+        wa.setHeaderColor?.('#DCDCDC');
+        wa.setBackgroundColor?.('#DCDCDC');
+      }
+    });
   }
 
   public getPlayerName(fallback: string): string {
