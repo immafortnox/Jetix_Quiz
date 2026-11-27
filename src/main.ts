@@ -10,12 +10,15 @@ import {
 } from './data/shows';
 import { ACHIEVEMENTS, type AchievementDef } from './data/achievements';
 import { sfx } from './engine/audio';
+import { confetti } from './engine/confetti';
 import { tg } from './engine/telegram';
 import { getRankForModeScore, getRankForSession } from './engine/ranks';
 import {
+  flushTelegramCloudSync,
   isClassicMode,
   loadPlayerStats,
   savePlayerStats,
+  syncStatsWithTelegramCloud,
   type PlayerStats,
 } from './engine/storage';
 
@@ -60,6 +63,7 @@ interface ActiveGameState {
   mistakesExpanded: boolean;
   timerIv: number | null;
   autoAdvanceTimer: number | null;
+  timerPaused: boolean;
   timeLeft: number;
   lastTickSecond: number;
   currentOptionsMap: OptionMapping[];
@@ -101,6 +105,7 @@ const gameState: ActiveGameState = {
   mistakesExpanded: false,
   timerIv: null,
   autoAdvanceTimer: null,
+  timerPaused: false,
   timeLeft: 15,
   lastTickSecond: 15,
   currentOptionsMap: [],
@@ -251,7 +256,7 @@ function checkEndOfRoundAchievements(accuracy: number, rankTier: string): void {
 /* ==================== MODALS & TELEGRAM BACK ==================== */
 
 function getOpenModalId(): string | null {
-  for (const id of ['modalProgress', 'modalAuthors']) {
+  for (const id of ['modalConfirmExit', 'modalProgress', 'modalAuthors']) {
     if (!el(id).classList.contains('hidden')) return id;
   }
   return null;
@@ -261,6 +266,10 @@ function syncTelegramBackButton(): void {
   const openModalId = getOpenModalId();
   if (openModalId) {
     tg.setBackButton(true, () => closeModal(openModalId));
+    return;
+  }
+  if (gameState.screen === 'PLAYING') {
+    tg.setBackButton(true, () => requestReturnToMenu());
     return;
   }
   if (gameState.screen !== 'TITLE_MENU') {
@@ -282,10 +291,25 @@ function openModal(id: string): void {
 function closeModal(id: string): void {
   sfx.click();
   el(id).classList.add('hidden');
+  if (id === 'modalConfirmExit') {
+    gameState.timerPaused = false;
+  }
   if (!getOpenModalId()) {
     document.body.classList.remove('modal-open');
   }
   syncTelegramBackButton();
+}
+
+function requestReturnToMenu(): void {
+  if (
+    gameState.screen === 'PLAYING' &&
+    (gameState.answeredCount > 0 || gameState.mode === 'blitz20' || gameState.usedAnyLifeline)
+  ) {
+    gameState.timerPaused = true;
+    openModal('modalConfirmExit');
+    return;
+  }
+  returnToMenu();
 }
 
 /* ==================== MENU UI ==================== */
@@ -445,6 +469,11 @@ function applyLanguageUI(): void {
   el('tabBtnOverview').textContent = t.tabProgressOverview;
   el('tabBtnAchievements').textContent = t.tabProgressAch;
 
+  el('lblConfirmExitTitle').textContent = t.confirmExitTitle;
+  el('lblConfirmExitDesc').textContent = t.confirmExitDesc;
+  el('btnConfirmExitCancel').textContent = t.confirmExitStay;
+  el('btnConfirmExitLeave').textContent = t.confirmExitLeave;
+
   renderShowsPickerGrid();
   updateMenuStateUI();
 
@@ -513,6 +542,8 @@ function startGame(options?: {
   sfx.click();
   tg.impact('medium');
   clearTimers();
+  confetti.stop();
+  gameState.timerPaused = false;
 
   let targetMode: GameModeId;
   if (options?.overrideMode) {
@@ -577,8 +608,19 @@ function startGame(options?: {
   renderQuestion();
 }
 
+function replayQuestionTransition(): void {
+  const qEl = el('questionText');
+  const gridEl = el('answersGrid');
+  qEl.classList.remove('question-enter');
+  gridEl.classList.remove('question-enter');
+  void qEl.offsetWidth;
+  qEl.classList.add('question-enter');
+  gridEl.classList.add('question-enter');
+}
+
 function renderQuestion(): void {
   clearTimers();
+  gameState.timerPaused = false;
   gameState.answeredCurrent = false;
   gameState.shieldActive = false;
   gameState.used5050Current = false;
@@ -656,6 +698,8 @@ function renderQuestion(): void {
     }
   });
 
+  replayQuestionTransition();
+
   const timerWrap = el('hudTimerWrap');
   const timerBar = el('hudTimerBar');
   timerWrap.classList.remove('timer-urgent');
@@ -667,6 +711,7 @@ function renderQuestion(): void {
     timerBar.style.transform = 'scaleX(1)';
 
     gameState.timerIv = window.setInterval(() => {
+      if (gameState.timerPaused) return;
       gameState.timeLeft = Math.max(0, gameState.timeLeft - 0.1);
       timerBar.style.transform = `scaleX(${Math.max(0, gameState.timeLeft / 15)})`;
 
@@ -908,9 +953,10 @@ function finishGame(): void {
     }
   }
 
+  gameState.timerPaused = false;
   gameState.lastRunWasNewRecord = isNewRecord;
   gameState.mistakesExpanded = false;
-  savePlayerStats(playerStats);
+  savePlayerStats(playerStats, true);
 
   if (isNewRecord) {
     sfx.newRecord();
@@ -927,6 +973,10 @@ function finishGame(): void {
   setHeaderForScreen('ROUND_SUMMARY');
   syncTelegramBackButton();
   scrollToTop();
+
+  if (isNewRecord || rank.tier === 'hokage' || (acc === 100 && answered >= 5)) {
+    confetti.burst();
+  }
 }
 
 function renderResultsDetails(): void {
@@ -1095,6 +1145,12 @@ function returnToMenu(): void {
   sfx.click();
   tg.impact('light');
   clearTimers();
+  confetti.stop();
+  gameState.timerPaused = false;
+  el('modalConfirmExit').classList.add('hidden');
+  if (!getOpenModalId()) {
+    document.body.classList.remove('modal-open');
+  }
   gameState.screen = 'TITLE_MENU';
 
   const appRoot = el('appRoot');
@@ -1292,10 +1348,21 @@ function bootstrap(): void {
 
   document.addEventListener('visibilitychange', () => {
     sfx.setSystemMute(document.hidden);
+    if (document.hidden) {
+      flushTelegramCloudSync(playerStats);
+    }
   });
 
   setHeaderForScreen('TITLE_MENU');
   applyLanguageUI();
+
+  // Background non-blocking sync with Telegram CloudStorage
+  void syncStatsWithTelegramCloud(playerStats, (merged) => {
+    playerStats = merged;
+    sfx.enabled = playerStats.soundEnabled;
+    el<HTMLInputElement>('chkShowFacts').checked = playerStats.showFacts;
+    applyLanguageUI();
+  });
 
   // Header controls
   el('btnToggleLang').addEventListener('click', () => {
@@ -1316,7 +1383,7 @@ function bootstrap(): void {
 
   el('btnOpenProgress').addEventListener('click', () => openModal('modalProgress'));
   el('btnOpenAuthors').addEventListener('click', () => openModal('modalAuthors'));
-  el('btnBackToMenu').addEventListener('click', returnToMenu);
+  el('btnBackToMenu').addEventListener('click', requestReturnToMenu);
 
   // Menu tabs (Modes vs By Show)
   el('menuTabModes').addEventListener('click', () => {
@@ -1475,7 +1542,15 @@ function bootstrap(): void {
     });
   });
 
-  ['modalProgress', 'modalAuthors'].forEach((id) => {
+  el('btnConfirmExitCancel').addEventListener('click', () => {
+    closeModal('modalConfirmExit');
+  });
+
+  el('btnConfirmExitLeave').addEventListener('click', () => {
+    returnToMenu();
+  });
+
+  ['modalProgress', 'modalAuthors', 'modalConfirmExit'].forEach((id) => {
     el(id).addEventListener('click', (e) => {
       if (e.target === el(id)) closeModal(id);
     });

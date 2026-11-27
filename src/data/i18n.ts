@@ -65,6 +65,10 @@ export interface I18nStrings {
   classicRuleNote: string;
   marathonRuleNote: string;
   questionsShort: (n: number) => string;
+  confirmExitTitle: string;
+  confirmExitDesc: string;
+  confirmExitStay: string;
+  confirmExitLeave: string;
 }
 
 export const I18N: Record<Lang, I18nStrings> = {
@@ -138,6 +142,10 @@ export const I18N: Record<Lang, I18nStrings> = {
     classicRuleNote: '50 случайных вопросов · комбо до x3',
     marathonRuleNote: 'Вся база из 150 вопросов · комбо до x3',
     questionsShort: (n) => `${n} вопр.`,
+    confirmExitTitle: 'ВЫЙТИ В МЕНЮ?',
+    confirmExitDesc: 'Прогресс текущего раунда не сохранится.',
+    confirmExitStay: 'ПРОДОЛЖИТЬ',
+    confirmExitLeave: 'ВЫЙТИ',
   },
   en: {
     langBtn: 'EN',
@@ -209,5 +217,9 @@ export const I18N: Record<Lang, I18nStrings> = {
     classicRuleNote: '50 shuffled questions · up to x3 combo',
     marathonRuleNote: 'All 150 questions · up to x3 combo',
     questionsShort: (n) => `${n} q`,
+    confirmExitTitle: 'EXIT TO MENU?',
+    confirmExitDesc: 'Your current round progress will be lost.',
+    confirmExitStay: 'CONTINUE',
+    confirmExitLeave: 'EXIT',
   },
 };

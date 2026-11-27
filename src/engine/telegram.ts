@@ -18,6 +18,15 @@ interface TgUser {
   username?: string;
 }
 
+interface TgCloudStorage {
+  getItem?: (key: string, cb: (err: string | null, value?: string) => void) => void;
+  getItems?: (
+    keys: string[],
+    cb: (err: string | null, values?: Record<string, string>) => void
+  ) => void;
+  setItem?: (key: string, value: string, cb?: (err: string | null, stored?: boolean) => void) => void;
+}
+
 interface TelegramWebApp {
   ready?: () => void;
   expand?: () => void;
@@ -25,8 +34,10 @@ interface TelegramWebApp {
   setHeaderColor?: (color: string) => void;
   setBackgroundColor?: (color: string) => void;
   openTelegramLink?: (url: string) => void;
+  isVersionAtLeast?: (version: string) => boolean;
   HapticFeedback?: TgHapticFeedback;
   BackButton?: TgBackButton;
+  CloudStorage?: TgCloudStorage;
   initDataUnsafe?: {
     user?: TgUser;
   };
@@ -49,6 +60,53 @@ class TelegramBridge {
 
   public isTelegram(): boolean {
     return Boolean(this.webApp && (this.webApp.initDataUnsafe?.user || this.webApp.HapticFeedback));
+  }
+
+  public hasCloudStorage(): boolean {
+    const wa = this.webApp;
+    if (!wa || !wa.CloudStorage) return false;
+    if (wa.isVersionAtLeast && !wa.isVersionAtLeast('6.9')) return false;
+    return this.isTelegram();
+  }
+
+  public cloudGetItems(keys: string[]): Promise<Record<string, string> | null> {
+    return new Promise((resolve) => {
+      if (!this.hasCloudStorage() || !this.webApp?.CloudStorage?.getItems) {
+        resolve(null);
+        return;
+      }
+      try {
+        this.webApp.CloudStorage.getItems(keys, (err, values) => {
+          if (err || !values) {
+            resolve(null);
+            return;
+          }
+          resolve(values);
+        });
+      } catch {
+        resolve(null);
+      }
+    });
+  }
+
+  public cloudSetItem(key: string, value: string): Promise<boolean> {
+    return new Promise((resolve) => {
+      if (!this.hasCloudStorage() || !this.webApp?.CloudStorage?.setItem) {
+        resolve(false);
+        return;
+      }
+      if (value.length > 4090) {
+        resolve(false);
+        return;
+      }
+      try {
+        this.webApp.CloudStorage.setItem(key, value, (err, stored) => {
+          resolve(!err && stored !== false);
+        });
+      } catch {
+        resolve(false);
+      }
+    });
   }
 
   public init(): void {
