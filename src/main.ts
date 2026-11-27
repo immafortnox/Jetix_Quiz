@@ -1584,4 +1584,15 @@ function bootstrap(): void {
   });
 }
 
-window.addEventListener('DOMContentLoaded', bootstrap);
+let hasBootstrapped = false;
+function safeBootstrap(): void {
+  if (hasBootstrapped) return;
+  hasBootstrapped = true;
+  bootstrap();
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', safeBootstrap, { once: true });
+} else {
+  safeBootstrap();
+}

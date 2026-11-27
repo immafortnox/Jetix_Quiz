@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#DCDCDC" />
+  <title>JETIX: КВИЗ / JETIX QUIZ</title>
+  <meta name="description" content="Интерактивная двуязычная викторина по культовым мультсериалам телеканала Jetix: 150 выверенных вопросов с фактами, 4 режима, выбор по сериалам, прогресс, достижения и разбор ошибок." />
+  <meta property="og:title" content="JETIX: КВИЗ / JETIX QUIZ" />
+  <meta property="og:description" content="Интерактивная двуязычная викторина по культовым мультсериалам телеканала Jetix: 150 выверенных вопросов с фактами, 4 режима, выбор по сериалам, прогресс, достижения и разбор ошибок." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Russo+One&display=swap" rel="stylesheet" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+  <div id="toastStack" class="toast-stack" aria-live="polite"></div>
+
+  <div id="appRoot" class="bg-menu-screen">
+    <!-- TOP HEADER -->
+    <header id="topHeader" class="top-header">
+      <div id="hudLeftMenu" class="hud-group hud-left-menu">
+        <span id="menuArchiveHeader" class="menu-archive-kicker tabular-nums"></span>
+      </div>
+
+      <div id="hudLeftGame" class="hud-stat-box hud-score-box hidden">
+        <div id="lblScoreHud" class="hud-label font-jetix-display">БАЛЛЫ</div>
+        <div id="hudScoreVal" class="hud-value font-jetix-display tabular-nums">0</div>
+        <div id="hudComboBadge" class="combo-badge font-jetix-body hidden tabular-nums">СЕРИЯ x2</div>
+      </div>
+
+      <div id="hudCenterGame" class="hud-stat-box hud-center-box hidden">
+        <div id="lblQuestionHud" class="hud-label hud-label-sm font-jetix-display">ВОПРОС</div>
+        <div id="hudQuestionCounter" class="hud-value hud-value-sm font-jetix-display tabular-nums">1/50</div>
+        <div id="hudTimerWrap" class="timer-wrap hidden">
+          <div id="hudTimerBar" class="timer-bar"></div>
+        </div>
+        <div id="hudLivesWrap" class="hud-lives hidden"></div>
+      </div>
+
+      <div class="hud-group hud-actions">
+        <button id="btnToggleLang" type="button" class="jetix-btn-sm" title="RU / EN">
+          <span id="langBtnTxt">RU</span>
+        </button>
+        <button id="btnToggleSound" type="button" class="jetix-btn-sm icon-only" aria-label="Sound" title="Звук">
+          <span id="soundIconWrap" class="btn-svg-wrap"></span>
+        </button>
+        <button id="btnOpenProgress" type="button" class="jetix-btn-sm" title="Прогресс">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+            <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+            <path d="M4 22h16" />
+            <path d="M18 2H6v7a6 6 0 0 0 12 0V2z" />
+          </svg>
+          <span id="lblProgressBtn" class="btn-label-desktop">ПРОГРЕСС</span>
+        </button>
+        <button id="btnOpenAuthors" type="button" class="jetix-btn-sm icon-only" aria-label="Authors" title="Авторы">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="12" y1="16" x2="12" y2="12" />
+            <line x1="12" y1="8" x2="12.01" y2="8" />
+          </svg>
+        </button>
+        <button id="btnBackToMenu" type="button" class="jetix-btn-sm hidden" title="Меню">
+          <span id="lblMenuBtn">МЕНЮ</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ================= SCREEN 1: MAIN MENU ================= -->
+    <main id="screenMenu" class="screen-container menu-screen">
+      <div class="hero-logo-wrap">
+        <img id="heroMascotImg" src="" alt="Jetix Mascot" class="hero-mascot-img" />
+        <img id="heroTitleImg" src="" alt="JETIX QUIZ" class="hero-title-img" />
+      </div>
+
+      <div class="menu-card">
+        <div class="segmented-tabs" role="tablist">
+          <button id="menuTabModes" type="button" role="tab" aria-selected="true" class="seg-tab active">РЕЖИМЫ</button>
+          <button id="menuTabShows" type="button" role="tab" aria-selected="false" class="seg-tab">ПО СЕРИАЛАМ</button>
+        </div>
+
+        <!-- TAB 1: CLASSIC 4 MODES -->
+        <div id="menuPaneModes">
+          <div class="modes-grid-2x2">
+            <button id="modeBtn50" type="button" data-mode="classic50" class="mode-pill active">50 ВОПРОСОВ</button>
+            <button id="modeBtn150" type="button" data-mode="marathon150" class="mode-pill">ВСЕ 150</button>
+            <button id="modeBtnBlitz" type="button" data-mode="blitz20" class="mode-pill">БЛИЦ (20)</button>
+            <button id="modeBtnSurv" type="button" data-mode="survival" class="mode-pill">3 ЖИЗНИ</button>
+          </div>
+
+          <div class="mode-meta-strip font-jetix-body">
+            <div id="menuHighScoreBadge" class="mode-record-line tabular-nums"></div>
+            <div id="modeRuleNote" class="mode-rule-line"></div>
+          </div>
+        </div>
+
+        <!-- TAB 2: BY SHOW -->
+        <div id="menuPaneShows" class="hidden">
+          <div id="showsPickerGrid" class="shows-picker-grid"></div>
+        </div>
+
+        <div class="fact-toggle-row">
+          <label class="fact-toggle-label font-jetix-body">
+            <input id="chkShowFacts" type="checkbox" checked class="fact-checkbox" />
+            <span id="lblShowFacts">Показывать факты после ответа</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="start-btn-wrap">
+        <button id="btnStartGame" type="button" class="jetix-btn start-btn">ИГРАТЬ</button>
+      </div>
+    </main>
+
+    <!-- ================= SCREEN 2: ACTIVE GAMEPLAY ================= -->
+    <main id="screenGame" class="screen-container game-screen hidden">
+      <div class="lifelines-bar">
+        <button id="btnHint5050" type="button" class="jetix-btn-sm lifeline-btn">
+          50/50 (<span id="count5050" class="tabular-nums">3</span>)
+        </button>
+        <button id="btnHintShield" type="button" class="jetix-btn-sm lifeline-btn">
+          <span id="lblHintShield">ШАНС x2</span> (<span id="countShield" class="tabular-nums">2</span>)
+        </button>
+        <button id="btnHintSkip" type="button" class="jetix-btn-sm lifeline-btn">
+          <span id="lblHintSkip">ПРОПУСК</span> (<span id="countSkip" class="tabular-nums">2</span>)
+        </button>
+      </div>
+
+      <!-- ORIGINAL REFERENCE JETIX VISUAL CARD -->
+      <div class="jetix-frame-wrap">
+        <div id="questionVisualBox" class="visual-screen-box">
+          <div class="pulse-ring-1" aria-hidden="true"></div>
+          <div class="pulse-ring-2" aria-hidden="true"></div>
+          <div id="floatScoreLayer" class="float-score-layer"></div>
+          <div id="visualShowBadge" class="show-badge font-jetix-display">ШАМАН КИНГ</div>
+          <img id="visualMascotImg" src="" alt="Jetix" class="visual-mascot-img" />
+          <img id="visualTitleImg" src="" alt="JETIX QUIZ" class="visual-title-img" />
+          <div id="shieldActiveBanner" class="shield-banner hidden">ШАНС x2 АКТИВЕН</div>
+        </div>
+      </div>
+
+      <h2 id="questionText" class="question-title font-jetix-display"></h2>
+
+      <div id="factBanner" class="fact-banner hidden">
+        <div class="fact-text-wrap font-jetix-body">
+          <span id="factStatusBadge" class="fact-status-badge">ВЕРНО!</span>
+          <span id="factTextContent"></span>
+        </div>
+        <button id="btnNextQuestion" type="button" class="jetix-btn-sm next-btn">ДАЛЕЕ →</button>
+      </div>
+
+      <div id="answersGrid" class="answers-grid">
+        <button type="button" data-idx="0" class="ans-btn jetix-btn">
+          <span class="ans-label"></span>
+        </button>
+        <button type="button" data-idx="1" class="ans-btn jetix-btn">
+          <span class="ans-label"></span>
+        </button>
+        <button type="button" data-idx="2" class="ans-btn jetix-btn">
+          <span class="ans-label"></span>
+        </button>
+        <button type="button" data-idx="3" class="ans-btn jetix-btn">
+          <span class="ans-label"></span>
+        </button>
+      </div>
+    </main>
+
+    <!-- ================= SCREEN 3: RESULTS ================= -->
+    <main id="screenResults" class="screen-container results-screen hidden">
+      <div class="results-card">
+        <div class="results-rank-row">
+          <span id="lblYourRank" class="show-badge font-jetix-display results-rank-pill">ТВОЙ РАНГ</span>
+          <span id="resNewRecordBadge" class="new-record-tag font-jetix-display hidden">НОВЫЙ РЕКОРД</span>
+        </div>
+        <h2 id="resRankTitle" class="results-rank-title font-jetix-display">ДЖОНИН</h2>
+        <p id="resSubText" class="results-subtext font-jetix-body"></p>
+
+        <div id="resStatsGrid" class="results-stats-grid">
+          <div class="results-stat-item">
+            <div id="lblResScore" class="results-stat-label font-jetix-body">БАЛЛЫ</div>
+            <div id="resScore" class="results-stat-val results-stat-red font-jetix-display tabular-nums">0</div>
+          </div>
+          <div class="results-stat-item">
+            <div id="lblResAccuracy" class="results-stat-label font-jetix-body">ТОЧНОСТЬ</div>
+            <div id="resAccuracy" class="results-stat-val results-stat-dark font-jetix-display tabular-nums">0%</div>
+          </div>
+          <div class="results-stat-item">
+            <div id="lblResStreak" class="results-stat-label font-jetix-body">СЕРИЯ</div>
+            <div id="resBestStreak" class="results-stat-val results-stat-green font-jetix-display tabular-nums">0</div>
+          </div>
+          <div id="resSpeedCard" class="results-stat-item hidden">
+            <div id="lblResSpeed" class="results-stat-label font-jetix-body">СКОРОСТЬ</div>
+            <div id="resSpeedCount" class="results-stat-val results-stat-amber font-jetix-display tabular-nums">+0</div>
+          </div>
+        </div>
+
+        <div class="results-actions">
+          <button id="btnPlayAgain" type="button" class="jetix-btn results-action-primary">ЕЩЁ РАЗ</button>
+          <button id="btnShareResult" type="button" class="jetix-btn jetix-btn-secondary results-action-sec">ПОДЕЛИТЬСЯ</button>
+          <button id="btnResToMenu" type="button" class="jetix-btn jetix-btn-secondary results-action-menu">В МЕНЮ</button>
+        </div>
+
+        <div id="mistakeReviewFooter" class="mistake-review-footer">
+          <div id="noMistakesBanner" class="no-mistakes-banner font-jetix-body hidden"></div>
+          <div id="mistakeToggleRow" class="mistake-toggle-row hidden">
+            <button id="btnToggleMistakes" type="button" class="jetix-btn-sm is-muted"></button>
+            <button id="btnRetryMistakes" type="button" class="jetix-btn-sm"></button>
+          </div>
+          <div id="mistakeDrawer" class="mistake-drawer hidden">
+            <div id="mistakeList" class="mistake-list"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div class="bottom-spacer" aria-hidden="true"></div>
+  </div>
+
+  <!-- ================= MODAL: PROGRESS & ACHIEVEMENTS ================= -->
+  <div id="modalProgress" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="lblModalProgressTitle">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <h3 id="lblModalProgressTitle" class="modal-title font-jetix-display">ПРОГРЕСС</h3>
+        <button type="button" data-close-modal="modalProgress" class="jetix-btn-sm icon-only" aria-label="Close">✕</button>
+      </div>
+
+      <div class="segmented-tabs modal-tabs">
+        <button id="tabBtnOverview" type="button" class="seg-tab active">РЕКОРДЫ И ШОУ</button>
+        <button id="tabBtnAchievements" type="button" class="seg-tab">ДОСТИЖЕНИЯ</button>
+      </div>
+
+      <div id="progressSummaryLine" class="progress-summary-line font-jetix-body tabular-nums"></div>
+
+      <div class="modal-scroll-body">
+        <div id="panelProgressOverview"></div>
+        <div id="panelAchievements" class="achievements-grid hidden"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: AUTHORS ================= -->
+  <div id="modalAuthors" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="lblModalAuthorsTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="lblModalAuthorsTitle" class="modal-title font-jetix-display">АВТОРЫ</h3>
+        <button type="button" data-close-modal="modalAuthors" class="jetix-btn-sm icon-only" aria-label="Close">✕</button>
+      </div>
+
+      <div class="authors-links">
+        <a href="https://t.me/immafortnox" target="_blank" rel="noopener noreferrer" class="jetix-btn author-link-btn">
+          TG: @immafortnox
+        </a>
+        <a href="https://instagram.com/immafortnox" target="_blank" rel="noopener noreferrer" class="jetix-btn author-link-btn">
+          INSTA: @immafortnox
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: CONFIRM EXIT ================= -->
+  <div id="modalConfirmExit" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="lblConfirmExitTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="lblConfirmExitTitle" class="modal-title font-jetix-display">ВЫЙТИ В МЕНЮ?</h3>
+        <button type="button" data-close-modal="modalConfirmExit" class="jetix-btn-sm icon-only" aria-label="Close">✕</button>
+      </div>
+
+      <p id="lblConfirmExitDesc" class="confirm-exit-desc font-jetix-body">
+        Прогресс текущего раунда не сохранится.
+      </p>
+
+      <div class="confirm-exit-actions">
+        <button id="btnConfirmExitCancel" type="button" class="jetix-btn">ПРОДОЛЖИТЬ</button>
+        <button id="btnConfirmExitLeave" type="button" class="jetix-btn jetix-btn-secondary">ВЫЙТИ</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
