@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <meta name="theme-color" content="#DCDCDC" />
+  <meta name="theme-color" content="#D6D6D6" />
   <title>JETIX: КВИЗ / JETIX QUIZ</title>
   <meta name="description" content="Интерактивная двуязычная викторина по культовым мультсериалам телеканала Jetix: 150 выверенных вопросов с фактами, 4 режима, выбор по сериалам, прогресс, достижения и разбор ошибок." />
   <meta property="og:title" content="JETIX: КВИЗ / JETIX QUIZ" />
@@ -27,16 +27,18 @@
       <div id="hudLeftGame" class="hud-stat-box hud-score-box hidden">
         <div id="lblScoreHud" class="hud-label font-jetix-display">БАЛЛЫ</div>
         <div id="hudScoreVal" class="hud-value font-jetix-display tabular-nums">0</div>
-        <div id="hudComboBadge" class="combo-badge font-jetix-body hidden tabular-nums">СЕРИЯ x2</div>
+        <div id="hudComboBadge" class="combo-badge font-jetix-body is-invisible tabular-nums">СЕРИЯ x2</div>
       </div>
 
       <div id="hudCenterGame" class="hud-stat-box hud-center-box hidden">
         <div id="lblQuestionHud" class="hud-label hud-label-sm font-jetix-display">ВОПРОС</div>
         <div id="hudQuestionCounter" class="hud-value hud-value-sm font-jetix-display tabular-nums">1/50</div>
-        <div id="hudTimerWrap" class="timer-wrap hidden">
-          <div id="hudTimerBar" class="timer-bar"></div>
+        <div class="hud-sub-slot">
+          <div id="hudTimerWrap" class="timer-wrap hidden">
+            <div id="hudTimerBar" class="timer-bar"></div>
+          </div>
+          <div id="hudLivesWrap" class="hud-lives hidden"></div>
         </div>
-        <div id="hudLivesWrap" class="hud-lives hidden"></div>
       </div>
 
       <div class="hud-group hud-actions">
@@ -71,8 +73,8 @@
     <!-- ================= SCREEN 1: MAIN MENU ================= -->
     <main id="screenMenu" class="screen-container menu-screen">
       <div class="hero-logo-wrap">
-        <img id="heroMascotImg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="Jetix Mascot" class="hero-mascot-img" />
-        <img id="heroTitleImg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="JETIX QUIZ" class="hero-title-img" />
+        <img id="heroMascotImg" width="345" height="252" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 345 252'/%3E" alt="Jetix Mascot" class="hero-mascot-img" />
+        <img id="heroTitleImg" width="540" height="188" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 188'/%3E" alt="JETIX QUIZ" class="hero-title-img" />
       </div>
 
       <div class="menu-card">
@@ -81,24 +83,26 @@
           <button id="menuTabShows" type="button" role="tab" aria-selected="false" class="seg-tab">ПО СЕРИАЛАМ</button>
         </div>
 
-        <!-- TAB 1: CLASSIC 4 MODES -->
-        <div id="menuPaneModes">
-          <div class="modes-grid-2x2">
-            <button id="modeBtn50" type="button" data-mode="classic50" class="mode-pill active">50 ВОПРОСОВ</button>
-            <button id="modeBtn150" type="button" data-mode="marathon150" class="mode-pill">ВСЕ 150</button>
-            <button id="modeBtnBlitz" type="button" data-mode="blitz20" class="mode-pill">БЛИЦ (20)</button>
-            <button id="modeBtnSurv" type="button" data-mode="survival" class="mode-pill">3 ЖИЗНИ</button>
+        <div class="menu-pane-stage">
+          <!-- TAB 1: CLASSIC 4 MODES -->
+          <div id="menuPaneModes" class="menu-pane menu-pane-modes">
+            <div class="modes-grid-2x2">
+              <button id="modeBtn50" type="button" data-mode="classic50" class="mode-pill active">50 ВОПРОСОВ</button>
+              <button id="modeBtn150" type="button" data-mode="marathon150" class="mode-pill">ВСЕ 150</button>
+              <button id="modeBtnBlitz" type="button" data-mode="blitz20" class="mode-pill">БЛИЦ (20)</button>
+              <button id="modeBtnSurv" type="button" data-mode="survival" class="mode-pill">3 ЖИЗНИ</button>
+            </div>
+
+            <div class="mode-meta-strip font-jetix-body">
+              <div id="menuHighScoreBadge" class="mode-record-line tabular-nums"></div>
+              <div id="modeRuleNote" class="mode-rule-line"></div>
+            </div>
           </div>
 
-          <div class="mode-meta-strip font-jetix-body">
-            <div id="menuHighScoreBadge" class="mode-record-line tabular-nums"></div>
-            <div id="modeRuleNote" class="mode-rule-line"></div>
+          <!-- TAB 2: BY SHOW -->
+          <div id="menuPaneShows" class="menu-pane menu-pane-shows hidden">
+            <div id="showsPickerGrid" class="shows-picker-grid"></div>
           </div>
-        </div>
-
-        <!-- TAB 2: BY SHOW -->
-        <div id="menuPaneShows" class="hidden">
-          <div id="showsPickerGrid" class="shows-picker-grid"></div>
         </div>
 
         <div class="fact-toggle-row">
@@ -135,21 +139,13 @@
           <div class="pulse-ring-2" aria-hidden="true"></div>
           <div id="floatScoreLayer" class="float-score-layer"></div>
           <div id="visualShowBadge" class="show-badge font-jetix-display">ШАМАН КИНГ</div>
-          <img id="visualMascotImg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="Jetix" class="visual-mascot-img" />
-          <img id="visualTitleImg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="JETIX QUIZ" class="visual-title-img" />
+          <img id="visualMascotImg" width="345" height="252" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 345 252'/%3E" alt="Jetix" class="visual-mascot-img" />
+          <img id="visualTitleImg" width="540" height="188" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 188'/%3E" alt="JETIX QUIZ" class="visual-title-img" />
           <div id="shieldActiveBanner" class="shield-banner hidden">ШАНС x2 АКТИВЕН</div>
         </div>
       </div>
 
       <h2 id="questionText" class="question-title font-jetix-display"></h2>
-
-      <div id="factBanner" class="fact-banner hidden">
-        <div class="fact-text-wrap font-jetix-body">
-          <span id="factStatusBadge" class="fact-status-badge">ВЕРНО!</span>
-          <span id="factTextContent"></span>
-        </div>
-        <button id="btnNextQuestion" type="button" class="jetix-btn-sm next-btn">ДАЛЕЕ →</button>
-      </div>
 
       <div id="answersGrid" class="answers-grid">
         <button type="button" data-idx="0" class="ans-btn jetix-btn">
@@ -164,6 +160,14 @@
         <button type="button" data-idx="3" class="ans-btn jetix-btn">
           <span class="ans-label"></span>
         </button>
+      </div>
+
+      <div id="factBanner" class="fact-banner hidden">
+        <div class="fact-text-wrap font-jetix-body">
+          <span id="factStatusBadge" class="fact-status-badge">ВЕРНО!</span>
+          <span id="factTextContent"></span>
+        </div>
+        <button id="btnNextQuestion" type="button" class="jetix-btn-sm next-btn">ДАЛЕЕ →</button>
       </div>
     </main>
 
@@ -197,7 +201,7 @@
         </div>
 
         <div class="results-actions">
-          <button id="btnPlayAgain" type="button" class="jetix-btn results-action-primary">ЕЩЁ РАЗ</button>
+          <button id="btnPlayAgain" type="button" class="jetix-btn results-action-primary">ЕЩЕ РАЗ</button>
           <button id="btnShareResult" type="button" class="jetix-btn jetix-btn-secondary results-action-sec">ПОДЕЛИТЬСЯ</button>
           <button id="btnResToMenu" type="button" class="jetix-btn jetix-btn-secondary results-action-menu">В МЕНЮ</button>
         </div>
@@ -214,8 +218,6 @@
         </div>
       </div>
     </main>
-
-    <div class="bottom-spacer" aria-hidden="true"></div>
   </div>
 
   <!-- ================= MODAL: PROGRESS & ACHIEVEMENTS ================= -->

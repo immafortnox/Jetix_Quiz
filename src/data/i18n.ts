@@ -74,7 +74,7 @@ export interface I18nStrings {
 export const I18N: Record<Lang, I18nStrings> = {
   ru: {
     langBtn: 'RU',
-    soundTitleOn: 'Звук включён',
+    soundTitleOn: 'Звук включен',
     soundTitleOff: 'Звук выключен',
     menuBtn: 'МЕНЮ',
     authorsBtn: 'АВТОРЫ',
@@ -107,7 +107,7 @@ export const I18N: Record<Lang, I18nStrings> = {
     resAccLbl: 'ТОЧНОСТЬ',
     resStreakLbl: 'СЕРИЯ',
     resSpeedLbl: 'СКОРОСТЬ',
-    playAgainBtn: 'ЕЩЁ РАЗ',
+    playAgainBtn: 'ЕЩЕ РАЗ',
     toMenuBtn: 'В МЕНЮ',
     shareBtn: 'ПОДЕЛИТЬСЯ',
     shareCopied: 'Результат скопирован',

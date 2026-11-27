@@ -24,7 +24,7 @@ const RANK_COPY: Record<Lang, Record<RankTier, { title: string; sub: string }>> 
     },
     genin: {
       title: 'ГЕНИН',
-      sub: 'Хорошая база, но главные испытания ещё впереди.',
+      sub: 'Хорошая база, но главные испытания еще впереди.',
     },
     academy: {
       title: 'УЧЕНИК АКАДЕМИИ',

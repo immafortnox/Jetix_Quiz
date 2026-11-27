@@ -35,6 +35,7 @@ interface TelegramWebApp {
   disableVerticalSwipes?: () => void;
   setHeaderColor?: (color: string) => void;
   setBackgroundColor?: (color: string) => void;
+  setBottomBarColor?: (color: string) => void;
   openTelegramLink?: (url: string) => void;
   isVersionAtLeast?: (version: string) => boolean;
   HapticFeedback?: TgHapticFeedback;
@@ -152,8 +153,13 @@ class TelegramBridge {
     });
     safeCall(() => {
       if (!wa.isVersionAtLeast || wa.isVersionAtLeast('6.1')) {
-        wa.setHeaderColor?.('#DCDCDC');
-        wa.setBackgroundColor?.('#DCDCDC');
+        wa.setHeaderColor?.('#D6D6D6');
+        wa.setBackgroundColor?.('#D6D6D6');
+      }
+    });
+    safeCall(() => {
+      if (!wa.isVersionAtLeast || wa.isVersionAtLeast('7.10')) {
+        wa.setBottomBarColor?.('#D6D6D6');
       }
     });
   }

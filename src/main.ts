@@ -662,15 +662,15 @@ function renderQuestion(): void {
   el('floatScoreLayer').innerHTML = '';
 
   setMascotMood(gameState.streak >= 3 ? 'streak' : 'idle');
-  scrollToTop();
+  if (window.scrollY > 4) scrollToTop();
 
   const comboEl = el('hudComboBadge');
   if (gameState.streak >= 3) {
     const mult = Math.min(3, 1 + Math.floor(gameState.streak / 3));
     comboEl.textContent = `${t.streakPrefix} x${mult} (${gameState.streak})`;
-    comboEl.classList.remove('hidden');
+    comboEl.classList.remove('is-invisible');
   } else {
-    comboEl.classList.add('hidden');
+    comboEl.classList.add('is-invisible');
   }
 
   const livesWrap = el('hudLivesWrap');
@@ -890,9 +890,9 @@ function handleAnswer(clickedIdx: number): void {
   if (gameState.streak >= 3) {
     const mult = Math.min(3, 1 + Math.floor(gameState.streak / 3));
     comboEl.textContent = `${t.streakPrefix} x${mult} (${gameState.streak})`;
-    comboEl.classList.remove('hidden');
+    comboEl.classList.remove('is-invisible');
   } else {
-    comboEl.classList.add('hidden');
+    comboEl.classList.add('is-invisible');
   }
 
   const factText = lang === 'en' ? qObj.fact_en : qObj.fact;
