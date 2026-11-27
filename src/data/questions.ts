@@ -33,8 +33,8 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "KORORO"
     ],
     "ans": 1,
-    "fact": "При жизни Амидамару прозвали «Демоном» за то, что в последнем бою он в одиночку сломал десятки мечей вражеских самураев.",
-    "fact_en": "During his lifetime, Amidamaru earned a fierce reputation after breaking dozens of enemy swords in his final battle."
+    "fact": "При жизни Амидамару был легендарным самураем XV века, который отказался предать друга Мосукэ и в одиночку сражался против армии своего господина, пока его меч не сломался.",
+    "fact_en": "In life, Amidamaru was a legendary 15th-century samurai who refused to betray his friend Mosuke and fought his lord's army alone until his blade broke."
   },
   {
     "id": 2,
@@ -84,7 +84,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "id": 4,
     "cat": "Шаман Кинг",
     "cat_en": "Shaman King",
-    "q": "КАКОЕ ИМЯ В ДУБЛЯЖЕ JETIX ПОЛУЧИЛ ЛУЧШИЙ ДРУГ ЙО АСАКУРЫ?",
+    "q": "КАКОЕ ИМЯ В ДУБЛЯЖЕ JETIX ПОЛУЧИЛ НЕВЫСОКИЙ ЛУЧШИЙ ДРУГ ЙО АСАКУРЫ В ОЧКАХ?",
     "q_en": "WHAT WAS THE NAME OF YOH ASAKURA'S SHORT, BESPECTACLED BEST FRIEND IN THE DUB?",
     "opts": [
       "МОРТИ",
@@ -143,7 +143,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "NAVIGATOR"
     ],
     "ans": 0,
-    "fact": "Оракул рассылает расписание поединков и измеряет уровень духовной энергии шамана (фуреку).",
+    "fact": "Оракул рассылает расписание поединков и измеряет уровень духовной энергии шамана (фурёку).",
     "fact_en": "The Oracle Bell transmits match schedules and measures a shaman's Furyoku (spiritual energy level)."
   },
   {
@@ -153,7 +153,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "q": "КТО ЯВЛЯЕТСЯ НЕВЕСТОЙ И ТРЕНЕРОМ ЙО АСАКУРЫ?",
     "q_en": "WHO IS YOH ASAKURA'S FIANCEE AND STRICT TRAINER?",
     "opts": [
-      "АННА КЕЯМА",
+      "АННА КЁЯМА",
       "ДЖУН ТАО",
       "ТАМАРА",
       "ПИЛИКА"
@@ -165,7 +165,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "PILIKA"
     ],
     "ans": 0,
-    "fact": "Анна является медиумом-итако, способным вызывать духов и подчинять их с помощью четок из 1080 бусин.",
+    "fact": "Анна является медиумом-итако, способным вызывать духов и подчинять их с помощью чёток из 1080 бусин.",
     "fact_en": "Anna is an Itako medium capable of summoning spirits and binding them using her 1080 beads."
   },
   {
@@ -200,7 +200,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "ТОКАГЕРО",
       "ОРОЧИ",
       "КАМАИТАЧИ",
-      "ГЕКО"
+      "ГЕККО"
     ],
     "opts_en": [
       "TOKAGERO",
@@ -253,17 +253,17 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "CHROME"
     ],
     "ans": 0,
-    "fact": "Силва использует сразу пять духов-тотемов (орла, змею, бизона, койота и черепаху) и является дальним предком рода Асакура.",
+    "fact": "Силва использует сразу пять духов-тотемов (орла, змею, бизона, койота и черепаху) и является дальним родственником рода Асакура.",
     "fact_en": "Silva wields five totem spirits simultaneously (eagle, snake, bison, coyote, and turtle) and is a distant relative of the Asakura clan."
   },
   {
     "id": 12,
     "cat": "Шаман Кинг",
     "cat_en": "Shaman King",
-    "q": "КАКОЙ ПРЕДМЕТ ИСПОЛЬЗУЕТ ЛАЙСЕРГ ДИТЕЛ В КАЧЕСТВЕ ПРОВОДНИКА ДЛЯ СВОЕГО ДУХА ХЛОЭ (МОРФИН)?",
+    "q": "КАКОЙ ПРЕДМЕТ ИСПОЛЬЗУЕТ ЛАЙСЕРГ ДИТЕЛ В КАЧЕСТВЕ ПРОВОДНИКА ДЛЯ СВОЕГО ДУХА ХЛОИ (МОРФИН)?",
     "q_en": "WHAT OBJECT DOES LYSERG DIETHEL USE AS A MEDIUM FOR HIS SPIRIT CHLOE (MORPHINE)?",
     "opts": [
-      "МАЯТНИК НА ЦЕПОЧКЕ",
+      "КРИСТАЛЛИЧЕСКИЙ МАЯТНИК",
       "КАРМАННЫЕ ЧАСЫ",
       "СЕРЕБРЯНЫЙ КОМПАС",
       "КОЛЬЦО С РУБИНОМ"
@@ -275,7 +275,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "A RUBY RING"
     ],
     "ans": 0,
-    "fact": "С помощью биолокационного маятника и феи Хлоэ Лайсерг искал союзников и управлял траекторией атак.",
+    "fact": "С помощью биолокационного маятника и феи Хлои Лайсерг искал союзников и управлял траекторией атак.",
     "fact_en": "Using his dowsing pendulum and the poppy fairy spirit Chloe, Lyserg tracked allies and guided wire-thin attacks."
   },
   {
@@ -297,7 +297,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "TWO-TAILED CAT"
     ],
     "ans": 0,
-    "fact": "Четвертый Хокаге Минато Намикадзе ценой своей жизни запечатал Девятихвостого Лиса (Кураму) в новорожденном сыне.",
+    "fact": "Четвёртый Хокаге Минато Намикадзе ценой своей жизни запечатал Девятихвостого Лиса (Кураму) в новорождённом сыне.",
     "fact_en": "The Fourth Hokage, Minato Namikaze, sacrificed his life to seal the Nine-Tailed Fox (Kurama) inside his newborn son."
   },
   {
@@ -363,7 +363,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "AMATERASU"
     ],
     "ans": 0,
-    "fact": "Технику создал Четвертый Хокаге, потратив три года на совершенствование сферической формы вращения чакры.",
+    "fact": "Технику создал Четвёртый Хокаге, потратив три года на совершенствование сферической формы вращения чакры.",
     "fact_en": "The technique was invented by the Fourth Hokage, who spent three years perfecting its pure shape manipulation."
   },
   {
@@ -474,13 +474,13 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     ],
     "ans": 0,
     "fact": "Итачи вступил в АНБУ в 11 лет, а после трагедии клана покинул Коноху и присоединился к организации «Акацуки».",
-    "fact_en": "Itachi joined the ANBU Black Ops at age 11 and later left Konoha to infiltrate the Akatsuki organization."
+    "fact_en": "Itachi joined the ANBU Black Ops at age 11 and later left Konoha to join the Akatsuki organization."
   },
   {
     "id": 22,
     "cat": "Наруто",
     "cat_en": "Naruto",
-    "q": "КАКОЙ МЕЧНИК СКРЫТОГО ТУМАНА СТАЛ ПЕРВЫМ СЕРЬЕЗНЫМ ПРОТИВНИКОМ КОМАНДЫ №7 В СТРАНЕ ВОЛН?",
+    "q": "КАКОЙ МЕЧНИК СКРЫТОГО ТУМАНА СТАЛ ПЕРВЫМ СЕРЬЁЗНЫМ ПРОТИВНИКОМ КОМАНДЫ №7 В СТРАНЕ ВОЛН?",
     "q_en": "WHICH ROGUE SWORDSMAN OF THE MIST WAS TEAM 7'S FIRST MAJOR FOE IN THE LAND OF WAVES?",
     "opts": [
       "ЗАБУЗА МОМОЧИ",
@@ -495,7 +495,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "RAIGA KUROSUKI"
     ],
     "ans": 0,
-    "fact": "Забуза владел гигантским мечом Обезглавливателем, который восстанавливал свое лезвие за счет железа из крови врагов.",
+    "fact": "Забуза владел гигантским мечом Обезглавливателем, который восстанавливал своё лезвие за счёт железа из крови врагов.",
     "fact_en": "Zabuza wielded the Executioner's Blade, a giant sword capable of regenerating its edge using iron absorbed from blood."
   },
   {
@@ -528,9 +528,9 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "q_en": "WHAT SET ROCK LEE APART FROM ALMOST EVERY OTHER NINJA?",
     "opts": [
       "НЕ ВЛАДЕЛ НИНДЗЮЦУ И ГЕНДЗЮЦУ",
-      "НЕ МОГ БЕГАТЬ ПО ВОДЕ И СТЕНАМ",
+      "НЕ МОГ БЕГАТЬ ПО ВОДЕ И ДЕРЕВЬЯМ",
       "СРАЖАЛСЯ ТОЛЬКО В ТЕМНОТЕ",
-      "НЕ ПОЛЬЗОВАЛСЯ КУНАЯМИ В БОЮ"
+      "НЕ ПОЛЬЗОВАЛСЯ КУНАЯМИ И СЮРИКЕНАМИ"
     ],
     "opts_en": [
       "COULD NOT USE NINJUTSU OR GENJUTSU",
@@ -612,8 +612,8 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "id": 28,
     "cat": "Что с Энди?",
     "cat_en": "What's with Andy?",
-    "q": "КАК НАЗЫВАЕТСЯ КАНАДСКИЙ ГОРОДОК, В КОТОРОМ ЖИВЕТ ЭНДИ ЛАРКИН?",
-    "q_en": "WHAT IS THE NAME OF THE CANADIAN TOWN WHERE ANDY LARKIN LIVES?",
+    "q": "КАК НАЗЫВАЕТСЯ ВЫМЫШЛЕННЫЙ ГОРОДОК, В КОТОРОМ ЖИВЁТ ЭНДИ ЛАРКИН?",
+    "q_en": "WHAT IS THE NAME OF THE FICTIONAL TOWN WHERE ANDY LARKIN LIVES?",
     "opts": [
       "ИСТ-ГЕКЛ",
       "СИДАР-НОЛЛ",
@@ -639,14 +639,14 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "opts": [
       "ДЭННИ ПИКЕТТ",
       "МАЙКЛ ГРЮНВАЛЬД",
-      "ДЕННИС КОНРОЙ",
+      "ДЕННИС ЧАН",
       "АРТУР ВАНДЕРВОЛЛ"
     ],
     "opts_en": [
       "DANNY PICKETT",
       "MICHAEL GRUNEWALD",
       "DENNIS CHAN",
-      "ARTHUR KENNETH"
+      "ARTHUR VANDERWALL"
     ],
     "ans": 0,
     "fact": "Дэнни отвечает за подготовку реквизита и техническую часть всех масштабных пранков Энди.",
@@ -728,7 +728,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "КРЕЙГ БЕННЕТТ",
       "ДЖЕРВИС КОЛТРЕЙН",
       "МАРТИН БОНВИК",
-      "ФРЕДДИ ФЭЙ"
+      "ФРЕДДИ ФЕЙ"
     ],
     "opts_en": [
       "CRAIG BENNETT",
@@ -737,7 +737,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "FREDDIE FAY"
     ],
     "ans": 0,
-    "fact": "Самовлюбленный футболист Крейг Беннетт любуется собой в каждом зеркале и редко замечает знаки внимания Джен.",
+    "fact": "Самовлюблённый футболист Крейг Беннетт любуется собой в каждом зеркале и редко замечает знаки внимания Джен.",
     "fact_en": "Self-absorbed athlete Craig Bennett admires himself in every mirror and barely notices Jen's attempts to impress him."
   },
   {
@@ -759,7 +759,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "SIMON"
     ],
     "ans": 0,
-    "fact": "Подлиза Джервис с легким французским акцентом постоянно пытается выставить Энди неудачником перед Лори и учителями.",
+    "fact": "Подлиза Джервис с лёгким французским акцентом постоянно пытается выставить Энди неудачником перед Лори и учителями.",
     "fact_en": "Overachiever Jervis Coltrane constantly tries to upstage Andy in front of Lori and the school faculty."
   },
   {
@@ -879,7 +879,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "q": "КАКУЮ КОРОННУЮ ФРАЗУ ПОСТОЯННО ПРОИЗНОСИЛ ОТЕЦ ЛУИ АНДЕРСОНА?",
     "q_en": "WHAT WAS THE FAMOUS CATCHPHRASE OF LOUIE'S FATHER, ANDY ANDERSON?",
     "opts": [
-      "«Я ВСЕ СЛЫШАЛ!»",
+      "«Я ВСЁ СЛЫШАЛ!»",
       "«ЭТО МОЙ ГАЗОН!»",
       "«БЕГОМ В КРОВАТЬ!»",
       "«ДЕНЕГ НЕТ!»"
@@ -891,7 +891,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "'MONEY DOESN'T GROW ON TREES!'"
     ],
     "ans": 0,
-    "fact": "Стоило кому-то прошептать колкость в адрес отца даже в другой комнате, как Энди тут же отзывался фирменным: «Я все слышал!»",
+    "fact": "Стоило кому-то прошептать колкость в адрес отца даже в другой комнате, как Энди тут же отзывался фирменным: «Я всё слышал!»",
     "fact_en": "Whenever anyone whispered a remark about him from across the house, Andy immediately shouted, 'I heard that!'"
   },
   {
@@ -901,7 +901,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "q": "КАКОГО ЦВЕТА БЫЛ ЛЮБИМЫЙ АВТОМОБИЛЬ «РАМБЛЕР» (RAMBLER) ОТЦА ЛУИ?",
     "q_en": "WHAT COLOR WAS ANDY ANDERSON'S BELOVED RAMBLER AUTOMOBILE?",
     "opts": [
-      "ЗЕЛЕНОГО",
+      "ЗЕЛЁНОГО",
       "СИНЕГО",
       "КРАСНОГО",
       "БЕЛОГО"
@@ -913,7 +913,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "WHITE"
     ],
     "ans": 0,
-    "fact": "Старенький зеленый Rambler Classic был главной гордостью Энди Андерсона, который мыл и чинил его каждые выходные.",
+    "fact": "Старенький зелёный Rambler Classic был главной гордостью Энди Андерсона, который мыл и чинил его каждые выходные.",
     "fact_en": "The old green Rambler Classic was Andy Anderson's pride and joy, which he washed and tinkered with every weekend."
   },
   {
@@ -1008,13 +1008,13 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "id": 46,
     "cat": "Жизнь с Луи",
     "cat_en": "Life with Louie",
-    "q": "КАК ЗОВУТ ЛУЧШЕГО ДРУГА И ОДНОКЛАССНИКА ЛУИ, С КОТОРЫМ ОНИ РОДИЛИСЬ В ОДНОЙ БОЛЬНИЧНОЙ ПАЛАТЕ?",
-    "q_en": "WHAT IS THE NAME OF LOUIE'S SARCASTIC BEST FRIEND WHO WAS BORN IN THE SAME HOSPITAL ROOM AS HIM?",
+    "q": "КАК ЗОВУТ ВЫСОКОГО САРКАСТИЧНОГО ЛУЧШЕГО ДРУГА ЛУИ, КОТОРЫЙ ПОСТОЯННО ЕГО ПОДКАЛЫВАЕТ?",
+    "q_en": "WHAT IS THE NAME OF LOUIE'S TALL, SARCASTIC BEST FRIEND WHO CONSTANTLY TEASES HIM?",
     "opts": [
       "МАЙКЛ ГРЮНВАЛЬД",
       "ДЭННИ ПИКЕТТ",
       "АРТУР ВАНДЕРВОЛЛ",
-      "ФРЕДДИ ФЭЙ"
+      "ФРЕДДИ ФЕЙ"
     ],
     "opts_en": [
       "MICHAEL GRUNEWALD",
@@ -1023,8 +1023,8 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "FREDDIE FAY"
     ],
     "ans": 0,
-    "fact": "Майкл Грюнвальд и Луи дружат с самого рождения, хотя высокий и худощавый Грюнвальд постоянно подкалывает приятеля.",
-    "fact_en": "Michael Grunewald and Louie have been best friends since birth, though deadpan Michael constantly teases Louie."
+    "fact": "Майкл Грюнвальд из обеспеченной семьи — ближайший приятель Луи, обожающий подшучивать над ним с абсолютно невозмутимым лицом.",
+    "fact_en": "Coming from a well-off family, deadpan Michael Grunewald is Louie's closest friend and loves teasing him with a straight face."
   },
   {
     "id": 47,
@@ -1089,8 +1089,8 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "A TURTLE NAMED ROCKY"
     ],
     "ans": 0,
-    "fact": "В первой серии «Рыбка по имени Перец» Луи относился к золотой рыбке как к настоящему псу и даже гулял с аквариумом.",
-    "fact_en": "Louie treated his goldfish Pepper like a real dog and even carried the fishbowl around on walks."
+    "fact": "В серии «Рыбка по имени Перец» Луи относился к золотой рыбке как к настоящему псу и даже гулял с аквариумом.",
+    "fact_en": "In 'A Fish Called Pepper', Louie treated his goldfish like a real dog and even carried the fishbowl around on walks."
   },
   {
     "id": 50,
@@ -1140,8 +1140,8 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "id": 52,
     "cat": "Детки из класса 402",
     "cat_en": "The Kids from Room 402",
-    "q": "ОТКУДА РОДОМ УЧЕНИЦА ПОЛЛИ МАКШЕЙН, ГОВОРЯЩАЯ С АКЦЕНТОМ И ОБОЖАЮЩАЯ КОЗ?",
-    "q_en": "WHICH COUNTRY IS GOAT-LOVING STUDENT POLLY MCSHANE ORIGINALLY FROM?",
+    "q": "КОРНЯМИ ИЗ КАКОЙ СТРАНЫ ГОРДИТСЯ УЧЕНИЦА ПОЛЛИ МАКШЕЙН, ОБОЖАЮЩАЯ КОЗ?",
+    "q_en": "WHICH COUNTRY'S HERITAGE IS GOAT-LOVING STUDENT POLLY MCSHANE PROUD OF?",
     "opts": [
       "ИЗ ЛИТВЫ",
       "ИЗ ШОТЛАНДИИ",
@@ -1156,7 +1156,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     ],
     "ans": 0,
     "fact": "Полли гордится литовскими традициями, коллекционирует ложки и обожает свою козочку по кличке Шница.",
-    "fact_en": "Polly is fiercely proud of her Lithuanian heritage, collects spoons, and adores her pet goat Schnookums."
+    "fact_en": "Polly is fiercely proud of her Lithuanian heritage, collects spoons, and adores her pet goat Schnitzy."
   },
   {
     "id": 53,
@@ -1168,7 +1168,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "ДЖЕССИ МАККОЙ",
       "ВИННИ НАСТА",
       "АРТУР ВАНДЕРВОЛЛ",
-      "ФРЕДДИ ФЭЙ"
+      "ФРЕДДИ ФЕЙ"
     ],
     "opts_en": [
       "JESSE MCCOY",
@@ -1193,7 +1193,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "ДЭННИ ПИКЕТТ"
     ],
     "opts_en": [
-      "ARTHUR KENNETH VANDERWALL",
+      "ARTHUR VANDERWALL",
       "JESSE MCCOY",
       "VINNIE NASTA",
       "DANNY PICKETT"
@@ -1232,7 +1232,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "q_en": "WHO IS JESSE MCCOY'S BEST FRIEND AND FELLOW PRANKSTER IN ROOM 402?",
     "opts": [
       "ВИННИ НАСТА",
-      "ФРЕДДИ ФЭЙ",
+      "ФРЕДДИ ФЕЙ",
       "САНДЖЕЙ",
       "ПИГГИ"
     ],
@@ -1309,7 +1309,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "CRAIG"
     ],
     "ans": 0,
-    "fact": "Зак учится в корректирующем классе мистера Карла, а Джесси и Винни постоянно ищут обходные пути по коридорам.",
+    "fact": "Зак держит в страхе школьный двор и коридоры, из-за чего Джесси и Винни постоянно ищут обходные пути.",
     "fact_en": "Zack terrorizes the hallway and playground, forcing Jesse and Vinnie to constantly plan escape routes."
   },
   {
@@ -1338,7 +1338,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "id": 61,
     "cat": "Тотали Спайс!",
     "cat_en": "Totally Spies!",
-    "q": "КАК ЗОВУТ ТРЕХ ГЛАВНЫХ ГЕРОИНЬ МУЛЬТСЕРИАЛА «ТОТАЛИ СПАЙС!»?",
+    "q": "КАК ЗОВУТ ТРЁХ ГЛАВНЫХ ГЕРОИНЬ МУЛЬТСЕРИАЛА «ТОТАЛИ СПАЙС!»?",
     "q_en": "WHAT ARE THE NAMES OF THE THREE MAIN HEROINES OF 'TOTALLY SPIES!'?",
     "opts": [
       "СЭМ, КЛОВЕР И АЛЕКС",
@@ -1429,9 +1429,9 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "q": "КАКОГО ЦВЕТА ШПИОНСКИЙ КОМБИНЕЗОН НОСИТ СЭМ В МУЛЬТСЕРИАЛЕ «ТОТАЛИ СПАЙС!»?",
     "q_en": "WHAT COLOR CATSUIT DOES SAM WEAR ON MISSIONS?",
     "opts": [
-      "ЗЕЛЕНОГО",
+      "ЗЕЛЁНОГО",
       "КРАСНОГО",
-      "ЖЕЛТОГО",
+      "ЖЁЛТОГО",
       "СИНЕГО"
     ],
     "opts_en": [
@@ -1441,14 +1441,14 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "BLUE"
     ],
     "ans": 0,
-    "fact": "Сэм носит зеленый костюм, Кловер красный, Алекс желтый, а стажерка Бритни темно-синий.",
+    "fact": "Сэм носит зелёный костюм, Кловер — красный, Алекс — жёлтый, а Бритни — тёмно-синий.",
     "fact_en": "Sam wears green, Clover wears red, Alex wears yellow, and recurring spy Britney wears blue."
   },
   {
     "id": 66,
     "cat": "Тотали Спайс!",
     "cat_en": "Totally Spies!",
-    "q": "КАК ЗВАЛИ КОМПЬЮТЕРНУЮ СИСТЕМУ WOOHP В ТРЕТЬЕМ И ЧЕТВЕРТОМ СЕЗОНАХ, ВЫДАВАВШУЮ ШПИОНКАМ ГАДЖЕТЫ?",
+    "q": "КАК ЗВАЛИ КОМПЬЮТЕРНУЮ СИСТЕМУ WOOHP В ТРЕТЬЕМ И ЧЕТВЁРТОМ СЕЗОНАХ, ВЫДАВАВШУЮ ШПИОНКАМ ГАДЖЕТЫ?",
     "q_en": "WHAT WAS THE NAME OF WOOHP'S ARTIFICIAL INTELLIGENCE SYSTEM IN SEASONS 3 AND 4?",
     "opts": [
       "ГЛЭДИС",
@@ -1473,20 +1473,20 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "q": "КТО СОЗДАЛ ПРЕСТУПНЫЙ СИНДИКАТ ЛАМОС, ЧТОБЫ ОТОМСТИТЬ ДЖЕРРИ И WOOHP?",
     "q_en": "WHO FOUNDED THE EVIL ORGANIZATION L.A.M.O.S. TO TAKE REVENGE ON JERRY?",
     "opts": [
-      "ТЕРРЕНС, БРАТ ДЖЕРРИ",
+      "ТЕРЕНС, БРАТ ДЖЕРРИ",
       "ДИРЕКТОР ШКОЛЫ",
       "ОТЕЦ МЭНДИ",
       "БЫВШИЙ АГЕНТ ВОЗЛ"
     ],
     "opts_en": [
-      "TERENCE, JERRY’S TWIN",
+      "TERENCE, JERRY'S TWIN",
       "THE SCHOOL PRINCIPAL",
-      "MANDY’S FATHER",
+      "MANDY'S FATHER",
       "A ROGUE WOOHP AGENT"
     ],
     "ans": 0,
-    "fact": "Терренс Льюис сделал пластическую операцию и объединил старых врагов шпионок в одну организацию.",
-    "fact_en": "Terrence Lewis held a grudge against his twin brother Jerry since childhood and united the spies' worst foes."
+    "fact": "Теренс Льюис, брат-близнец Джерри, затаил на него обиду с детства и объединил старых врагов шпионок в одну организацию.",
+    "fact_en": "Terence Lewis held a grudge against his twin brother Jerry since childhood and united the spies' worst foes."
   },
   {
     "id": 68,
@@ -1507,8 +1507,8 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "THE CRYSTAL OF ELYON"
     ],
     "ans": 0,
-    "fact": "Оригинальное название команды W.I.T.C.H. сложено из первых букв имен пяти героинь: Will, Irma, Taranee, Cornelia, Hay Lin.",
-    "fact_en": "The title W.I.T.C.H. is an acronym formed from the first letters of Will, Irma, Taranee, Cornelia, and Hay Lin."
+    "fact": "Сердце Кандракара объединяет силы пяти стихий, позволяет девочкам перевоплощаться в Стражниц и закрывать порталы в Завесе.",
+    "fact_en": "The Heart of Kandrakar unites the five elements, lets the girls transform into Guardians, and seals portals in the Veil."
   },
   {
     "id": 69,
@@ -1517,9 +1517,9 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "q": "КАКОЙ СТИХИЕЙ УПРАВЛЯЕТ КОРНЕЛИЯ ХЕЙЛ?",
     "q_en": "WHICH ELEMENT DOES CORNELIA HALE COMMAND?",
     "opts": [
-      "ЗЕМЛЕЙ",
+      "ЗЕМЛЁЙ",
       "ВОДОЙ",
-      "ОГНЕМ",
+      "ОГНЁМ",
       "ВОЗДУХОМ"
     ],
     "opts_en": [
@@ -1563,34 +1563,34 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "opts": [
       "КАЛЕБ",
       "МЭТТ ОЛСЕН",
-      "ОЛДЕРН",
-      "ВАТЕРНОР"
+      "ОЛДАРН",
+      "ВАТЕК"
     ],
     "opts_en": [
       "CALEB",
       "MATT OLSEN",
-      "ALDERN",
+      "ALDARN",
       "VATHEK"
     ],
     "ans": 0,
-    "fact": "Изначально Калеб был обычным шептуном с полей Фобоса, который обрел человеческий облик и возглавил мятеж.",
-    "fact_en": "Caleb was originally a Murmurer from Phobos's court who developed independent willpower and led the rebellion."
+    "fact": "В мультсериале Калеб возглавил повстанцев Меридиана против Фобоса, а во втором сезоне узнал, что его матерью была сама Нерисса.",
+    "fact_en": "In the animated series, Caleb led the Meridian rebellion against Phobos and later discovered in season two that Nerissa was his mother."
   },
   {
     "id": 72,
     "cat": "Чародейки",
     "cat_en": "W.I.T.C.H.",
-    "q": "КАК ЗОВУТ ЗЕЛЕНОГО ПРОВОДНИКА-ПАСЛИНГА, КОТОРЫЙ УМЕЕТ НАХОДИТЬ ПОРТАЛЫ В ЗАВЕСЕ ПО ЗАПАХУ?",
+    "q": "КАК ЗОВУТ ЗЕЛЁНОГО ПРОВОДНИКА-ПАСЛИНГА, КОТОРЫЙ УМЕЕТ НАХОДИТЬ ПОРТАЛЫ В ЗАВЕСЕ ПО ЗАПАХУ?",
     "q_en": "WHAT IS THE NAME OF THE SMELLY GREEN PASSLING WHO SNIFFS OUT PORTALS IN THE VEIL?",
     "opts": [
       "БЛАНК",
       "ДЖИК",
-      "ХАГГЛЗ",
+      "МИСТЕР ХАГГЛЗ",
       "СНАК"
     ],
     "opts_en": [
       "BLUNK",
-      "JEFF",
+      "JEEK",
       "MR. HUGGLES",
       "SNUK"
     ],
@@ -1674,7 +1674,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "ДЫХАНИЕ АКИЛЛИАНЫ",
       "СМОГ",
       "ЛУЧ КСЕНОНА",
-      "МЕТА-ЧАКРА"
+      "РЁВ (THE ROAR)"
     ],
     "opts_en": [
       "THE BREATH OF AKILLIAN",
@@ -1683,7 +1683,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "THE ROAR"
     ],
     "ans": 0,
-    "fact": "У каждой планеты в сериале свой Поток: игроки Акиллианы используют голубое «Дыхание», а команда «Шэдоус» владеет темным «Смогом».",
+    "fact": "У каждой планеты в сериале свой Поток: игроки Акиллианы используют голубое «Дыхание», а команда «Шэдоус» владеет тёмным «Смогом».",
     "fact_en": "Each planet has its own Flux: the Snow Kids channel the blue Breath of Akillian, while the Shadows use the dark Smog."
   },
   {
@@ -1793,14 +1793,14 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "THE GOTHAM GAZETTE"
     ],
     "ans": 0,
-    "fact": "Главный редактор «Дейли Бьюгл» Джон Джона Джеймсон покупал у Питера снимки Человека-паука для разгромных статей.",
+    "fact": "Главный редактор «Дейли Бьюгл» Джей Джона Джеймсон покупал у Питера снимки Человека-паука для разгромных статей.",
     "fact_en": "Daily Bugle publisher J. Jonah Jameson bought Peter's Spider-Man photos to print front-page attacks against the hero."
   },
   {
     "id": 82,
     "cat": "Человек-паук (1994)",
     "cat_en": "Spider-Man (1994)",
-    "q": "В КОГО ПРЕВРАТИЛСЯ РЕПОРТЕР ЭДДИ БРОК ПОСЛЕ СЛИЯНИЯ С ИНОПЛАНЕТНЫМ ЧЕРНЫМ СИМБИОТОМ В «ЧЕЛОВЕКЕ-ПАУКЕ» (1994)?",
+    "q": "В КОГО ПРЕВРАТИЛСЯ РЕПОРТЁР ЭДДИ БРОК ПОСЛЕ СЛИЯНИЯ С ИНОПЛАНЕТНЫМ ЧЁРНЫМ СИМБИОТОМ В «ЧЕЛОВЕКЕ-ПАУКЕ» (1994)?",
     "q_en": "WHO DID REPORTER EDDIE BROCK BECOME AFTER BONDING WITH THE ALIEN SYMBIOTE IN 'SPIDER-MAN' (1994)?",
     "opts": [
       "В ВЕНОМА",
@@ -1815,8 +1815,8 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "MYSTERIO"
     ],
     "ans": 0,
-    "fact": "В культовом русском дубляже Венома также называли «Черной Смертью», а сам симбиот попал на Землю на шаттле с Луны.",
-    "fact_en": "In the classic Russian dub Venom was also called 'Black Death', after the symbiote arrived on Earth aboard a lunar shuttle."
+    "fact": "В культовом русском дубляже Венома также называли «Чёрной Смертью», а сам симбиот попал на Землю на шаттле Джона Джеймсона после экспедиции к астероиду.",
+    "fact_en": "In the classic Russian dub Venom was also called 'Black Death', after the symbiote reached Earth aboard John Jameson's space shuttle from an asteroid mission."
   },
   {
     "id": 83,
@@ -1826,19 +1826,19 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "q_en": "WHICH TWO PETS BREAK THE SORCERERS' CURSES IN EVERY EPISODE OF 'WUNSCHPUNSCH'?",
     "opts": [
       "КОТ МЯУРИЦИО И ВОРОН ЯКОБ",
-      "ПЕС БРЕЙН И КОТ ЛУКСОР",
+      "ПЁС БРЕЙН И КОТ ЛУКСОР",
       "КРЫСА СНАК И КОТ ИК",
       "ДВА РОБОТА-ШПИОНА"
     ],
     "opts_en": [
-      "MAURICIO THE CAT AND JACOB THE RAVEN",
+      "MAURIZIO THE CAT AND JACOB THE RAVEN",
       "BRAIN THE DOG AND LUXOR THE CAT",
       "SNUK THE RAT AND EEK THE CAT",
       "TWO ROBOT SPIES"
     ],
     "ans": 0,
     "fact": "Кот Мяурицио и ворон Якоб тайно работают на Совет животных и спасают город от проклятий Бубоника и Тирании.",
-    "fact_en": "Mauricio and Jacob are undercover agents of the High Council of Animals assigned to thwart their masters."
+    "fact_en": "Maurizio and Jacob are undercover agents of the High Council of Animals assigned to thwart their masters."
   },
   {
     "id": 84,
@@ -1936,7 +1936,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "q_en": "WHAT IS THE NAME OF THE BOY IN 'KID VS. KAT' WHO GETS BLAMED FOR ALL OF MR. KAT'S SCHEMES?",
     "opts": [
       "КУП БАРТОНБУРГЕР",
-      "ДЕННИС КОНРОЙ",
+      "ДЕННИС ЧАН",
       "ДЖИММИ КУЛ",
       "ЭНДИ ЛАРКИН"
     ],
@@ -1947,8 +1947,8 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "ANDY LARKIN"
     ],
     "ans": 0,
-    "fact": "Именно серия «Кид vs Кэт» стала последней передачей в российском эфире Jetix перед отключением канала 10 августа 2010 года.",
-    "fact_en": "An episode of 'Kid vs. Kat' was the final program aired on Jetix Russia before it switched to Disney Channel on August 10, 2010."
+    "fact": "«Кид vs Кэт» стал одним из самых популярных хитов финальной эпохи российского телеканала Jetix перед его переходом в Канал Disney 10 августа 2010 года.",
+    "fact_en": "'Kid vs. Kat' became one of the biggest hits of Jetix Russia's final era before the channel rebranded to Disney Channel on August 10, 2010."
   },
   {
     "id": 89,
@@ -1969,8 +1969,8 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "AT THE CITY THEATER"
     ],
     "ans": 0,
-    "fact": "Школьница Клео Картер случайно разбудила мумию Тутанхамона в зале музея во время ночной грозы.",
-    "fact_en": "Student Cleo Carter accidentally awakened Pharaoh Tutankhamen's mummy inside the museum during a thunderstorm."
+    "fact": "Школьница Клео Картер случайно разбудила мумию юного фараона Тутанхенсетамуна (Тутенштейна) в зале музея во время грозы.",
+    "fact_en": "Student Cleo Carter accidentally awakened the mummy of young Pharaoh Tutankhensetamun (Tutenstein) inside the museum during a storm."
   },
   {
     "id": 90,
@@ -2029,13 +2029,13 @@ const BASE_QUESTIONS: QuizQuestion[] = [
       "БИЛЛИ"
     ],
     "opts_en": [
-      "CHRIS THORNDIKE",
+      "CHRIS THORNDYKE",
       "SAM SPEED",
       "DANNY",
       "BILLY"
     ],
     "ans": 0,
-    "fact": "Дедушка Криса, профессор Чак Торндайк, помогал Тейлзу модернизировать самолет «Торнадо».",
+    "fact": "Дедушка Криса, профессор Чак Торндайк, помогал Тейлзу модернизировать самолёт «Торнадо».",
     "fact_en": "Chris's grandfather, scientist Chuck Thorndyke, helped Tails upgrade the X-Tornado biplane."
   },
   {
@@ -2047,14 +2047,14 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "opts": [
       "ПЕННИ И ПЁС БРЕЙН",
       "ШЕФ КУИМБИ",
-      "КАПРАЛ КАПКЕЙК",
-      "ПРОФЕССОР ФОН ГРИН"
+      "КАПРАЛ КЕЙПМЕН",
+      "ПРОФЕССОР ФОН СЛИКШТЕЙН"
     ],
     "opts_en": [
       "PENNY AND BRAIN",
       "CHIEF QUIMBY",
       "CORPORAL CAPEMAN",
-      "PROFESSOR VON SLICK"
+      "PROFESSOR VON SLICKSTEIN"
     ],
     "ans": 0,
     "fact": "Пенни координирует пса Брейна с помощью высокотехнологичной компьютерной книги и наручных часов.",
@@ -2062,9 +2062,9 @@ const BASE_QUESTIONS: QuizQuestion[] = [
   },
   {
     "id": 94,
-    "cat": "Обан: Звездные гонки",
+    "cat": "Обан: Звёздные гонки",
     "cat_en": "Oban Star-Racers",
-    "q": "КАКОЙ ПСЕВДОНИМ ВЗЯЛА ЕВА ВЭЙ В МУЛЬТСЕРИАЛЕ «ОБАН: ЗВЕЗДНЫЕ ГОНКИ», ПОПАВ В КОМАНДУ СВОЕГО ОТЦА?",
+    "q": "КАКОЙ ПСЕВДОНИМ ВЗЯЛА ЕВА ВЭЙ В МУЛЬТСЕРИАЛЕ «ОБАН: ЗВЁЗДНЫЕ ГОНКИ», ПОПАВ В КОМАНДУ СВОЕГО ОТЦА?",
     "q_en": "WHAT ALIAS DID EVA WEI USE WHEN JOINING HER FATHER'S RACING TEAM IN 'OBAN STAR-RACERS'?",
     "opts": [
       "МОЛЛИ",
@@ -2086,7 +2086,7 @@ const BASE_QUESTIONS: QuizQuestion[] = [
     "id": 95,
     "cat": "A.T.O.M.",
     "cat_en": "A.T.O.M.",
-    "q": "КТО ВОЗГЛАВЛЯЛ ПЯТЕРКУ ИСПЫТАТЕЛЕЙ В МУЛЬТСЕРИАЛЕ «A.T.O.M.» (ALPHA TEENS ON MACHINES)?",
+    "q": "КТО ВОЗГЛАВЛЯЛ ПЯТЁРКУ ИСПЫТАТЕЛЕЙ В МУЛЬТСЕРИАЛЕ «A.T.O.M.» (ALPHA TEENS ON MACHINES)?",
     "q_en": "WHO WAS THE LEADER OF THE FIVE TEEN TESTERS IN 'A.T.O.M. (ALPHA TEENS ON MACHINES)'?",
     "opts": [
       "АКСЕЛЬ",

@@ -245,7 +245,7 @@ export const EXTRA_QUESTIONS: QuizQuestion[] = [
     opts: ['ЕЁ БАБУШКОЙ', 'ЕЁ СТАРШЕЙ СЕСТРОЙ', 'ЕЁ УЧИТЕЛЬНИЦЕЙ', 'ЕЁ ТЁТЕЙ'],
     opts_en: ['HER GRANDMOTHER', 'HER OLDER SISTER', 'HER SCHOOL TEACHER', 'HER AUNT'],
     ans: 0,
-    fact: 'В юности бабушка Ян Лин сама была Стражницей Воздуха и именно она передала девочкам Сердце Кондракара.',
+    fact: 'В юности бабушка Ян Лин сама была Стражницей Воздуха и именно она передала девочкам Сердце Кандракара.',
     fact_en: 'Yan Lin was herself the previous Guardian of Air before passing the Heart of Kandrakar to the new team.',
   },
 
@@ -293,8 +293,8 @@ export const EXTRA_QUESTIONS: QuizQuestion[] = [
     opts: ['ТИА', 'МЭЙ', 'ЮКИ', 'ЗЕЛИЯ'],
     opts_en: ['TIA', 'MEI', 'YUKI', 'ZELIA'],
     ans: 0,
-    fact: 'Тиа выросла на Земле в семье дипломатов, но сбежала на Акиллиану ради мечты играть в галактический футбол.',
-    fact_en: 'Tia grew up on Earth as a diplomat’s daughter before sneaking off to Akillian to join Aarch’s team.',
+    fact: 'Тиа родилась на Акиллиане, но выросла на луне Обия в семье дипломатов и сбежала домой ради мечты играть в галактический футбол.',
+    fact_en: 'Born on Akillian, Tia grew up on the Obia Moon as a diplomat’s daughter before sneaking back to join Aarch’s team.',
   },
   {
     id: 121,
@@ -653,7 +653,7 @@ export const EXTRA_QUESTIONS: QuizQuestion[] = [
     q: 'КАК ЗОВУТ ДЕВОЧКУ-ПОДРОСТКА, СЛУЧАЙНО ОЖИВИВШУЮ МУМИЮ ТУТЕНШТЕЙНА И СТАВШУЮ ЕГО ПОДРУГОЙ?',
     q_en: 'WHAT IS THE NAME OF THE TEENAGE GIRL WHO ACCIDENTALLY AWAKENED TUTENSTEIN?',
     opts: ['КЛЕО КАРТЕР', 'ЭММА ГИЛБЕРТ', 'ЛОРИ МАКНИ', 'ВИЛЛ ВАНДОМ'],
-    opts_en: ['CLEO CARTER', 'EMMA GILBERT', 'LORI MACKEY', 'WILL VANDOM'],
+    opts_en: ['CLEO CARTER', 'EMMA GILBERT', 'LORI MACKNEY', 'WILL VANDOM'],
     ans: 0,
     fact: 'Вместе с говорящим котом Луксором Клео постоянно спасает древнего фараона от неприятностей в современном мире.',
     fact_en: 'Alongside talking cat Luxor, Cleo constantly keeps the stubborn young pharaoh out of trouble.',

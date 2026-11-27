@@ -73,7 +73,7 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   },
   {
     id: 'archive_50',
-    titleRu: 'Полпути пройдено',
+    titleRu: '50 вопросов пройдено',
     titleEn: '50 Questions Mastered',
     descRu: 'Верно ответь на 50 разных вопросов из базы',
     descEn: 'Answer 50 unique questions correctly',
