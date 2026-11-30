@@ -38,7 +38,7 @@ const RANK_COPY: Record<Lang, Record<RankTier, { title: string; sub: string }>> 
     },
     jonin: {
       title: 'JONIN',
-      sub: 'Impressive score — you remember almost every detail.',
+      sub: 'Impressive score, you remember almost every detail.',
     },
     chunin: {
       title: 'CHUNIN',
