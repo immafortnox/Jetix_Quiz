@@ -15,2205 +15,1265 @@ export interface QuizQuestion {
 
 const BASE_QUESTIONS: QuizQuestion[] = [
   {
-    "id": 1,
-    "cat": "Шаман Кинг",
-    "cat_en": "Shaman King",
-    "q": "КАК ЗОВУТ ДУХА-САМУРАЯ, СТАВШЕГО ХРАНИТЕЛЕМ ЙО АСАКУРЫ?",
-    "q_en": "WHAT IS THE NAME OF THE SAMURAI SPIRIT WHO BECAME YOH ASAKURA'S GUARDIAN?",
-    "opts": [
-      "КАОНАСИ",
-      "АМИДАМАРУ",
-      "КАСПЕР",
-      "КОРОРО"
-    ],
-    "opts_en": [
-      "KAONASHI",
-      "AMIDAMARU",
-      "CASPER",
-      "KORORO"
-    ],
-    "ans": 1,
-    "fact": "При жизни Амидамару был легендарным самураем XV века, который отказался предать друга Мосукэ и в одиночку сражался против армии своего господина, пока его меч не сломался.",
-    "fact_en": "In life, Amidamaru was a legendary 15th-century samurai who refused to betray his friend Mosuke and fought his lord's army alone until his blade broke."
-  },
-  {
-    "id": 2,
-    "cat": "Шаман Кинг",
-    "cat_en": "Shaman King",
-    "q": "КАК НАЗЫВАЕТСЯ КАТАНА АМИДАМАРУ, ВЫКОВАННАЯ ЕГО ДРУГОМ МОСУКЭ?",
-    "q_en": "WHAT IS THE NAME OF AMIDAMARU'S KATANA FORGED BY HIS FRIEND MOSUKE?",
-    "opts": [
-      "ХАРУСАМЕ",
-      "КУСАНАГИ",
-      "ЗАНГЕЦУ",
-      "МУРАМАСА"
-    ],
-    "opts_en": [
-      "HARUSAME",
-      "KUSANAGI",
-      "ZANGETSU",
-      "MURAMASA"
-    ],
-    "ans": 0,
-    "fact": "Название клинка переводится с японского как «Весенний дождь». Мосукэ переплавил для него единственный отцовский нож.",
-    "fact_en": "The blade's name translates from Japanese as 'Spring Rain'. Mosuke melted down his father's only knife to forge it."
-  },
-  {
-    "id": 3,
-    "cat": "Шаман Кинг",
-    "cat_en": "Shaman King",
-    "q": "КАК В ТЕЛЕВИЗИОННОМ ДУБЛЯЖЕ JETIX ЗВАЛИ БРАТА-БЛИЗНЕЦА И ГЛАВНОГО АНТАГОНИСТА ЙО?",
-    "q_en": "WHAT WAS YOH'S TWIN BROTHER AND MAIN ANTAGONIST CALLED IN THE JETIX DUB?",
-    "opts": [
-      "ЗИК АСАКУРА",
-      "САЙ АСАКУРА",
-      "КРИС АСАКУРА",
-      "ДРЕЙК АСАКУРА"
-    ],
-    "opts_en": [
-      "ZEKE ASAKURA",
-      "SAI ASAKURA",
-      "CHRIS ASAKURA",
-      "DRAKE ASAKURA"
-    ],
-    "ans": 0,
-    "fact": "В японском оригинале персонажа зовут Хао, но телевизионный дубляж Jetix делался на основе локализации 4Kids.",
-    "fact_en": "In the original Japanese version his name is Hao, while the Western and Jetix dubs localized his name as Zeke."
-  },
-  {
-    "id": 4,
-    "cat": "Шаман Кинг",
-    "cat_en": "Shaman King",
-    "q": "КАКОЕ ИМЯ В ДУБЛЯЖЕ JETIX ПОЛУЧИЛ НЕВЫСОКИЙ ЛУЧШИЙ ДРУГ ЙО АСАКУРЫ В ОЧКАХ?",
-    "q_en": "WHAT WAS THE NAME OF YOH ASAKURA'S SHORT, BESPECTACLED BEST FRIEND IN THE DUB?",
-    "opts": [
-      "МОРТИ",
-      "МАНТА",
-      "МАРТИ",
-      "МОРИ"
-    ],
-    "opts_en": [
-      "MORTY",
-      "MANTA",
-      "MARTY",
-      "MORI"
-    ],
-    "ans": 0,
-    "fact": "В оригинальной манге его зовут Манта Оямада, а его семья владеет крупнейшей промышленной корпорацией в Токио.",
-    "fact_en": "In the original manga he is named Manta Oyamada, and his family owns one of the largest industrial corporations in Tokyo."
-  },
-  {
-    "id": 5,
-    "cat": "Шаман Кинг",
-    "cat_en": "Shaman King",
-    "q": "КАК ЗОВУТ ДУХА-ХРАНИТЕЛЯ ЛЕННИ (ТАО РЕНА)?",
-    "q_en": "WHAT IS THE NAME OF LEN'S (TAO REN'S) GUARDIAN SPIRIT?",
-    "opts": [
-      "БАСОН",
-      "ТОКАГЕРО",
-      "ШАМАШ",
-      "МИК"
-    ],
-    "opts_en": [
-      "BASON",
-      "TOKAGERO",
-      "SHAMASH",
-      "MIC"
-    ],
-    "ans": 0,
-    "fact": "При жизни Басон был китайским военачальником эпохи династии Хань и сражался тяжелой алебардой Гуань Дао.",
-    "fact_en": "In life, Bason was a Chinese military general during the Han dynasty who fought with a heavy Guan Dao polearm."
-  },
-  {
-    "id": 6,
-    "cat": "Шаман Кинг",
-    "cat_en": "Shaman King",
-    "q": "КАК НАЗЫВАЕТСЯ ЦИФРОВОЙ БРАСЛЕТ, КОТОРЫЙ ПЛЕМЯ ПАТЧ ВЫДАЕТ УЧАСТНИКАМ ТУРНИРА ШАМАНОВ?",
-    "q_en": "WHAT IS THE DIGITAL WRIST DEVICE GIVEN BY THE PATCH TRIBE TO SHAMAN FIGHT CONTESTANTS?",
-    "opts": [
-      "ОРАКУЛ",
-      "СКАУТЕР",
-      "КОММУНИКАТОР",
-      "НАВИГАТОР"
-    ],
-    "opts_en": [
-      "ORACLE BELL",
-      "SCOUTER",
-      "COMMUNICATOR",
-      "NAVIGATOR"
-    ],
-    "ans": 0,
-    "fact": "Оракул рассылает расписание поединков и измеряет уровень духовной энергии шамана (фуреку).",
-    "fact_en": "The Oracle Bell transmits match schedules and measures a shaman's Furyoku (spiritual energy level)."
-  },
-  {
-    "id": 7,
-    "cat": "Шаман Кинг",
-    "cat_en": "Shaman King",
-    "q": "КТО ЯВЛЯЕТСЯ НЕВЕСТОЙ И ТРЕНЕРОМ ЙО АСАКУРЫ?",
-    "q_en": "WHO IS YOH ASAKURA'S FIANCEE AND STRICT TRAINER?",
-    "opts": [
-      "АННА КЕЯМА",
-      "ДЖУН ТАО",
-      "ТАМАРА",
-      "ПИЛИКА"
-    ],
-    "opts_en": [
-      "ANNA KYOYAMA",
-      "JUN TAO",
-      "TAMARA",
-      "PILIKA"
-    ],
-    "ans": 0,
-    "fact": "Анна является медиумом-итако, способным вызывать духов и подчинять их с помощью четок из 1080 бусин.",
-    "fact_en": "Anna is an Itako medium capable of summoning spirits and binding them using her 1080 beads."
-  },
-  {
-    "id": 8,
-    "cat": "Шаман Кинг",
-    "cat_en": "Shaman King",
-    "q": "КАКОЙ ДУХ ПОМОГАЕТ СНОУБОРДИСТУ ТРЕЮ РЕЙСЕРУ (ХОРОХОРО) УПРАВЛЯТЬ ЛЬДОМ?",
-    "q_en": "WHICH SPIRIT HELPS SNOWBOARDER TREY RACER (HOROHORO) CONTROL ICE?",
-    "opts": [
-      "КОРОРО",
-      "МОРФИН",
-      "ПОНЧИ",
-      "КОНЧИ"
-    ],
-    "opts_en": [
-      "KORORO",
-      "MORPHINE",
-      "PONCHI",
-      "KONCHI"
-    ],
-    "ans": 0,
-    "fact": "Короро принадлежит к народу крошечных духов коропоккуру (в дубляже их назвали минутянами), живущих под листьями белокопытника.",
-    "fact_en": "Kororo belongs to the tiny Koropokkuru nature spirits (called Minutians in the dub) who live under butterbur leaves."
-  },
-  {
-    "id": 9,
-    "cat": "Шаман Кинг",
-    "cat_en": "Shaman King",
-    "q": "КАК ЗОВУТ ДУХА БЫВШЕГО РАЗБОЙНИКА, СТАВШЕГО ХРАНИТЕЛЕМ РИО ПО ПРОЗВИЩУ «ДЕРЕВЯННЫЙ МЕЧ»?",
-    "q_en": "WHAT IS THE NAME OF THE BANDIT SPIRIT WHO BECAME WOODEN SWORD RIO'S GUARDIAN?",
-    "opts": [
-      "ТОКАГЕРО",
-      "ОРОЧИ",
-      "КАМАИТАЧИ",
-      "ГЕККО"
-    ],
-    "opts_en": [
-      "TOKAGERO",
-      "OROCHI",
-      "KAMAITACHI",
-      "GEKKO"
-    ],
-    "ans": 0,
-    "fact": "При жизни Токагеро был главой разбойников, убитым Амидамару, но после примирения стал верным хранителем Рио.",
-    "fact_en": "In life, Tokagero was a bandit leader slain by Amidamaru, but after making peace he became Rio's loyal guardian spirit."
-  },
-  {
-    "id": 10,
-    "cat": "Шаман Кинг",
-    "cat_en": "Shaman King",
-    "q": "КЕМ БЫЛ ФАУСТ VIII, СРАЖАВШИЙСЯ С ПОМОЩЬЮ СКЕЛЕТА СВОЕЙ ПОГИБШЕЙ ЖЕНЫ ЭЛАЙЗЫ?",
-    "q_en": "WHAT WAS THE PROFESSION OF FAUST VIII, WHO FOUGHT USING THE SKELETON OF HIS LATE WIFE ELIZA?",
-    "opts": [
-      "ВРАЧОМ-НЕКРОМАНТОМ",
-      "МАСТЕРОМ-АЛХИМИКОМ",
-      "СТАРЫМ АРХЕОЛОГОМ",
-      "ТАЙНЫМ СКУЛЬПТОРОМ"
-    ],
-    "opts_en": [
-      "A NECROMANCER DOCTOR",
-      "A MASTER ALCHEMIST",
-      "AN OLD ARCHAEOLOGIST",
-      "A SECRET SCULPTOR"
-    ],
-    "ans": 0,
-    "fact": "Потомок легендарного доктора Фауста вступил в Турнир Шаманов только ради того, чтобы вернуть к жизни свою супругу.",
-    "fact_en": "A descendant of the legendary Doctor Faustus, he entered the Shaman Fight solely to resurrect his beloved wife."
-  },
-  {
-    "id": 11,
-    "cat": "Шаман Кинг",
-    "cat_en": "Shaman King",
-    "q": "КАК ЗОВУТ СУДЬЮ ПЛЕМЕНИ ПАТЧ, ПРИНИМАВШЕГО У ЙО ВСТУПИТЕЛЬНЫЙ ЭКЗАМЕН НА ТУРНИР?",
-    "q_en": "WHICH PATCH TRIBE OFFICIAL TESTED YOH IN HIS QUALIFYING MATCH FOR THE SHAMAN FIGHT?",
-    "opts": [
-      "СИЛВА",
-      "КАЛИМ",
-      "ГОЛДВА",
-      "ХРОМ"
-    ],
-    "opts_en": [
-      "SILVA",
-      "KALIM",
-      "GOLDVA",
-      "CHROME"
-    ],
-    "ans": 0,
-    "fact": "Силва использует сразу пять духов-тотемов (орла, змею, бизона, койота и черепаху) и является дальним родственником рода Асакура.",
-    "fact_en": "Silva wields five totem spirits simultaneously (eagle, snake, bison, coyote, and turtle) and is a distant relative of the Asakura clan."
-  },
-  {
-    "id": 12,
-    "cat": "Шаман Кинг",
-    "cat_en": "Shaman King",
-    "q": "КАКОЙ ПРЕДМЕТ ИСПОЛЬЗУЕТ ЛАЙСЕРГ ДИТЕЛ В КАЧЕСТВЕ ПРОВОДНИКА ДЛЯ СВОЕГО ДУХА ХЛОИ (МОРФИН)?",
-    "q_en": "WHAT OBJECT DOES LYSERG DIETHEL USE AS A MEDIUM FOR HIS SPIRIT CHLOE (MORPHINE)?",
-    "opts": [
-      "КРИСТАЛЛИЧЕСКИЙ МАЯТНИК",
-      "КАРМАННЫЕ ЧАСЫ",
-      "СЕРЕБРЯНЫЙ КОМПАС",
-      "КОЛЬЦО С РУБИНОМ"
-    ],
-    "opts_en": [
-      "A CRYSTAL PENDULUM",
-      "A POCKET WATCH",
-      "A SILVER COMPASS",
-      "A RUBY RING"
-    ],
-    "ans": 0,
-    "fact": "С помощью биолокационного маятника и феи Хлои Лайсерг искал союзников и управлял траекторией атак.",
-    "fact_en": "Using his dowsing pendulum and the poppy fairy spirit Chloe, Lyserg tracked allies and guided wire-thin attacks."
-  },
-  {
-    "id": 13,
-    "cat": "Наруто",
-    "cat_en": "Naruto",
-    "q": "КАКОЙ ХВОСТАТЫЙ ЗВЕРЬ ЗАПЕЧАТАН ВНУТРИ НАРУТО УЗУМАКИ?",
-    "q_en": "WHICH TAILED BEAST IS SEALED INSIDE NARUTO UZUMAKI?",
-    "opts": [
-      "ДЕВЯТИХВОСТЫЙ ЛИС",
-      "ОДНОХВОСТЫЙ ЕНОТ",
-      "ВОСЬМИХВОСТЫЙ БЫК",
-      "ДВУХВОСТАЯ КОШКА"
-    ],
-    "opts_en": [
-      "NINE-TAILED FOX",
-      "ONE-TAILED TANUKI",
-      "EIGHT-TAILED OX",
-      "TWO-TAILED CAT"
-    ],
-    "ans": 0,
-    "fact": "Четвертый Хокаге Минато Намикадзе ценой своей жизни запечатал Девятихвостого Лиса (Кураму) в новорожденном сыне.",
-    "fact_en": "The Fourth Hokage, Minato Namikaze, sacrificed his life to seal the Nine-Tailed Fox (Kurama) inside his newborn son."
-  },
-  {
-    "id": 14,
-    "cat": "Наруто",
-    "cat_en": "Naruto",
-    "q": "КАК НАЗЫВАЕТСЯ ДЕРЕВНЯ, СИМВОЛ КОТОРОЙ ИЗОБРАЖЕН НА ПРОТЕКТОРЕ НАРУТО?",
-    "q_en": "WHAT IS THE NAME OF NARUTO'S HOME VILLAGE REPRESENTED ON HIS HEADBAND?",
-    "opts": [
-      "ДЕРЕВНЯ СКРЫТОГО ЛИСТА",
-      "ДЕРЕВНЯ СКРЫТОГО ПЕСКА",
-      "ДЕРЕВНЯ СКРЫТОГО ТУМАНА",
-      "ДЕРЕВНЯ СКРЫТОГО ОБЛАКА"
-    ],
-    "opts_en": [
-      "HIDDEN LEAF VILLAGE",
-      "HIDDEN SAND VILLAGE",
-      "HIDDEN MIST VILLAGE",
-      "HIDDEN CLOUD VILLAGE"
-    ],
-    "ans": 0,
-    "fact": "Конохагакуре (Скрытый Лист) расположена в Стране Огня и возглавляется Хокаге.",
-    "fact_en": "Konohagakure (the Village Hidden in the Leaves) is located in the Land of Fire and led by the Hokage."
-  },
-  {
-    "id": 15,
-    "cat": "Наруто",
-    "cat_en": "Naruto",
-    "q": "КТО БЫЛ НАСТАВНИКОМ КОМАНДЫ №7, В КОТОРУЮ ВХОДИЛИ НАРУТО, САСКЕ И САКУРА?",
-    "q_en": "WHO WAS THE JONIN LEADER OF TEAM 7 CONSISTING OF NARUTO, SASUKE, AND SAKURA?",
-    "opts": [
-      "КАКАШИ ХАТАКЕ",
-      "МАЙТО ГАЙ",
-      "ИРУКА УМИНО",
-      "АСУМА САРУТОБИ"
-    ],
-    "opts_en": [
-      "KAKASHI HATAKE",
-      "MIGHT GUY",
-      "IRUKA UMINO",
-      "ASUMA SARUTOBI"
-    ],
-    "ans": 0,
-    "fact": "Благодаря пересаженному Шарингану Какаши получил прозвище «Копирующий ниндзя», скопировав свыше тысячи техник.",
-    "fact_en": "Thanks to his transplanted Sharingan, Kakashi became known as the Copy Ninja after copying over a thousand techniques."
-  },
-  {
-    "id": 16,
-    "cat": "Наруто",
-    "cat_en": "Naruto",
-    "q": "КАКОЙ ТЕХНИКЕ КОНЦЕНТРАЦИИ ВРАЩАЮЩЕЙСЯ ЧАКРЫ ДЖИРАЙЯ ОБУЧИЛ НАРУТО?",
-    "q_en": "WHICH SPINNING SPHERE CHAKRA TECHNIQUE DID JIRAIYA TEACH NARUTO?",
-    "opts": [
-      "РАСЕНГАН",
-      "ЧИДОРИ",
-      "РАЙКИРИ",
-      "АМАТЕРАСУ"
-    ],
-    "opts_en": [
-      "RASENGAN",
-      "CHIDORI",
-      "RAIKIRI",
-      "AMATERASU"
-    ],
-    "ans": 0,
-    "fact": "Технику создал Четвертый Хокаге, потратив три года на совершенствование сферической формы вращения чакры.",
-    "fact_en": "The technique was invented by the Fourth Hokage, who spent three years perfecting its pure shape manipulation."
-  },
-  {
-    "id": 17,
-    "cat": "Наруто",
-    "cat_en": "Naruto",
-    "q": "КАКОЕ БЛЮДО ЧАЩЕ ВСЕГО ЗАКАЗЫВАЕТ НАРУТО В КАФЕ «ИЧИРАКУ»?",
-    "q_en": "WHAT IS NARUTO'S FAVORITE DISH AT THE ICHIRAKU NOODLE SHOP?",
-    "opts": [
-      "МИСО-РАМЕН",
-      "РОЛЛЫ С УГРЕМ",
-      "РИСОВЫЕ ОНИГИРИ",
-      "ЖАРЕНАЯ ЛАПША"
-    ],
-    "opts_en": [
-      "MISO RAMEN",
-      "EEL SUSHI ROLLS",
-      "RICE ONIGIRI",
-      "FRIED NOODLES"
-    ],
-    "ans": 0,
-    "fact": "Владелец кафе «Ичираку» старик Теучи был одним из немногих взрослых в Конохе, кто с детства относился к Наруто без предрассудков.",
-    "fact_en": "Ichiraku's owner Teuchi was one of the few adults in Konoha who treated young Naruto with warmth and kindness."
-  },
-  {
-    "id": 18,
-    "cat": "Наруто",
-    "cat_en": "Naruto",
-    "q": "ЧТО ГААРА ИЗ ДЕРЕВНИ СКРЫТОГО ПЕСКА ПОСТОЯННО НОСИТ ЗА СПИНОЙ?",
-    "q_en": "WHAT DOES GAARA OF THE HIDDEN SAND ALWAYS CARRY ON HIS BACK?",
-    "opts": [
-      "СОСУД В ФОРМЕ ТЫКВЫ С ПЕСКОМ",
-      "ГИГАНТСКИЙ БОЕВОЙ ВЕЕР",
-      "МАРИОНЕТКУ «ВОРОН»",
-      "СВИТОК ПРИЗЫВА"
-    ],
-    "opts_en": [
-      "A GIANT CALABASH GOURD OF SAND",
-      "A GIANT IRON WAR FAN",
-      "THE CROW PUPPET",
-      "A SUMMONING SCROLL"
-    ],
-    "ans": 0,
-    "fact": "Песок в сосуде Гаары пропитан его чакрой и автоматически защищает хозяина независимо от его воли.",
-    "fact_en": "The sand inside Gaara's gourd is infused with his chakra and automatically shields him from harm."
-  },
-  {
-    "id": 19,
-    "cat": "Наруто",
-    "cat_en": "Naruto",
-    "q": "КАК НАЗЫВАЕТСЯ НАСЛЕДСТВЕННАЯ ТЕХНИКА ГЛАЗ (ДОДЗЮЦУ) КЛАНА УЧИХА?",
-    "q_en": "WHAT IS THE SIGNATURE EYE TECHNIQUE (DOJUTSU) OF THE UCHIHA CLAN?",
-    "opts": [
-      "ШАРИНГАН",
-      "БЬЯКУГАН",
-      "РИННЕГАН",
-      "ТЕНСЕЙГАН"
-    ],
-    "opts_en": [
-      "SHARINGAN",
-      "BYAKUGAN",
-      "RINNEGAN",
-      "TENSEIGAN"
-    ],
-    "ans": 0,
-    "fact": "Шаринган пробуждается в результате сильного эмоционального потрясения и позволяет видеть потоки чакры и предугадывать движения.",
-    "fact_en": "Awakened through intense emotional trauma, the Sharingan lets its user perceive chakra flow and predict opponent movements."
-  },
-  {
-    "id": 20,
-    "cat": "Наруто",
-    "cat_en": "Naruto",
-    "q": "ЧТО РОК ЛИ СНЯЛ С НОГ ВО ВРЕМЯ БОЯ С ГААРОЙ НА ЭКЗАМЕНЕ ЧУНИНОВ?",
-    "q_en": "WHAT DID ROCK LEE REMOVE FROM HIS LEGS DURING HIS CHUNIN EXAM MATCH AGAINST GAARA?",
-    "opts": [
-      "УТЯЖЕЛИТЕЛИ ДЛЯ НОГ",
-      "СТАЛЬНЫЕ НАКОЛЕННИКИ",
-      "ЭЛАСТИЧНЫЕ БИНТЫ",
-      "ПЕЧАТИ СДЕРЖИВАНИЯ ЧАКРЫ"
-    ],
-    "opts_en": [
-      "TRAINING ANKLE WEIGHTS",
-      "STEEL KNEE GUARDS",
-      "COMPRESSION BANDAGES",
-      "CHAKRA SUPPRESSION SEALS"
-    ],
-    "ans": 0,
-    "fact": "Когда сброшенные Роком Ли грузы пробили каменный пол арены, этот эпизод стал одним из самых знаменитых в первом сезоне.",
-    "fact_en": "When Rock Lee's dropped weights shattered the stone arena floor, it became one of the most iconic moments of the series."
-  },
-  {
-    "id": 21,
-    "cat": "Наруто",
-    "cat_en": "Naruto",
-    "q": "КАК ЗОВУТ СТАРШЕГО БРАТА САСКЕ, УНИЧТОЖИВШЕГО КЛАН УЧИХА?",
-    "q_en": "WHAT IS THE NAME OF SASUKE'S OLDER BROTHER WHO WIPED OUT THE UCHIHA CLAN?",
-    "opts": [
-      "ИТАЧИ УЧИХА",
-      "ШИСУИ УЧИХА",
-      "ОБИТО УЧИХА",
-      "МАДАРА УЧИХА"
-    ],
-    "opts_en": [
-      "ITACHI UCHIHA",
-      "SHISUI UCHIHA",
-      "OBITO UCHIHA",
-      "MADARA UCHIHA"
-    ],
-    "ans": 0,
-    "fact": "Итачи вступил в АНБУ в 11 лет, а после трагедии клана покинул Коноху и присоединился к организации «Акацуки».",
-    "fact_en": "Itachi joined the ANBU Black Ops at age 11 and later left Konoha to join the Akatsuki organization."
-  },
-  {
-    "id": 22,
-    "cat": "Наруто",
-    "cat_en": "Naruto",
-    "q": "КАКОЙ МЕЧНИК СКРЫТОГО ТУМАНА СТАЛ ПЕРВЫМ СЕРЬЕЗНЫМ ПРОТИВНИКОМ КОМАНДЫ №7 В СТРАНЕ ВОЛН?",
-    "q_en": "WHICH ROGUE SWORDSMAN OF THE MIST WAS TEAM 7'S FIRST MAJOR FOE IN THE LAND OF WAVES?",
-    "opts": [
-      "ЗАБУЗА МОМОЧИ",
-      "КИСАМЕ ХОШИГАКИ",
-      "СУЙГЕЦУ ХОЗУКИ",
-      "РАЙГА КУРОСУКИ"
-    ],
-    "opts_en": [
-      "ZABUZA MOMOCHI",
-      "KISAME HOSHIGAKI",
-      "SUIGETSU HOZUKI",
-      "RAIGA KUROSUKI"
-    ],
-    "ans": 0,
-    "fact": "Забуза владел гигантским мечом Обезглавливателем, который восстанавливал свое лезвие за счет железа из крови врагов.",
-    "fact_en": "Zabuza wielded the Executioner's Blade, a giant sword capable of regenerating its edge using iron absorbed from blood."
-  },
-  {
-    "id": 23,
-    "cat": "Наруто",
-    "cat_en": "Naruto",
-    "q": "КТО ИЗ «ЛЕГЕНДАРНЫХ САННИНОВ» ЗАНЯЛ ПОСТ ПЯТОГО ХОКАГЕ?",
-    "q_en": "WHICH OF THE THREE LEGENDARY SANNIN BECAME THE FIFTH HOKAGE?",
-    "opts": [
-      "ЦУНАДЕ",
-      "ДЖИРАЙЯ",
-      "ОРОЧИМАРУ",
-      "ДАНЗО"
-    ],
-    "opts_en": [
-      "TSUNADE",
-      "JIRAIYA",
-      "OROCHIMARU",
-      "DANZO"
-    ],
-    "ans": 0,
-    "fact": "Внучка Первого Хокаге Цунаде прославилась как лучший ниндзя-медик в мире и обладательница колоссальной физической силы.",
-    "fact_en": "Granddaughter of the First Hokage, Tsunade is renowned as the world's greatest medical ninja and possesses monster strength."
-  },
-  {
-    "id": 24,
-    "cat": "Наруто",
-    "cat_en": "Naruto",
-    "q": "КАКАЯ ОСОБЕННОСТЬ ОТЛИЧАЛА РОКА ЛИ ОТ БОЛЬШИНСТВА ШИНОБИ?",
-    "q_en": "WHAT SET ROCK LEE APART FROM ALMOST EVERY OTHER NINJA?",
-    "opts": [
-      "НЕ ВЛАДЕЛ НИНДЗЮЦУ И ГЕНДЗЮЦУ",
-      "НЕ МОГ БЕГАТЬ ПО ВОДЕ И ДЕРЕВЬЯМ",
-      "СРАЖАЛСЯ ТОЛЬКО В ТЕМНОТЕ",
-      "НЕ ПОЛЬЗОВАЛСЯ КУНАЯМИ И СЮРИКЕНАМИ"
-    ],
-    "opts_en": [
-      "COULD NOT USE NINJUTSU OR GENJUTSU",
-      "COULD NOT RUN ON WATER OR TREES",
-      "COULD ONLY FIGHT IN THE DARK",
-      "NEVER USED KUNAI OR SHURIKEN"
-    ],
-    "ans": 0,
-    "fact": "Ли компенсировал неспособность к ниндзюцу изнурительными тренировками тайдзюцу (рукопашного боя) под руководством Майто Гая.",
-    "fact_en": "Lee compensated for his inability to mold ninjutsu through relentless taijutsu (hand-to-hand combat) training under Might Guy."
-  },
-  {
-    "id": 25,
-    "cat": "Наруто",
-    "cat_en": "Naruto",
-    "q": "КАКУЮ ЗАПРЕТНУЮ ТЕХНИКУ НАРУТО ВЫУЧИЛ ПО УКРАДЕННОМУ СВИТКУ В ПЕРВОЙ СЕРИИ?",
-    "q_en": "WHICH FORBIDDEN TECHNIQUE DID NARUTO LEARN FROM THE STOLEN SCROLL IN EPISODE 1?",
-    "opts": [
-      "ТЕНЕВОЕ КЛОНИРОВАНИЕ",
-      "ТЕХНИКА ПОДМЕНЫ",
-      "ПРИЗЫВ ГИГАНТСКОЙ ЖАБЫ",
-      "ТЕХНИКА МЕРЦАНИЯ"
-    ],
-    "opts_en": [
-      "SHADOW CLONE JUTSU",
-      "SUBSTITUTION JUTSU",
-      "GIANT TOAD SUMMON",
-      "BODY FLICKER JUTSU"
-    ],
-    "ans": 0,
-    "fact": "В отличие от обычных иллюзорных клонов, теневые клоны обладают физическим телом и делят чакру пользователя поровну.",
-    "fact_en": "Unlike regular illusory clones, shadow clones are physically real and divide the user's chakra evenly among them."
-  },
-  {
-    "id": 26,
-    "cat": "Наруто",
-    "cat_en": "Naruto",
-    "q": "КТО ПОСТАВИЛ САСКЕ ПРОКЛЯТУЮ ПЕЧАТЬ В ЛЕСУ СМЕРТИ ВО ВРЕМЯ ЭКЗАМЕНА НА ЧУНИНА?",
-    "q_en": "WHO BRANDED SASUKE WITH THE CURSE MARK IN THE FOREST OF DEATH?",
-    "opts": [
-      "ОРОЧИМАРУ",
-      "КАБУТО ЯКУШИ",
-      "ГААРА",
-      "ИТАЧИ УЧИХА"
-    ],
-    "opts_en": [
-      "OROCHIMARU",
-      "KABUTO YAKUSHI",
-      "GAARA",
-      "ITACHI UCHIHA"
-    ],
-    "ans": 0,
-    "fact": "Орочимару охотился за телом представителя клана Учиха, чтобы завладеть силой Шарингана.",
-    "fact_en": "Orochimaru sought to make Sasuke his next vessel in order to obtain the Uchiha clan's Sharingan."
-  },
-  {
-    "id": 27,
-    "cat": "Что с Энди?",
-    "cat_en": "What's with Andy?",
-    "q": "КАК ЗОВУТ ГЛАВНОГО ГЕРОЯ МУЛЬТСЕРИАЛА «ЧТО С ЭНДИ?», СЧИТАЮЩЕГО СЕБЯ ВЕЛИЧАЙШИМ ШУТНИКОМ В МИРЕ?",
-    "q_en": "WHAT IS THE FULL NAME OF THE PROTAGONIST OF 'WHAT'S WITH ANDY?'?",
-    "opts": [
-      "ЭНДИ ЛАРКИН",
-      "ЭНДИ АНДЕРСОН",
-      "ЭНДИ ПИКЕТТ",
-      "ЭНДИ БЕННЕТТ"
-    ],
-    "opts_en": [
-      "ANDY LARKIN",
-      "ANDY ANDERSON",
-      "ANDY PICKETT",
-      "ANDY BENNETT"
-    ],
-    "ans": 0,
-    "fact": "Мультсериал снят по мотивам книги рассказов австралийского писателя Энди Гриффитса, а само действие перенесли в Канаду.",
-    "fact_en": "The animated series was inspired by the 'Just!' book series written by Australian author Andy Griffiths."
-  },
-  {
-    "id": 28,
-    "cat": "Что с Энди?",
-    "cat_en": "What's with Andy?",
-    "q": "КАК НАЗЫВАЕТСЯ ВЫМЫШЛЕННЫЙ ГОРОДОК, В КОТОРОМ ЖИВЕТ ЭНДИ ЛАРКИН?",
-    "q_en": "WHAT IS THE NAME OF THE FICTIONAL TOWN WHERE ANDY LARKIN LIVES?",
-    "opts": [
-      "ИСТ-ГЕКЛ",
-      "СИДАР-НОЛЛ",
-      "МИЗЕРИВИЛЛЬ",
-      "ХИЗЕРФИЛД"
-    ],
-    "opts_en": [
-      "EAST GACKLE",
-      "CEDAR KNOLL",
-      "MISERYVILLE",
-      "HEATHERFIELD"
-    ],
-    "ans": 0,
-    "fact": "Экономика вымышленного Ист-Гекла держится на местной бумажной фабрике, где работает отец Энди по имени Эл Ларкин.",
-    "fact_en": "The fictional town of East Gackle revolves around its local paper mill, where Andy's father Al Larkin works."
-  },
-  {
-    "id": 29,
-    "cat": "Что с Энди?",
-    "cat_en": "What's with Andy?",
-    "q": "КАК ЗОВУТ ЛУЧШЕГО ДРУГА И БЕССМЕННОГО НАПАРНИКА ЭНДИ ВО ВСЕХ РОЗЫГРЫШАХ?",
-    "q_en": "WHO IS ANDY'S BEST FRIEND AND LOYAL SIDEKICK IN ALL HIS PRANKS?",
-    "opts": [
-      "ДЭННИ ПИКЕТТ",
-      "МАЙКЛ ГРЮНВАЛЬД",
-      "ДЕННИС ЧАН",
-      "АРТУР ВАНДЕРВОЛЛ"
-    ],
-    "opts_en": [
-      "DANNY PICKETT",
-      "MICHAEL GRUNEWALD",
-      "DENNIS CHAN",
-      "ARTHUR VANDERWALL"
-    ],
-    "ans": 0,
-    "fact": "Дэнни отвечает за подготовку реквизита и техническую часть всех масштабных пранков Энди.",
-    "fact_en": "Danny handles the technical setup, props, and logistics behind Andy's elaborate town-wide pranks."
-  },
-  {
-    "id": 30,
-    "cat": "Что с Энди?",
-    "cat_en": "What's with Andy?",
-    "q": "КАК ЗОВУТ СТАРШУЮ СЕСТРУ ЭНДИ, КОТОРАЯ ВОЗГЛАВЛЯЕТ ГРУППУ ПОДДЕРЖКИ В ШКОЛЕ?",
-    "q_en": "WHAT IS THE NAME OF ANDY'S BOSSY OLDER SISTER?",
-    "opts": [
-      "ДЖЕН ЛАРКИН",
-      "ЛОРИ МАКНИ",
-      "ТЕРИ",
-      "ХЕЛЕН"
-    ],
-    "opts_en": [
-      "JEN LARKIN",
-      "LORI MACKNEY",
-      "TERI",
-      "HELEN"
-    ],
-    "ans": 0,
-    "fact": "Джен постоянно сдает брата родителям и директору, за что становится главной жертвой его домашних приколов.",
-    "fact_en": "Head cheerleader Jen constantly snitches on Andy, making her the number one target for his household pranks."
-  },
-  {
-    "id": 31,
-    "cat": "Что с Энди?",
-    "cat_en": "What's with Andy?",
-    "q": "В КАКУЮ ДЕВУШКУ ИЗ ШКОЛЬНОЙ ГАЗЕТЫ ВЛЮБЛЕН ЭНДИ ЛАРКИН?",
-    "q_en": "WHICH GIRL FROM THE SCHOOL NEWSPAPER DOES ANDY HAVE A HUGE CRUSH ON?",
-    "opts": [
-      "ЛОРИ МАКНИ",
-      "ПОЛЛИ МАКШЕЙН",
-      "ПЕННИ ГРАНТ",
-      "КЛОВЕР"
-    ],
-    "opts_en": [
-      "LORI MACKNEY",
-      "POLLY MCSHANE",
-      "PENNY GRANT",
-      "CLOVER"
-    ],
-    "ans": 0,
-    "fact": "Лори была единственным человеком в школе, ради которого Энди соглашался отложить очередной розыгрыш.",
-    "fact_en": "Lori Mackney is the only person in East Gackle for whom Andy is willing to pause a prank."
-  },
-  {
-    "id": 32,
-    "cat": "Что с Энди?",
-    "cat_en": "What's with Andy?",
-    "q": "КАК ЗОВУТ ДВУХ ШКОЛЬНЫХ ХУЛИГАНОВ, КОТОРЫЕ ВЕЧНО ПЫТАЮТСЯ ПОБИТЬ ЭНДИ, НО ПОПАДАЮТСЯ В ЕГО ЛОВУШКИ?",
-    "q_en": "WHAT ARE THE NAMES OF THE TWO SCHOOL BULLIES WHOM ANDY CONSTANTLY OUTSMARTS?",
-    "opts": [
-      "ЛИК И ЛИЧ",
-      "БИФ И ЧАК",
-      "ГЛЕН И КРЕЙГ",
-      "МАРК И ТОД"
-    ],
-    "opts_en": [
-      "LIK AND LEECH",
-      "BIFF AND CHUCK",
-      "GLEN AND CRAIG",
-      "MARK AND TODD"
-    ],
-    "ans": 0,
-    "fact": "Дуэт вышибал Лик и Лич регулярно оказывается запертым в подсобке или облитым краской прямо на глазах у директора.",
-    "fact_en": "The dim-witted duo Lik and Leech regularly end up taking the blame for Andy's traps right in front of the principal."
-  },
-  {
-    "id": 33,
-    "cat": "Что с Энди?",
-    "cat_en": "What's with Andy?",
-    "q": "КТО ЯВЛЯЕТСЯ САМЫМ ПОПУЛЯРНЫМ СПОРТСМЕНОМ ШКОЛЫ, В КОТОРОГО ВЛЮБЛЕНА ДЖЕН ЛАРКИН?",
-    "q_en": "WHO IS THE ARROGANT STAR JOCK OF EAST GACKLE HIGH THAT JEN HAS A CRUSH ON?",
-    "opts": [
-      "КРЕЙГ БЕННЕТТ",
-      "ДЖЕРВИС КОЛТРЕЙН",
-      "МАРТИН БОНВИК",
-      "ФРЕДДИ ФЕЙ"
-    ],
-    "opts_en": [
-      "CRAIG BENNETT",
-      "JERVIS COLTRANE",
-      "MARTIN BONWICK",
-      "FREDDIE FAY"
-    ],
-    "ans": 0,
-    "fact": "Самовлюбленный футболист Крейг Беннетт любуется собой в каждом зеркале и редко замечает знаки внимания Джен.",
-    "fact_en": "Self-absorbed athlete Craig Bennett admires himself in every mirror and barely notices Jen's attempts to impress him."
-  },
-  {
-    "id": 34,
-    "cat": "Что с Энди?",
-    "cat_en": "What's with Andy?",
-    "q": "КАК ЗОВУТ ГЛАВНОГО СОПЕРНИКА ЭНДИ В БОРЬБЕ ЗА ВНИМАНИЕ ЛОРИ МАКНИ?",
-    "q_en": "WHO IS ANDY'S SNOOTY RIVAL FOR LORI MACKNEY'S AFFECTION?",
-    "opts": [
-      "ДЖЕРВИС КОЛТРЕЙН",
-      "АРТУР ВАНДЕРВОЛЛ",
-      "ВИКТОР",
-      "САЙМОН"
-    ],
-    "opts_en": [
-      "JERVIS COLTRANE",
-      "ARTHUR VANDERWALL",
-      "VICTOR",
-      "SIMON"
-    ],
-    "ans": 0,
-    "fact": "Подлиза Джервис с легким французским акцентом постоянно пытается выставить Энди неудачником перед Лори и учителями.",
-    "fact_en": "Overachiever Jervis Coltrane constantly tries to upstage Andy in front of Lori and the school faculty."
-  },
-  {
-    "id": 35,
-    "cat": "Что с Энди?",
-    "cat_en": "What's with Andy?",
-    "q": "КТО ВОЗГЛАВЛЯЕТ СРЕДНЮЮ ШКОЛУ ИСТ-ГЕКЛА И ДЕРЖИТ ЭНДИ НА ОСОБОМ СЧЕТУ?",
-    "q_en": "WHO IS THE HOT-TEMPERED PRINCIPAL OF EAST GACKLE HIGH SCHOOL?",
-    "opts": [
-      "ДИРЕКТОР ДЕРОЗА",
-      "ДИРЕКТОР БЕССЕР",
-      "МИСТЕР ХАТЧИНС",
-      "МЭР РОТ"
-    ],
-    "opts_en": [
-      "PRINCIPAL DEROSA",
-      "PRINCIPAL BESSER",
-      "MR. HUTCHINS",
-      "MAYOR ROTH"
-    ],
-    "ans": 0,
-    "fact": "Директор ДеРоза знает, что за любым ЧП в школе стоит Ларкин, но Энди почти всегда удается скрыть прямые улики.",
-    "fact_en": "Principal DeRosa knows Larkin is behind every school disaster, though Andy usually covers his tracks just in time."
-  },
-  {
-    "id": 36,
-    "cat": "Что с Энди?",
-    "cat_en": "What's with Andy?",
-    "q": "КАК ЗОВУТ ДОСТАВЩИКА ПИЦЦЫ В СОЛНЦЕЗАЩИТНЫХ ОЧКАХ, КОТОРЫЙ СНАБЖАЕТ ЭНДИ И ДЭННИ РЕКВИЗИТОМ ДЛЯ РОЗЫГРЫШЕЙ?",
-    "q_en": "WHAT IS THE NAME OF THE PIZZA DELIVERY GUY IN SUNGLASSES WHO HELPS ANDY AND DANNY WITH PRANK PROPS?",
-    "opts": [
-      "МАШ (МУШ)",
-      "РОЙ",
-      "КЛАЙД",
-      "СТЭН"
-    ],
-    "opts_en": [
-      "MUSH",
-      "ROY",
-      "CLYDE",
-      "STAN"
-    ],
-    "ans": 0,
-    "fact": "Невозмутимый доставщик пиццы Маш считает Энди своим учеником и всегда выручает друзей советом или транспортом.",
-    "fact_en": "Laid-back pizza delivery guy Mush treats Andy as his protege and frequently helps the boys transport prank props."
-  },
-  {
-    "id": 37,
-    "cat": "Что с Энди?",
-    "cat_en": "What's with Andy?",
-    "q": "ЧТО ВЗРОСЛЫЕ ЖИТЕЛИ ИСТ-ГЕКЛА И ОТЕЦ ЭНДИ ОСОБЕННО БЕРЕГУТ НА СВОИХ ЛУЖАЙКАХ?",
-    "q_en": "WHAT LAWN ORNAMENTS ARE OBSESSIVELY TREASURED BY THE ADULTS OF EAST GACKLE?",
-    "opts": [
-      "САДОВЫХ ГНОМОВ",
-      "НАДУВНЫЕ БАССЕЙНЫ",
-      "ЯБЛОНЕВЫЕ ДЕРЕВЬЯ",
-      "ФЛЮГЕРЫ"
-    ],
-    "opts_en": [
-      "GARDEN GNOMES",
-      "INFLATABLE POOLS",
-      "APPLE TREES",
-      "WEATHERVANES"
-    ],
-    "ans": 0,
-    "fact": "Садовые гномы в Ист-Гекле считаются предметом гордости местных жителей и любимым реквизитом для шуток Энди.",
-    "fact_en": "Garden gnomes are a point of pride for East Gackle homeowners and a favorite prop in Andy's pranks."
-  },
-  {
-    "id": 38,
-    "cat": "Что с Энди?",
-    "cat_en": "What's with Andy?",
-    "q": "К КАКОМУ РОДСТВЕННИКУ НА ФЕРМУ РОДИТЕЛИ ПОСТОЯННО ГРОЗИЛИСЬ ОТПРАВИТЬ ЭНДИ ЗА ЕГО ПРОДЕЛКИ?",
-    "q_en": "TO WHICH RELATIVE'S FARM DID ANDY'S PARENTS CONSTANTLY THREATEN TO SEND HIM AS PUNISHMENT?",
-    "opts": [
-      "К КУЗЕНУ ЭЛВУДУ",
-      "К ДЯДЕ ВЕРНОНУ",
-      "К ДЕДУШКЕ НОРМАНУ",
-      "К ТЕТУШКЕ МАРДЖ"
-    ],
-    "opts_en": [
-      "COUSIN ELWOOD",
-      "UNCLE VERNON",
-      "GRANDPA NORMAN",
-      "AUNT MARGE"
-    ],
-    "ans": 0,
-    "fact": "Ссылка на скучную ферму к кузену Элвуду была главным страхом Энди, тогда как дедушка Норман сам обожал розыгрыши.",
-    "fact_en": "Being sent to Cousin Elwood's farm was Andy's worst nightmare, whereas Grandpa Norman loved pulling pranks himself."
-  },
-  {
-    "id": 39,
-    "cat": "Жизнь с Луи",
-    "cat_en": "Life with Louie",
-    "q": "КЕМ ПО ПРОФЕССИИ БЫЛ СОЗДАТЕЛЬ И РАССКАЗЧИК МУЛЬТСЕРИАЛА «ЖИЗНЬ С ЛУИ»?",
-    "q_en": "WHAT WAS THE PROFESSION OF THE CREATOR AND NARRATOR OF LIFE WITH LOUIE?",
-    "opts": [
-      "СТЕНДАП-КОМИКОМ",
-      "ШКОЛЬНЫМ УЧИТЕЛЕМ",
-      "РАДИОВЕДУЩИМ",
-      "СПОРТИВНЫМ ТРЕНЕРОМ"
-    ],
-    "opts_en": [
-      "STAND-UP COMEDIAN",
-      "HIGH SCHOOL TEACHER",
-      "RADIO TALK HOST",
-      "FOOTBALL COACH"
-    ],
-    "ans": 0,
-    "fact": "Луи Андерсон создал сериал по мотивам собственного детства в многодетной семье и получил за него две дневные премии «Эмми».",
-    "fact_en": "Louie Anderson based the show on his own childhood in a large family and won two Daytime Emmy Awards for his performance."
-  },
-  {
-    "id": 40,
-    "cat": "Жизнь с Луи",
-    "cat_en": "Life with Louie",
-    "q": "КАКУЮ КОРОННУЮ ФРАЗУ ПОСТОЯННО ПРОИЗНОСИЛ ОТЕЦ ЛУИ АНДЕРСОНА?",
-    "q_en": "WHAT WAS THE FAMOUS CATCHPHRASE OF LOUIE'S FATHER, ANDY ANDERSON?",
-    "opts": [
-      "«Я ВСЕ СЛЫШАЛ!»",
-      "«ЭТО МОЙ ГАЗОН!»",
-      "«БЕГОМ В КРОВАТЬ!»",
-      "«ДЕНЕГ НЕТ!»"
-    ],
-    "opts_en": [
-      "'I HEARD THAT!'",
-      "'GET OFF MY LAWN!'",
-      "'GO TO BED!'",
-      "'MONEY DOESN'T GROW ON TREES!'"
-    ],
-    "ans": 0,
-    "fact": "Стоило кому-то прошептать колкость в адрес отца даже в другой комнате, как Энди тут же отзывался фирменным: «Я все слышал!»",
-    "fact_en": "Whenever anyone whispered a remark about him from across the house, Andy immediately shouted, 'I heard that!'"
-  },
-  {
-    "id": 41,
-    "cat": "Жизнь с Луи",
-    "cat_en": "Life with Louie",
-    "q": "КАКОГО ЦВЕТА БЫЛ ЛЮБИМЫЙ АВТОМОБИЛЬ «РАМБЛЕР» (RAMBLER) ОТЦА ЛУИ?",
-    "q_en": "WHAT COLOR WAS ANDY ANDERSON'S BELOVED RAMBLER AUTOMOBILE?",
-    "opts": [
-      "ЗЕЛЕНОГО",
-      "СИНЕГО",
-      "КРАСНОГО",
-      "БЕЛОГО"
-    ],
-    "opts_en": [
-      "GREEN",
-      "BLUE",
-      "RED",
-      "WHITE"
-    ],
-    "ans": 0,
-    "fact": "Старенький зеленый Rambler Classic был главной гордостью Энди Андерсона, который мыл и чинил его каждые выходные.",
-    "fact_en": "The old green Rambler Classic was Andy Anderson's pride and joy, which he washed and tinkered with every weekend."
-  },
-  {
-    "id": 42,
-    "cat": "Жизнь с Луи",
-    "cat_en": "Life with Louie",
-    "q": "КАК ЗОВУТ ПЯТИЛЕТНЕГО МЛАДШЕГО БРАТА ЛУИ?",
-    "q_en": "WHAT IS THE NAME OF LOUIE'S FIVE-YEAR-OLD YOUNGER BROTHER?",
-    "opts": [
-      "ТОММИ",
-      "МАЙКЛ",
-      "ЧАККИ",
-      "ДЭННИ"
-    ],
-    "opts_en": [
-      "TOMMY",
-      "MICHAEL",
-      "CHUCKY",
-      "DANNY"
-    ],
-    "ans": 0,
-    "fact": "В реальной жизни Томми был самым младшим из одиннадцати детей в семье Андерсонов.",
-    "fact_en": "In real life, Tommy was the youngest of the eleven children in the Anderson family."
-  },
-  {
-    "id": 43,
-    "cat": "Жизнь с Луи",
-    "cat_en": "Life with Louie",
-    "q": "КАК ЗОВУТ МАМУ ЛУИ В СЕМЬЕ АНДЕРСОНОВ?",
-    "q_en": "WHAT IS THE NAME OF LOUIE'S KIND-HEARTED MOTHER?",
-    "opts": [
-      "ОРА АНДЕРСОН",
-      "МАРТА АНДЕРСОН",
-      "ХЕЛЕН АНДЕРСОН",
-      "ЭДНА АНДЕРСОН"
-    ],
-    "opts_en": [
-      "ORA ANDERSON",
-      "MARTHA ANDERSON",
-      "HELEN ANDERSON",
-      "EDNA ANDERSON"
-    ],
-    "ans": 0,
-    "fact": "Ора была единственным человеком в доме, способным одним спокойным словом остудить пыл мужа Энди.",
-    "fact_en": "Ora was the emotional anchor of the family and the only person who could calm Andy down with a single word."
-  },
-  {
-    "id": 44,
-    "cat": "Жизнь с Луи",
-    "cat_en": "Life with Louie",
-    "q": "В КАКОМ ШТАТЕ США (ГОРОДОК СИДАР-НОЛЛ) ПРОИСХОДИТ ДЕЙСТВИЕ «ЖИЗНИ С ЛУИ»?",
-    "q_en": "IN WHICH U.S. STATE (IN THE TOWN OF CEDAR KNOLL) IS 'LIFE WITH LOUIE' SET?",
-    "opts": [
-      "ВИСКОНСИН",
-      "ТЕХАС",
-      "КАЛИФОРНИЯ",
-      "ФЛОРИДА"
-    ],
-    "opts_en": [
-      "WISCONSIN",
-      "TEXAS",
-      "CALIFORNIA",
-      "FLORIDA"
-    ],
-    "ans": 0,
-    "fact": "Снежные зимы Сидар-Нолла списаны с детства самого Луи Андерсона на Среднем Западе США.",
-    "fact_en": "The snowy winters of Cedar Knoll, Wisconsin were inspired by Louie Anderson's upbringing in the American Midwest."
-  },
-  {
-    "id": 45,
-    "cat": "Жизнь с Луи",
-    "cat_en": "Life with Louie",
-    "q": "КАК ЗОВУТ ШКОЛЬНОГО ХУЛИГАНА, ДРАЗНЯЩЕГО ЛУИ, ЧЬЯ МАТЬ ОРЕТ ЕЩЕ ГРОМЧЕ ОТЦА ЛУИ?",
-    "q_en": "WHAT IS THE NAME OF THE SCHOOL BULLY WHO TEASES LOUIE AND HAS AN EVEN LOUDER MOTHER?",
-    "opts": [
-      "ГЛЕН ГЛЕНН",
-      "ПИТЕР ЛИК",
-      "БИЗИ",
-      "КРЕЙГ БЕННЕТТ"
-    ],
-    "opts_en": [
-      "GLEN GLENN",
-      "PETER LIK",
-      "BEEZY",
-      "CRAIG BENNETT"
-    ],
-    "ans": 0,
-    "fact": "Громогласная мать Глена по имени Джен держала в страхе всех соседей в Сидар-Нолле.",
-    "fact_en": "Glen's booming mother, Jen Glenn, intimidated the entire Cedar Knoll neighborhood."
-  },
-  {
-    "id": 46,
-    "cat": "Жизнь с Луи",
-    "cat_en": "Life with Louie",
-    "q": "КАК ЗОВУТ ВЫСОКОГО САРКАСТИЧНОГО ЛУЧШЕГО ДРУГА ЛУИ, КОТОРЫЙ ПОСТОЯННО ЕГО ПОДКАЛЫВАЕТ?",
-    "q_en": "WHAT IS THE NAME OF LOUIE'S TALL, SARCASTIC BEST FRIEND WHO CONSTANTLY TEASES HIM?",
-    "opts": [
-      "МАЙКЛ ГРЮНВАЛЬД",
-      "ДЭННИ ПИКЕТТ",
-      "АРТУР ВАНДЕРВОЛЛ",
-      "ФРЕДДИ ФЕЙ"
-    ],
-    "opts_en": [
-      "MICHAEL GRUNEWALD",
-      "DANNY PICKETT",
-      "ARTHUR VANDERWALL",
-      "FREDDIE FAY"
-    ],
-    "ans": 0,
-    "fact": "Майкл Грюнвальд из обеспеченной семьи — ближайший приятель Луи, обожающий подшучивать над ним с абсолютно невозмутимым лицом.",
-    "fact_en": "Coming from a well-off family, deadpan Michael Grunewald is Louie's closest friend and loves teasing him with a straight face."
-  },
-  {
-    "id": 47,
-    "cat": "Жизнь с Луи",
-    "cat_en": "Life with Louie",
-    "q": "КАК ЗОВУТ ОДНОКЛАССНИЦУ, В КОТОРУЮ БЫЛ ВЛЮБЛЕН ЛУИ АНДЕРСОН?",
-    "q_en": "WHAT IS THE NAME OF THE CLASSMATE WHO WAS LOUIE'S CHILDHOOD CRUSH?",
-    "opts": [
-      "ДЖИННИ ХАРПЕР",
-      "ЛОРИ МАКНИ",
-      "ПЕННИ ГРАНТ",
-      "НЭНСИ ФРЭНСИС"
-    ],
-    "opts_en": [
-      "JEANNIE HARPER",
-      "LORI MACKNEY",
-      "PENNY GRANT",
-      "NANCY FRANCIS"
-    ],
-    "ans": 0,
-    "fact": "Джинни Харпер всегда заступалась за Луи, когда одноклассники подшучивали над ним.",
-    "fact_en": "Jeannie Harper always stood up for Louie whenever Glen Glenn or other kids teased him."
-  },
-  {
-    "id": 48,
-    "cat": "Жизнь с Луи",
-    "cat_en": "Life with Louie",
-    "q": "ГДЕ РАБОТАЛ ОТЕЦ ЛУИ АНДЕРСОНА?",
-    "q_en": "WHERE DID LOUIE'S FATHER, ANDY ANDERSON, WORK?",
-    "opts": [
-      "НА ТРАКТОРНОМ ЗАВОДЕ",
-      "НА БУМАЖНОЙ ФАБРИКЕ",
-      "В АВТОМАСТЕРСКОЙ",
-      "НА ПОЧТЕ"
-    ],
-    "opts_en": [
-      "AT THE TRACTOR FACTORY",
-      "AT THE PAPER MILL",
-      "AT AN AUTO REPAIR SHOP",
-      "AT THE POST OFFICE"
-    ],
-    "ans": 0,
-    "fact": "Энди работал на тракторном заводе и каждую бытовую ситуацию дома сравнивал со своей службой во Второй мировой.",
-    "fact_en": "Andy worked at a tractor plant and turned every minor household event into a dramatic World War II story."
-  },
-  {
-    "id": 49,
-    "cat": "Жизнь с Луи",
-    "cat_en": "Life with Louie",
-    "q": "КАКОГО ДОМАШНЕГО ПИТОМЦА ЛУИ ЗАВЕЛ, КОГДА ОТЕЦ НЕ РАЗРЕШИЛ КУПИТЬ СОБАКУ?",
-    "q_en": "WHAT PET DID LOUIE GET WHEN HIS FATHER REFUSED TO LET HIM HAVE A DOG?",
-    "opts": [
-      "ЗОЛОТУЮ РЫБКУ ПЕРЕЦ",
-      "ПОПУГАЯ КЕШУ",
-      "ХОМЯКА ЧАККИ",
-      "ЧЕРЕПАХУ РОККИ"
-    ],
-    "opts_en": [
-      "A GOLDFISH NAMED PEPPER",
-      "A PARROT NAMED POLLY",
-      "A HAMSTER NAMED CHUCKY",
-      "A TURTLE NAMED ROCKY"
-    ],
-    "ans": 0,
-    "fact": "В серии «Рыбка по имени Перец» Луи относился к золотой рыбке как к настоящему псу и даже гулял с аквариумом.",
-    "fact_en": "In 'A Fish Called Pepper', Louie treated his goldfish like a real dog and even carried the fishbowl around on walks."
-  },
-  {
-    "id": 50,
-    "cat": "Жизнь с Луи",
-    "cat_en": "Life with Louie",
-    "q": "КАКУЮ КОМАНДУ УЧИТЕЛЬ ФИЗКУЛЬТУРЫ ТРЕНЕР РОКУЭЛЛ ПОСТОЯННО ДАВАЛ ЛУИ НА УРОКАХ?",
-    "q_en": "WHAT DID GYM TEACHER COACH ROCKWELL CONSTANTLY SHOUT AT LOUIE IN 'LIFE WITH LOUIE'?",
-    "opts": [
-      "«АНДЕРСОН, ТРИ КРУГА!»",
-      "«АНДЕРСОН, ДВАДЦАТЬ ОТЖИМАНИЙ!»",
-      "«АНДЕРСОН, НА СКАМЕЙКУ!»",
-      "«АНДЕРСОН, КАНАТ!»"
-    ],
-    "opts_en": [
-      "'ANDERSON, GIVE ME THREE LAPS!'",
-      "'ANDERSON, TWENTY PUSH-UPS!'",
-      "'ANDERSON, HIT THE BENCH!'",
-      "'ANDERSON, CLIMB THE ROPE!'"
-    ],
-    "ans": 0,
-    "fact": "Суровый тренер Рокуэлл со свистком во рту заставлял Луи бегать круги по спортзалу за любое замечание.",
-    "fact_en": "Strict Coach Rockwell blew his whistle and made Louie run laps around the gym for every minor remark."
-  },
-  {
-    "id": 51,
-    "cat": "Детки из класса 402",
-    "cat_en": "The Kids from Room 402",
-    "q": "КАК ЗОВУТ ПРОНИЦАТЕЛЬНУЮ УЧИТЕЛЬНИЦУ КЛАССА 402?",
-    "q_en": "WHAT IS THE NAME OF THE SHARP-WITTED TEACHER OF ROOM 402?",
-    "opts": [
-      "МИСС ГРЕЙВС",
-      "МИССИС БЕССЕР",
-      "МИСС СТИВЕНС",
-      "МИСС ФРИЗЗЛ"
-    ],
-    "opts_en": [
-      "MISS GRAVES",
-      "MRS. BESSER",
-      "MISS STEVENS",
-      "MS. FRIZZLE"
-    ],
-    "ans": 0,
-    "fact": "Мисс Грейси Грейвс всегда на шаг впереди своих учеников и пресекает любую авантюру еще до того, как она начнется.",
-    "fact_en": "Miss Gracie Graves is always one step ahead of her students and foils their schemes before they even start."
-  },
-  {
-    "id": 52,
-    "cat": "Детки из класса 402",
-    "cat_en": "The Kids from Room 402",
-    "q": "КОРНЯМИ ИЗ КАКОЙ СТРАНЫ ГОРДИТСЯ УЧЕНИЦА ПОЛЛИ МАКШЕЙН, ОБОЖАЮЩАЯ КОЗ?",
-    "q_en": "WHICH COUNTRY'S HERITAGE IS GOAT-LOVING STUDENT POLLY MCSHANE PROUD OF?",
-    "opts": [
-      "ИЗ ЛИТВЫ",
-      "ИЗ ШОТЛАНДИИ",
-      "ИЗ ШВЕЦИИ",
-      "ИЗ КАНАДЫ"
-    ],
-    "opts_en": [
-      "LITHUANIA",
-      "SCOTLAND",
-      "SWEDEN",
-      "CANADA"
-    ],
-    "ans": 0,
-    "fact": "Полли гордится литовскими традициями, коллекционирует ложки и обожает свою козочку по кличке Шница.",
-    "fact_en": "Polly is fiercely proud of her Lithuanian heritage, collects spoons, and adores her pet goat Schnitzy."
-  },
-  {
-    "id": 53,
-    "cat": "Детки из класса 402",
-    "cat_en": "The Kids from Room 402",
-    "q": "КТО В КЛАССЕ 402 ПОСТОЯННО СИМУЛИРУЕТ БОЛЕЗНИ И СПИСЫВАЕТ, ЧТОБЫ НЕ УЧИТЬ УРОКИ?",
-    "q_en": "WHICH STUDENT IN ROOM 402 CONSTANTLY FAKES ILLNESSES TO SKIP TESTS?",
-    "opts": [
-      "ДЖЕССИ МАККОЙ",
-      "ВИННИ НАСТА",
-      "АРТУР ВАНДЕРВОЛЛ",
-      "ФРЕДДИ ФЕЙ"
-    ],
-    "opts_en": [
-      "JESSE MCCOY",
-      "VINNIE NASTA",
-      "ARTHUR VANDERWALL",
-      "FREDDIE FAY"
-    ],
-    "ans": 0,
-    "fact": "Мать Джесси чрезмерно опекает сына и верит в любую его простуду, чем Джесси беззастенчиво пользуется.",
-    "fact_en": "Jesse's overprotective mother falls for every fake fever he invents to stay home from school."
-  },
-  {
-    "id": 54,
-    "cat": "Детки из класса 402",
-    "cat_en": "The Kids from Room 402",
-    "q": "КТО ИЗ УЧЕНИКОВ КЛАССА 402 ПОСТОЯННО ПРОВОРАЧИВАЕТ КОММЕРЧЕСКИЕ СХЕМЫ В ШКОЛЕ?",
-    "q_en": "WHICH STUDENT IN ROOM 402 IS ALWAYS RUNNING UNDERGROUND BUSINESS SCHEMES AT SCHOOL?",
-    "opts": [
-      "АРТУР ВАНДЕРВОЛЛ",
-      "ДЖЕССИ МАККОЙ",
-      "ВИННИ НАСТА",
-      "ДЭННИ ПИКЕТТ"
-    ],
-    "opts_en": [
-      "ARTHUR VANDERWALL",
-      "JESSE MCCOY",
-      "VINNIE NASTA",
-      "DANNY PICKETT"
-    ],
-    "ans": 0,
-    "fact": "Предприимчивый Артур открывал в школе платную библиотеку, агентство нянь и продажу «страховок» от наказаний.",
-    "fact_en": "Enterprising Arthur ran everything from a paid lending library to a backyard daycare to make a quick buck."
-  },
-  {
-    "id": 55,
-    "cat": "Детки из класса 402",
-    "cat_en": "The Kids from Room 402",
-    "q": "КАКАЯ САМОУВЕРЕННАЯ УЧЕНИЦА КЛАССА 402 МЕЧТАЕТ БЫТЬ САМОЙ ПОПУЛЯРНОЙ ДЕВОЧКОЙ В ШКОЛЕ?",
-    "q_en": "WHICH BOSSY STUDENT IN ROOM 402 IS OBSESSED WITH BEING THE MOST POPULAR GIRL IN SCHOOL?",
-    "opts": [
-      "НЭНСИ ФРЭНСИС",
-      "ПЕННИ ГРАНТ",
-      "ПОЛЛИ МАКШЕЙН",
-      "ГАББИ"
-    ],
-    "opts_en": [
-      "NANCY FRANCIS",
-      "PENNY GRANT",
-      "POLLY MCSHANE",
-      "GABRIELLE"
-    ],
-    "ans": 0,
-    "fact": "Нэнси помешана на своем авторитете среди сверстников, но из-за собственного упрямства часто остается в дураках.",
-    "fact_en": "Nancy is obsessed with popularity and social status, though her stubbornness often backfires."
-  },
-  {
-    "id": 56,
-    "cat": "Детки из класса 402",
-    "cat_en": "The Kids from Room 402",
-    "q": "КАК ЗОВУТ ЛУЧШЕГО ДРУГА И НАПАРНИКА ДЖЕССИ МАККОЯ В КЛАССЕ 402?",
-    "q_en": "WHO IS JESSE MCCOY'S BEST FRIEND AND FELLOW PRANKSTER IN ROOM 402?",
-    "opts": [
-      "ВИННИ НАСТА",
-      "ФРЕДДИ ФЕЙ",
-      "САНДЖЕЙ",
-      "ПИГГИ"
-    ],
-    "opts_en": [
-      "VINNIE NASTA",
-      "FREDDIE FAY",
-      "SANJAY",
-      "PIGGY"
-    ],
-    "ans": 0,
-    "fact": "Винни и Джесси сидят на задних партах и постоянно ищут самый легкий способ сдать школьный проект.",
-    "fact_en": "Vinnie and Jesse sit in the back row and always look for shortcuts on every school assignment."
-  },
-  {
-    "id": 57,
-    "cat": "Детки из класса 402",
-    "cat_en": "The Kids from Room 402",
-    "q": "КТО ЯВЛЯЕТСЯ САМОЙ ДОБРОЙ И ПРИЛЕЖНОЙ УЧЕНИЦЕЙ КЛАССА 402, С КОТОРОЙ ДРУЖИТ НЭНСИ?",
-    "q_en": "WHO IS THE KINDEST AND MOST HONEST STUDENT IN ROOM 402?",
-    "opts": [
-      "ПЕННИ ГРАНТ",
-      "ПОЛЛИ МАКШЕЙН",
-      "ДЖОРДАН",
-      "ЛОРИ МАКНИ"
-    ],
-    "opts_en": [
-      "PENNY GRANT",
-      "POLLY MCSHANE",
-      "JORDAN",
-      "LORI MACKNEY"
-    ],
-    "ans": 0,
-    "fact": "Когда Пенни совершает хотя бы мелкий проступок, ее начинает мучить совесть до тех пор, пока она сама во всем не признается.",
-    "fact_en": "Whenever Penny commits even the smallest mistake, her conscience bothers her until she confesses."
-  },
-  {
-    "id": 58,
-    "cat": "Детки из класса 402",
-    "cat_en": "The Kids from Room 402",
-    "q": "КАК ЗОВУТ ДИРЕКТОРА ШКОЛЫ, В КОТОРОЙ НАХОДИТСЯ КЛАСС 402?",
-    "q_en": "WHAT IS THE NAME OF THE SCHOOL PRINCIPAL IN 'THE KIDS FROM ROOM 402'?",
-    "opts": [
-      "МИСТЕР БЕССЕР",
-      "МИСТЕР ДЕРОЗА",
-      "МИСТЕР ХАТЧИНС",
-      "МИСТЕР СМИТ"
-    ],
-    "opts_en": [
-      "MR. BESSER",
-      "MR. DEROSA",
-      "MR. HUTCHINS",
-      "MR. SMITH"
-    ],
-    "ans": 0,
-    "fact": "Суетливый директор Стюарт Бессер плохо справляется с управлением школой и во всем полагается на мисс Грейвс.",
-    "fact_en": "Frazzled Principal Stuart Besser struggles to run the school and relies heavily on Miss Graves."
-  },
-  {
-    "id": 59,
-    "cat": "Детки из класса 402",
-    "cat_en": "The Kids from Room 402",
-    "q": "КАК ЗОВУТ ШКОЛЬНОГО ХУЛИГАНА, ДЕРЖАЩЕГО В СТРАХЕ УЧЕНИКОВ КЛАССА 402?",
-    "q_en": "WHAT IS THE NAME OF THE SCHOOLYARD BULLY FEARED BY THE KIDS OF ROOM 402?",
-    "opts": [
-      "ЗАК",
-      "ГЛЕН",
-      "БУТЧ",
-      "КРЕЙГ"
-    ],
-    "opts_en": [
-      "ZACK",
-      "GLEN",
-      "BUTCH",
-      "CRAIG"
-    ],
-    "ans": 0,
-    "fact": "Зак держит в страхе школьный двор и коридоры, из-за чего Джесси и Винни постоянно ищут обходные пути.",
-    "fact_en": "Zack terrorizes the hallway and playground, forcing Jesse and Vinnie to constantly plan escape routes."
-  },
-  {
-    "id": 60,
-    "cat": "Детки из класса 402",
-    "cat_en": "The Kids from Room 402",
-    "q": "КАКАЯ УЧЕНИЦА ИЗ КЛАССА 402 ЖИВЕТ В САМОЙ БОГАТОЙ СЕМЬЕ, НО СКРЫВАЕТ СВОЕ БОГАТСТВО?",
-    "q_en": "WHICH STUDENT IN ROOM 402 COMES FROM A VERY WEALTHY FAMILY BUT TRIES TO HIDE IT?",
-    "opts": [
-      "ДЖОРДАН",
-      "ГАББИ",
-      "ПЕННИ",
-      "МЭРИ-ЭНН"
-    ],
-    "opts_en": [
-      "JORDAN",
-      "GABRIELLE",
-      "PENNY",
-      "MARY-ANN"
-    ],
-    "ans": 0,
-    "fact": "У семьи Джордан огромный особняк с бассейном и лимузин, но она стесняется роскоши, в то время как Нэнси мечтает к ней напроситься.",
-    "fact_en": "Jordan lives in a mansion with a limousine and pool, which makes Nancy desperate to become her best friend."
-  },
-  {
-    "id": 61,
-    "cat": "Тотали Спайс!",
-    "cat_en": "Totally Spies!",
-    "q": "КАК ЗОВУТ ТРЕХ ГЛАВНЫХ ГЕРОИНЬ МУЛЬТСЕРИАЛА «ТОТАЛИ СПАЙС!»?",
-    "q_en": "WHAT ARE THE NAMES OF THE THREE MAIN HEROINES OF 'TOTALLY SPIES!'?",
-    "opts": [
-      "СЭМ, КЛОВЕР И АЛЕКС",
-      "ВИЛЛ, ИРМА И КОРНЕЛИЯ",
-      "БЛУМ, СТЕЛЛА И ФЛОРА",
-      "МЭНДИ, КЭТ И ДОМИНИК"
-    ],
-    "opts_en": [
-      "SAM, CLOVER, AND ALEX",
-      "WILL, IRMA, AND CORNELIA",
-      "BLOOM, STELLA, AND FLORA",
-      "MANDY, CAITLIN, AND DOMINIQUE"
-    ],
-    "ans": 0,
-    "fact": "В первых четырех сезонах девушки учатся в старшей школе Беверли-Хиллз, а в пятом поступают в университет Малибу.",
-    "fact_en": "The trio attend Beverly Hills High in the first four seasons before moving on to Mali-U in season five."
-  },
-  {
-    "id": 62,
-    "cat": "Тотали Спайс!",
-    "cat_en": "Totally Spies!",
-    "q": "КАК НАЗЫВАЕТСЯ СЕКРЕТНАЯ ОРГАНИЗАЦИЯ ПОД РУКОВОДСТВОМ ДЖЕРРИ, НА КОТОРУЮ РАБОТАЮТ ШПИОНКИ?",
-    "q_en": "WHAT IS THE NAME OF THE SECRET AGENCY LED BY JERRY WHERE THE GIRLS WORK?",
-    "opts": [
-      "WOOHP (ВОЗЛ)",
-      "S.H.I.E.L.D.",
-      "M.B.C.",
-      "A.T.O.M."
-    ],
-    "opts_en": [
-      "WOOHP",
-      "S.H.I.E.L.D.",
-      "M.B.C.",
-      "A.T.O.M."
-    ],
-    "ans": 0,
-    "fact": "Аббревиатура расшифровывается как World Organization of Human Protection (Всемирная организация защиты людей).",
-    "fact_en": "WOOHP stands for the World Organization of Human Protection, founded and headed by Jerry Lewis."
-  },
-  {
-    "id": 63,
-    "cat": "Тотали Спайс!",
-    "cat_en": "Totally Spies!",
-    "q": "КАКОЙ ПРЕДМЕТ КОСМЕТИКИ СЛУЖИТ ШПИОНКАМ ГЛАВНЫМ КОММУНИКАТОРОМ ДЛЯ СВЯЗИ С ДЖЕРРИ?",
-    "q_en": "WHICH MAKEUP ITEM SERVES AS THE SPIES' PRIMARY COMMUNICATOR WITH JERRY?",
-    "opts": [
-      "КОМПАКТ-ПУДРА",
-      "ГУБНАЯ ПОМАДА",
-      "ТУШЬ ДЛЯ РЕСНИЦ",
-      "ФЛАКОН ДУХОВ"
-    ],
-    "opts_en": [
-      "COMPOWDER (POWDER COMPACT)",
-      "LASER LIPSTICK",
-      "MASCARA WAND",
-      "PERFUME BOTTLE"
-    ],
-    "ans": 0,
-    "fact": "В русском дубляже гаджет называли «компакт-пудра» или «ксенопудра» (в оригинале Compowder).",
-    "fact_en": "Known as the Compowder in English and 'Ksenopudra' in the Russian dub, it functions as a video phone and scanner."
-  },
-  {
-    "id": 64,
-    "cat": "Тотали Спайс!",
-    "cat_en": "Totally Spies!",
-    "q": "КАК ЗОВУТ ГЛАВНУЮ ШКОЛЬНУЮ СОПЕРНИЦУ КЛОВЕР?",
-    "q_en": "WHAT IS THE NAME OF CLOVER'S ARCH-RIVAL AT BEVERLY HILLS HIGH?",
-    "opts": [
-      "МЭНДИ",
-      "БРИТНИ",
-      "ТИФФАНИ",
-      "НЭНСИ"
-    ],
-    "opts_en": [
-      "MANDY",
-      "BRITNEY",
-      "TIFFANY",
-      "NANCY"
-    ],
-    "ans": 0,
-    "fact": "В нескольких сериях Мэнди случайно попадала в WOOHP и даже становилась временной шпионкой в фиолетовом костюме.",
-    "fact_en": "In a few episodes, Mandy accidentally ended up at WOOHP and briefly became a spy wearing a purple catsuit."
-  },
-  {
-    "id": 65,
-    "cat": "Тотали Спайс!",
-    "cat_en": "Totally Spies!",
-    "q": "КАКОГО ЦВЕТА ШПИОНСКИЙ КОМБИНЕЗОН НОСИТ СЭМ В МУЛЬТСЕРИАЛЕ «ТОТАЛИ СПАЙС!»?",
-    "q_en": "WHAT COLOR CATSUIT DOES SAM WEAR ON MISSIONS?",
-    "opts": [
-      "ЗЕЛЕНОГО",
-      "КРАСНОГО",
-      "ЖЕЛТОГО",
-      "СИНЕГО"
-    ],
-    "opts_en": [
-      "GREEN",
-      "RED",
-      "YELLOW",
-      "BLUE"
-    ],
-    "ans": 0,
-    "fact": "Сэм носит зеленый костюм, Кловер — красный, Алекс — желтый, а Бритни — темно-синий.",
-    "fact_en": "Sam wears green, Clover wears red, Alex wears yellow, and recurring spy Britney wears blue."
-  },
-  {
-    "id": 66,
-    "cat": "Тотали Спайс!",
-    "cat_en": "Totally Spies!",
-    "q": "КАК ЗВАЛИ КОМПЬЮТЕРНУЮ СИСТЕМУ WOOHP В ТРЕТЬЕМ И ЧЕТВЕРТОМ СЕЗОНАХ, ВЫДАВАВШУЮ ШПИОНКАМ ГАДЖЕТЫ?",
-    "q_en": "WHAT WAS THE NAME OF WOOHP'S ARTIFICIAL INTELLIGENCE SYSTEM IN SEASONS 3 AND 4?",
-    "opts": [
-      "ГЛЭДИС",
-      "ДЖАРВИС",
-      "КАРЕН",
-      "СИРИУС"
-    ],
-    "opts_en": [
-      "G.L.A.D.I.S.",
-      "J.A.R.V.I.S.",
-      "K.A.R.E.N.",
-      "S.I.R.I.U.S."
-    ],
-    "ans": 0,
-    "fact": "Искусственный интеллект ГЛЭДИС обладал собственным характером и постоянно пререкался с Джерри.",
-    "fact_en": "G.L.A.D.I.S. (Gadget Lending and Distribution Interactive System) had a sassy attitude and often argued with Jerry."
-  },
-  {
-    "id": 67,
-    "cat": "Тотали Спайс!",
-    "cat_en": "Totally Spies!",
-    "q": "КТО СОЗДАЛ ПРЕСТУПНЫЙ СИНДИКАТ ЛАМОС, ЧТОБЫ ОТОМСТИТЬ ДЖЕРРИ И WOOHP?",
-    "q_en": "WHO FOUNDED THE EVIL ORGANIZATION L.A.M.O.S. TO TAKE REVENGE ON JERRY?",
-    "opts": [
-      "ТЕРЕНС, БРАТ ДЖЕРРИ",
-      "ДИРЕКТОР ШКОЛЫ",
-      "ОТЕЦ МЭНДИ",
-      "БЫВШИЙ АГЕНТ ВОЗЛ"
-    ],
-    "opts_en": [
+    id: 1,
+    cat: 'Шаман Кинг',
+    cat_en: 'Shaman King',
+    q: 'КАК ЗОВУТ ДУХА-САМУРАЯ, ХРАНИТЕЛЯ ЙО АСАКУРЫ?',
+    q_en: "WHAT IS THE NAME OF YOH ASAKURA'S GUARDIAN SAMURAI SPIRIT?",
+    opts: ['КАОНАСИ', 'АМИДАМАРУ', 'КАСПЕР', 'КОРОРО'],
+    opts_en: ['KAONASHI', 'AMIDAMARU', 'CASPER', 'KORORO'],
+    ans: 1,
+    fact: 'При жизни Амидамару был легендарным самураем XV века: он отказался предать друга Мосукэ и в одиночку вышел против целой армии.',
+    fact_en: "In life, Amidamaru was a legendary 15th-century samurai who refused to betray his friend Mosuke and fought an entire army alone.",
+  },
+  {
+    id: 2,
+    cat: 'Шаман Кинг',
+    cat_en: 'Shaman King',
+    q: 'КАК НАЗЫВАЕТСЯ МЕЧ АМИДАМАРУ, ВЫКОВАННЫЙ ЕГО ДРУГОМ МОСУКЭ?',
+    q_en: "WHAT IS THE NAME OF AMIDAMARU'S KATANA FORGED BY HIS FRIEND MOSUKE?",
+    opts: ['ХАРУСАМЕ', 'КУСАНАГИ', 'ЗАНГЕЦУ', 'МУРАМАСА'],
+    opts_en: ['HARUSAME', 'KUSANAGI', 'ZANGETSU', 'MURAMASA'],
+    ans: 0,
+    fact: '«Харусаме» переводится с японского как «Весенний дождь» — для него Мосукэ переплавил единственный нож своего отца.',
+    fact_en: "Harusame translates from Japanese as 'Spring Rain' — Mosuke melted down his father's only knife to forge it.",
+  },
+  {
+    id: 3,
+    cat: 'Шаман Кинг',
+    cat_en: 'Shaman King',
+    q: 'КАК В ОЗВУЧКЕ JETIX ЗВАЛИ БРАТА-БЛИЗНЕЦА И ГЛАВНОГО ВРАГА ЙО?',
+    q_en: "WHAT WAS YOH'S TWIN BROTHER AND MAIN RIVAL CALLED IN THE JETIX DUB?",
+    opts: ['ЗИК АСАКУРА', 'САЙ АСАКУРА', 'КРИС АСАКУРА', 'ДРЕЙК АСАКУРА'],
+    opts_en: ['ZEKE ASAKURA', 'SAI ASAKURA', 'CHRIS ASAKURA', 'DRAKE ASAKURA'],
+    ans: 0,
+    fact: 'В японском оригинале его зовут Хао, но русский дубляж Jetix делали по западной версии 4Kids, где он стал Зиком.',
+    fact_en: 'In the Japanese original his name is Hao, while the Western and Jetix dubs localized him as Zeke.',
+  },
+  {
+    id: 4,
+    cat: 'Шаман Кинг',
+    cat_en: 'Shaman King',
+    q: 'КАК В ОЗВУЧКЕ JETIX ЗВАЛИ ЛУЧШЕГО ДРУГА ЙО АСАКУРЫ?',
+    q_en: "WHAT WAS YOH ASAKURA'S BEST FRIEND CALLED IN THE JETIX DUB?",
+    opts: ['МОРТИ', 'КЕННИ', 'МАРТИ', 'МОРИ'],
+    opts_en: ['MORTY', 'KENNY', 'MARTY', 'MORI'],
+    ans: 0,
+    fact: 'В оригинальной манге его зовут Манта Оямада, а его семья владеет одной из крупнейших корпораций Японии.',
+    fact_en: 'In the original manga his name is Manta Oyamada, and his family owns one of Japan’s largest corporations.',
+  },
+  {
+    id: 5,
+    cat: 'Шаман Кинг',
+    cat_en: 'Shaman King',
+    q: 'КАК ЗОВУТ ДУХА-ХРАНИТЕЛЯ ЛЕННИ ТАО?',
+    q_en: "WHAT IS THE NAME OF LEN TAO'S GUARDIAN SPIRIT?",
+    opts: ['БАСОН', 'ТОКАГЕРО', 'ШАМАШ', 'МИК'],
+    opts_en: ['BASON', 'TOKAGERO', 'SHAMASH', 'MIC'],
+    ans: 0,
+    fact: 'В оригинале шамана зовут Тао Рен, а его дух Басон при жизни был китайским полководцем с тяжелой алебардой.',
+    fact_en: 'Known as Tao Ren in Japan, his guardian Bason was a Chinese general who fought with a heavy Guan Dao polearm.',
+  },
+  {
+    id: 6,
+    cat: 'Шаман Кинг',
+    cat_en: 'Shaman King',
+    q: 'КАК НАЗЫВАЕТСЯ БРАСЛЕТ, КОТОРЫЙ ПЛЕМЯ ПАТЧ ВЫДАЕТ УЧАСТНИКАМ ТУРНИРА?',
+    q_en: 'WHAT IS THE WRIST DEVICE GIVEN BY THE PATCH TRIBE TO SHAMAN FIGHT CONTESTANTS?',
+    opts: ['ОРАКУЛ', 'СКАУТЕР', 'КОММУНИКАТОР', 'НАВИГАТОР'],
+    opts_en: ['ORACLE BELL', 'SCOUTER', 'COMMUNICATOR', 'NAVIGATOR'],
+    ans: 0,
+    fact: 'Оракул показывает расписание боев и измеряет уровень духовной силы шамана — фуреку.',
+    fact_en: "The Oracle Bell sends match schedules and measures a shaman's Furyoku level.",
+  },
+  {
+    id: 7,
+    cat: 'Шаман Кинг',
+    cat_en: 'Shaman King',
+    q: 'КАК ЗОВУТ НЕВЕСТУ И СТРОГОГО ТРЕНЕРА ЙО АСАКУРЫ?',
+    q_en: "WHO IS YOH ASAKURA'S FIANCEE AND STRICT TRAINER?",
+    opts: ['АННА КЕЯМА', 'ДЖУН ТАО', 'ТАМАРА', 'ПИЛИКА'],
+    opts_en: ['ANNA KYOYAMA', 'JUN TAO', 'TAMARA', 'PILIKA'],
+    ans: 0,
+    fact: 'Анна — медиум-итако: с помощью четок из 1080 бусин она способна призвать и подчинить почти любого духа.',
+    fact_en: 'Anna is an Itako medium who can summon and bind almost any spirit using her 1080 beads.',
+  },
+  {
+    id: 8,
+    cat: 'Шаман Кинг',
+    cat_en: 'Shaman King',
+    q: 'КАКОЙ ДУХ ПОМОГАЕТ СНОУБОРДИСТУ ТРЕЮ УПРАВЛЯТЬ ЛЬДОМ?',
+    q_en: 'WHICH SPIRIT HELPS SNOWBOARDER TREY CONTROL ICE?',
+    opts: ['КОРОРО', 'ХЛОЯ', 'ПОНЧИ', 'КОНЧИ'],
+    opts_en: ['KORORO', 'CHLOE', 'PONCHI', 'KONCHI'],
+    ans: 0,
+    fact: 'В японской версии Трея зовут Хорохоро, а Короро — крошечный дух из народца, живущего под листьями белокопытника.',
+    fact_en: 'Called Horohoro in Japan, Trey fights alongside Kororo, a tiny Koropokkuru spirit who lives under butterbur leaves.',
+  },
+  {
+    id: 9,
+    cat: 'Шаман Кинг',
+    cat_en: 'Shaman King',
+    q: 'КАК ЗОВУТ ДУХА-РАЗБОЙНИКА, СТАВШЕГО ХРАНИТЕЛЕМ РИО?',
+    q_en: "WHAT IS THE NAME OF THE BANDIT SPIRIT WHO BECAME RIO'S GUARDIAN?",
+    opts: ['ТОКАГЕРО', 'ОРОЧИ', 'КАМАИТАЧИ', 'ГЕККО'],
+    opts_en: ['TOKAGERO', 'OROCHI', 'KAMAITACHI', 'GEKKO'],
+    ans: 0,
+    fact: 'При жизни Токагеро погиб от меча Амидамару, но позже помирился с ним и стал верным напарником Рио.',
+    fact_en: "In life, Tokagero was defeated by Amidamaru, but he later made peace and became Rio's loyal guardian.",
+  },
+  {
+    id: 10,
+    cat: 'Шаман Кинг',
+    cat_en: 'Shaman King',
+    q: 'КЕМ БЫЛ ШАМАН ФАУСТ VIII, МЕЧТАВШИЙ ВЕРНУТЬ К ЖИЗНИ ЖЕНУ ЭЛАЙЗУ?',
+    q_en: 'WHAT WAS THE PROFESSION OF FAUST VIII, WHO FOUGHT TO BRING BACK HIS WIFE ELIZA?',
+    opts: ['ВРАЧОМ-НЕКРОМАНТОМ', 'АЛХИМИКОМ', 'АРХЕОЛОГОМ', 'СКУЛЬПТОРОМ'],
+    opts_en: ['A NECROMANCER DOCTOR', 'AN ALCHEMIST', 'AN ARCHAEOLOGIST', 'A SCULPTOR'],
+    ans: 0,
+    fact: 'Потомок знаменитого доктора Фауста пошел на Турнир Шаманов ради одной цели — воскресить любимую Элайзу.',
+    fact_en: 'A descendant of Doctor Faustus, he entered the Shaman Fight for one reason only: to resurrect his wife Eliza.',
+  },
+  {
+    id: 11,
+    cat: 'Шаман Кинг',
+    cat_en: 'Shaman King',
+    q: 'КАК ЗОВУТ СУДЬЮ ПЛЕМЕНИ ПАТЧ, ПРИНИМАВШЕГО У ЙО ЭКЗАМЕН НА ТУРНИР?',
+    q_en: 'WHICH PATCH TRIBE OFFICIAL TESTED YOH FOR THE SHAMAN FIGHT?',
+    opts: ['СИЛВА', 'КАЛИМ', 'ГОЛДВА', 'ХРОМ'],
+    opts_en: ['SILVA', 'KALIM', 'GOLDVA', 'CHROME'],
+    ans: 0,
+    fact: 'Силва сражается сразу с пятью духами-тотемами (орлом, змеей, бизоном, койотом и черепахой) и приходится роду Асакура дальним родственником.',
+    fact_en: 'Silva fights with five totem spirits at once and is a distant descendant of the Asakura bloodline.',
+  },
+  {
+    id: 12,
+    cat: 'Шаман Кинг',
+    cat_en: 'Shaman King',
+    q: 'ЧТО ЛАЙСЕРГ ДИТЕЛ ИСПОЛЬЗУЕТ КАК ПРОВОДНИК ДЛЯ СВОЕГО ДУХА ХЛОИ?',
+    q_en: 'WHAT OBJECT DOES LYSERG DIETHEL USE AS A MEDIUM FOR HIS SPIRIT CHLOE?',
+    opts: ['КРИСТАЛЛИЧЕСКИЙ МАЯТНИК', 'КАРМАННЫЕ ЧАСЫ', 'СЕРЕБРЯНЫЙ КОМПАС', 'КОЛЬЦО С РУБИНОМ'],
+    opts_en: ['A CRYSTAL PENDULUM', 'A POCKET WATCH', 'A SILVER COMPASS', 'A RUBY RING'],
+    ans: 0,
+    fact: 'В оригинале фею зовут Морфин: вместе с маятником она помогала Лайсергу находить союзников и направлять удары.',
+    fact_en: 'Named Morphine in Japan, the poppy fairy pairs with Lyserg’s dowsing pendulum to track targets and guide attacks.',
+  },
+  {
+    id: 13,
+    cat: 'Наруто',
+    cat_en: 'Naruto',
+    q: 'КАКОЙ ХВОСТАТЫЙ ЗВЕРЬ ЗАПЕЧАТАН ВНУТРИ НАРУТО УЗУМАКИ?',
+    q_en: 'WHICH TAILED BEAST IS SEALED INSIDE NARUTO UZUMAKI?',
+    opts: ['ДЕВЯТИХВОСТЫЙ ЛИС', 'ОДНОХВОСТЫЙ ЕНОТ', 'ВОСЬМИХВОСТЫЙ БЫК', 'ДВУХВОСТАЯ КОШКА'],
+    opts_en: ['NINE-TAILED FOX', 'ONE-TAILED TANUKI', 'EIGHT-TAILED OX', 'TWO-TAILED CAT'],
+    ans: 0,
+    fact: 'Четвертый Хокаге Минато Намикадзе ценой своей жизни запечатал Девятихвостого Лиса Кураму в новорожденном сыне.',
+    fact_en: 'The Fourth Hokage, Minato Namikaze, gave his life to seal the Nine-Tailed Fox, Kurama, inside his newborn son.',
+  },
+  {
+    id: 14,
+    cat: 'Наруто',
+    cat_en: 'Naruto',
+    q: 'КАК НАЗЫВАЕТСЯ РОДНАЯ ДЕРЕВНЯ НАРУТО?',
+    q_en: "WHAT IS THE NAME OF NARUTO'S HOME VILLAGE?",
+    opts: ['СКРЫТЫЙ ЛИСТ', 'СКРЫТЫЙ ПЕСОК', 'СКРЫТЫЙ ТУМАН', 'СКРЫТОЕ ОБЛАКО'],
+    opts_en: ['HIDDEN LEAF', 'HIDDEN SAND', 'HIDDEN MIST', 'HIDDEN CLOUD'],
+    ans: 0,
+    fact: 'Деревня Скрытого Листа, или Коноха, находится в Стране Огня и управляется Хокаге.',
+    fact_en: 'The Hidden Leaf Village (Konohagakure) lies in the Land of Fire and is led by the Hokage.',
+  },
+  {
+    id: 15,
+    cat: 'Наруто',
+    cat_en: 'Naruto',
+    q: 'КТО СТАЛ НАСТАВНИКОМ КОМАНДЫ №7 — НАРУТО, САСКЕ И САКУРЫ?',
+    q_en: 'WHO WAS THE SENSEI OF TEAM 7 — NARUTO, SASUKE, AND SAKURA?',
+    opts: ['КАКАШИ ХАТАКЕ', 'МАЙТО ГАЙ', 'ИРУКА УМИНО', 'АСУМА САРУТОБИ'],
+    opts_en: ['KAKASHI HATAKE', 'MIGHT GUY', 'IRUKA UMINO', 'ASUMA SARUTOBI'],
+    ans: 0,
+    fact: 'Благодаря Шарингану Какаши прозвали «Копирующим ниндзя» — он знает больше тысячи чужих техник.',
+    fact_en: 'Thanks to his Sharingan, Kakashi earned the nickname Copy Ninja after copying more than a thousand jutsu.',
+  },
+  {
+    id: 16,
+    cat: 'Наруто',
+    cat_en: 'Naruto',
+    q: 'КАК НАЗЫВАЕТСЯ ГЛАВНАЯ ТЕХНИКА, КОТОРОЙ ДЖИРАЙЯ ОБУЧИЛ НАРУТО?',
+    q_en: 'WHICH SIGNATURE TECHNIQUE DID JIRAIYA TEACH NARUTO?',
+    opts: ['РАСЕНГАН', 'ЧИДОРИ', 'РАЙКИРИ', 'АМАТЕРАСУ'],
+    opts_en: ['RASENGAN', 'CHIDORI', 'RAIKIRI', 'AMATERASU'],
+    ans: 0,
+    fact: 'Расенган придумал Четвертый Хокаге — он потратил три года, чтобы научиться скручивать чакру в идеальный шар.',
+    fact_en: 'The Fourth Hokage invented the Rasengan, spending three years perfecting its spinning sphere of pure chakra.',
+  },
+  {
+    id: 17,
+    cat: 'Наруто',
+    cat_en: 'Naruto',
+    q: 'КАКОЕ БЛЮДО НАРУТО ОБОЖАЕТ В ЗАКУСОЧНОЙ «ИЧИРАКУ»?',
+    q_en: "WHAT IS NARUTO'S FAVORITE DISH AT ICHIRAKU?",
+    opts: ['МИСО-РАМЕН', 'РОЛЛЫ С УГРЕМ', 'РИСОВЫЕ ОНИГИРИ', 'ЖАРЕНАЯ ЛАПША'],
+    opts_en: ['MISO RAMEN', 'EEL SUSHI ROLLS', 'RICE ONIGIRI', 'FRIED NOODLES'],
+    ans: 0,
+    fact: 'Хозяин закусочной старик Теучи был одним из немногих в Конохе, кто с детства относился к Наруто с теплом.',
+    fact_en: 'Shop owner Teuchi was one of the few people in Konoha who treated Naruto kindly from childhood.',
+  },
+  {
+    id: 18,
+    cat: 'Наруто',
+    cat_en: 'Naruto',
+    q: 'ЧТО ГААРА ПОСТОЯННО НОСИТ ЗА СПИНОЙ?',
+    q_en: 'WHAT DOES GAARA ALWAYS CARRY ON HIS BACK?',
+    opts: ['ТЫКВУ С ПЕСКОМ', 'БОЕВОЙ ВЕЕР', 'МАРИОНЕТКУ «ВОРОН»', 'СВИТОК ПРИЗЫВА'],
+    opts_en: ['A GOURD OF SAND', 'A GIANT WAR FAN', 'THE CROW PUPPET', 'A SUMMONING SCROLL'],
+    ans: 0,
+    fact: 'Песок внутри тыквы пропитан чакрой Гаары и сам бросается защищать хозяина при любой угрозе.',
+    fact_en: "The sand inside Gaara's gourd is infused with his chakra and shields him automatically from danger.",
+  },
+  {
+    id: 19,
+    cat: 'Наруто',
+    cat_en: 'Naruto',
+    q: 'КАКАЯ СИЛА ГЛАЗ ПЕРЕДАЕТСЯ ПО НАСЛЕДСТВУ В КЛАНЕ УЧИХА?',
+    q_en: 'WHAT IS THE INHERITED EYE POWER OF THE UCHIHA CLAN?',
+    opts: ['ШАРИНГАН', 'БЬЯКУГАН', 'РИННЕГАН', 'ТЕНСЕЙГАН'],
+    opts_en: ['SHARINGAN', 'BYAKUGAN', 'RINNEGAN', 'TENSEIGAN'],
+    ans: 0,
+    fact: 'Шаринган пробуждается от сильного потрясения, позволяет видеть потоки чакры и читать движения врага.',
+    fact_en: 'Awakened by intense emotion, the Sharingan reveals chakra flow and lets its user read an opponent’s moves.',
+  },
+  {
+    id: 20,
+    cat: 'Наруто',
+    cat_en: 'Naruto',
+    q: 'ЧТО РОК ЛИ СНЯЛ С НОГ В БОЮ ПРОТИВ ГААРЫ НА ЭКЗАМЕНЕ?',
+    q_en: 'WHAT DID ROCK LEE TAKE OFF HIS LEGS DURING HIS FIGHT WITH GAARA?',
+    opts: ['УТЯЖЕЛИТЕЛИ', 'СТАЛЬНЫЕ НАКОЛЕННИКИ', 'ЭЛАСТИЧНЫЕ БИНТЫ', 'ПЕЧАТИ ЧАКРЫ'],
+    opts_en: ['ANKLE WEIGHTS', 'STEEL KNEE GUARDS', 'BANDAGES', 'CHAKRA SEALS'],
+    ans: 0,
+    fact: 'Когда сброшенные утяжелители проломили каменный пол арены, этот момент стал одним из самых культовых в аниме.',
+    fact_en: "When Rock Lee's dropped weights cracked the stone arena floor, it became one of the show's most iconic moments.",
+  },
+  {
+    id: 21,
+    cat: 'Наруто',
+    cat_en: 'Naruto',
+    q: 'КАК ЗОВУТ СТАРШЕГО БРАТА САСКЕ, УНИЧТОЖИВШЕГО КЛАН УЧИХА?',
+    q_en: "WHAT IS THE NAME OF SASUKE'S OLDER BROTHER WHO WIPED OUT THE UCHIHA CLAN?",
+    opts: ['ИТАЧИ УЧИХА', 'ШИСУИ УЧИХА', 'ОБИТО УЧИХА', 'МАДАРА УЧИХА'],
+    opts_en: ['ITACHI UCHIHA', 'SHISUI UCHIHA', 'OBITO UCHIHA', 'MADARA UCHIHA'],
+    ans: 0,
+    fact: 'Итачи попал в АНБУ уже в 11 лет, а после ухода из Конохи вступил в организацию «Акацуки».',
+    fact_en: 'Itachi joined the ANBU at age 11 and later became a member of the Akatsuki after leaving Konoha.',
+  },
+  {
+    id: 22,
+    cat: 'Наруто',
+    cat_en: 'Naruto',
+    q: 'КАКОЙ МЕЧНИК СКРЫТОГО ТУМАНА СТАЛ ПЕРВЫМ ОПАСНЫМ ВРАГОМ КОМАНДЫ №7?',
+    q_en: "WHICH SWORDSMAN OF THE MIST WAS TEAM 7'S FIRST MAJOR ENEMY?",
+    opts: ['ЗАБУЗА МОМОЧИ', 'КИСАМЕ ХОШИГАКИ', 'СУЙГЕЦУ ХОЗУКИ', 'РАЙГА КУРОСУКИ'],
+    opts_en: ['ZABUZA MOMOCHI', 'KISAME HOSHIGAKI', 'SUIGETSU HOZUKI', 'RAIGA KUROSUKI'],
+    ans: 0,
+    fact: 'Забуза сражался гигантским мечом Обезглавливателем, лезвие которого восстанавливалось за счет железа из крови врагов.',
+    fact_en: "Zabuza wielded the Executioner's Blade, which regenerated its steel edge using iron from blood.",
+  },
+  {
+    id: 23,
+    cat: 'Наруто',
+    cat_en: 'Naruto',
+    q: 'КТО ИЗ ЛЕГЕНДАРНЫХ САННИНОВ СТАЛ ПЯТЫМ ХОКАГЕ?',
+    q_en: 'WHICH OF THE LEGENDARY SANNIN BECAME THE FIFTH HOKAGE?',
+    opts: ['ЦУНАДЕ', 'ДЖИРАЙЯ', 'ОРОЧИМАРУ', 'ДАНЗО'],
+    opts_en: ['TSUNADE', 'JIRAIYA', 'OROCHIMARU', 'DANZO'],
+    ans: 0,
+    fact: 'Внучка Первого Хокаге Цунаде — лучший медик среди шиноби и обладательница сокрушительного удара.',
+    fact_en: 'Granddaughter of the First Hokage, Tsunade is the world’s finest medical ninja with devastating strength.',
+  },
+  {
+    id: 24,
+    cat: 'Наруто',
+    cat_en: 'Naruto',
+    q: 'ЧЕМ РОК ЛИ ОТЛИЧАЛСЯ ОТ ПОЧТИ ВСЕХ ОСТАЛЬНЫХ ШИНОБИ?',
+    q_en: 'WHAT SET ROCK LEE APART FROM ALMOST EVERY OTHER NINJA?',
+    opts: [
+      'НЕ ВЛАДЕЛ НИНДЗЮЦУ И ГЕНДЗЮЦУ',
+      'НЕ УМЕЛ ХОДИТЬ ПО ВОДЕ',
+      'СРАЖАЛСЯ ТОЛЬКО В ТЕМНОТЕ',
+      'НЕ ПОЛЬЗОВАЛСЯ КУНАЯМИ',
+    ],
+    opts_en: [
+      'COULD NOT USE NINJUTSU OR GENJUTSU',
+      'COULD NOT WALK ON WATER',
+      'COULD ONLY FIGHT IN THE DARK',
+      'NEVER USED KUNAI',
+    ],
+    ans: 0,
+    fact: 'Ли компенсировал отсутствие техник чакры адскими тренировками рукопашного боя под присмотром Майто Гая.',
+    fact_en: 'Lee made up for his lack of ninjutsu through relentless taijutsu training under Might Guy.',
+  },
+  {
+    id: 25,
+    cat: 'Наруто',
+    cat_en: 'Naruto',
+    q: 'КАКУЮ ЗАПРЕТНУЮ ТЕХНИКУ НАРУТО ВЫУЧИЛ ИЗ УКРАДЕННОГО СВИТКА В ПЕРВОЙ СЕРИИ?',
+    q_en: 'WHICH FORBIDDEN JUTSU DID NARUTO LEARN FROM THE STOLEN SCROLL IN EPISODE 1?',
+    opts: ['ТЕНЕВОЕ КЛОНИРОВАНИЕ', 'ТЕХНИКУ ПОДМЕНЫ', 'ПРИЗЫВ ЖАБЫ', 'ТЕХНИКУ МЕРЦАНИЯ'],
+    opts_en: ['SHADOW CLONE JUTSU', 'SUBSTITUTION JUTSU', 'TOAD SUMMONING', 'BODY FLICKER JUTSU'],
+    ans: 0,
+    fact: 'В отличие от обычных иллюзий, теневые клоны материальны и делят чакру Наруто поровну.',
+    fact_en: "Unlike illusory clones, shadow clones are physically real and split Naruto's chakra evenly.",
+  },
+  {
+    id: 26,
+    cat: 'Наруто',
+    cat_en: 'Naruto',
+    q: 'КТО ПОСТАВИЛ САСКЕ ПРОКЛЯТУЮ ПЕЧАТЬ В ЛЕСУ СМЕРТИ?',
+    q_en: 'WHO BRANDED SASUKE WITH THE CURSE MARK IN THE FOREST OF DEATH?',
+    opts: ['ОРОЧИМАРУ', 'КАБУТО ЯКУШИ', 'ГААРА', 'ИТАЧИ УЧИХА'],
+    opts_en: ['OROCHIMARU', 'KABUTO YAKUSHI', 'GAARA', 'ITACHI UCHIHA'],
+    ans: 0,
+    fact: 'Орочимару выбрал Саске своей следующей оболочкой, чтобы наконец заполучить Шаринган.',
+    fact_en: 'Orochimaru marked Sasuke as his next vessel in order to claim the Uchiha Sharingan.',
+  },
+  {
+    id: 27,
+    cat: 'Что с Энди?',
+    cat_en: "What's with Andy?",
+    q: 'КАКАЯ ФАМИЛИЯ У ГЛАВНОГО ШУТНИКА ИСТ-ГЕКЛА ЭНДИ?',
+    q_en: "WHAT IS EAST GACKLE'S GREATEST PRANKSTER ANDY'S LAST NAME?",
+    opts: ['ЛАРКИН', 'АНДЕРСОН', 'ПИКЕТТ', 'БЕННЕТТ'],
+    opts_en: ['LARKIN', 'ANDERSON', 'PICKETT', 'BENNETT'],
+    ans: 0,
+    fact: 'Мультсериал снят по рассказам австралийского писателя Энди Гриффитса, а действие перенесли в канадский городок.',
+    fact_en: "The series was inspired by Australian author Andy Griffiths' 'Just!' books, relocated to a Canadian town.",
+  },
+  {
+    id: 28,
+    cat: 'Что с Энди?',
+    cat_en: "What's with Andy?",
+    q: 'КАК НАЗЫВАЕТСЯ ГОРОДОК, В КОТОРОМ ЖИВЕТ ЭНДИ ЛАРКИН?',
+    q_en: 'WHAT IS THE NAME OF THE TOWN WHERE ANDY LARKIN LIVES?',
+    opts: ['ИСТ-ГЕКЛ', 'СИДАР-НОЛЛ', 'МИЗЕРИВИЛЛЬ', 'ХИЗЕРФИЛД'],
+    opts_en: ['EAST GACKLE', 'CEDAR KNOLL', 'MISERYVILLE', 'HEATHERFIELD'],
+    ans: 0,
+    fact: 'Почти весь Ист-Гекл держится на бумажной фабрике, где работает отец Энди — Эл Ларкин.',
+    fact_en: "East Gackle's economy revolves around the local paper mill where Andy's dad, Al Larkin, works.",
+  },
+  {
+    id: 29,
+    cat: 'Что с Энди?',
+    cat_en: "What's with Andy?",
+    q: 'КАК ЗОВУТ ЛУЧШЕГО ДРУГА И ВЕРНОГО НАПАРНИКА ЭНДИ?',
+    q_en: "WHO IS ANDY'S BEST FRIEND AND PRANK SIDEKICK?",
+    opts: ['ДЭННИ ПИКЕТТ', 'МАЙКЛ ГРЮНВАЛЬД', 'ДЕННИС ЧАН', 'АРТУР ВАНДЕРВОЛЛ'],
+    opts_en: ['DANNY PICKETT', 'MICHAEL GRUNEWALD', 'DENNIS CHAN', 'ARTHUR VANDERWALL'],
+    ans: 0,
+    fact: 'Дэнни берет на себя реквизит и техническую подготовку самых грандиозных розыгрышей Энди.',
+    fact_en: "Danny handles the props, wiring, and logistics behind Andy's most ambitious town-wide pranks.",
+  },
+  {
+    id: 30,
+    cat: 'Что с Энди?',
+    cat_en: "What's with Andy?",
+    q: 'КАК ЗОВУТ СТАРШУЮ СЕСТРУ ЭНДИ, КАПИТАНА ГРУППЫ ПОДДЕРЖКИ?',
+    q_en: "WHAT IS THE NAME OF ANDY'S OLDER SISTER AND HEAD CHEERLEADER?",
+    opts: ['ДЖЕН ЛАРКИН', 'ЛОРИ МАКНИ', 'ТЕРИ', 'ХЕЛЕН'],
+    opts_en: ['JEN LARKIN', 'LORI MACKNEY', 'TERI', 'HELEN'],
+    ans: 0,
+    fact: 'Джен обожает ябедничать на брата родителям и директору, поэтому чаще других попадает под его домашние пранки.',
+    fact_en: 'Jen constantly snitches on Andy to their parents and principal, making her his favorite home target.',
+  },
+  {
+    id: 31,
+    cat: 'Что с Энди?',
+    cat_en: "What's with Andy?",
+    q: 'КАК ЗОВУТ ДЕВУШКУ ИЗ ШКОЛЬНОЙ ГАЗЕТЫ, В КОТОРУЮ ВЛЮБЛЕН ЭНДИ?',
+    q_en: 'WHICH GIRL FROM THE SCHOOL NEWSPAPER DOES ANDY HAVE A CRUSH ON?',
+    opts: ['ЛОРИ МАКНИ', 'ПОЛЛИ МАКШЕЙН', 'ПЕННИ ГРАНТ', 'КЛОВЕР'],
+    opts_en: ['LORI MACKNEY', 'POLLY MCSHANE', 'PENNY GRANT', 'CLOVER'],
+    ans: 0,
+    fact: 'Лори — единственный человек в Ист-Гекле, ради которого Энди готов отменить даже идеально продуманный розыгрыш.',
+    fact_en: 'Lori Mackney is the one person in East Gackle for whom Andy will call off a masterpiece prank.',
+  },
+  {
+    id: 32,
+    cat: 'Что с Энди?',
+    cat_en: "What's with Andy?",
+    q: 'КАК ЗОВУТ ДВУХ ШКОЛЬНЫХ ХУЛИГАНОВ ИЗ ИСТ-ГЕКЛА?',
+    q_en: 'WHAT ARE THE NAMES OF THE TWO SCHOOL BULLIES IN EAST GACKLE?',
+    opts: ['ЛИК И ЛИЧ', 'БИФ И ЧАК', 'ГЛЕН И КРЕЙГ', 'МАРК И ТОД'],
+    opts_en: ['LIK AND LEECH', 'BIFF AND CHUCK', 'GLEN AND CRAIG', 'MARK AND TODD'],
+    ans: 0,
+    fact: 'Громилы Питер Лик и Эндрю Лич вечно охотятся на Энди, но в итоге сами оказываются в ловушке на глазах у директора.',
+    fact_en: 'Peter Lik and Andrew Leech always try to pound Andy, only to end up caught in his traps in front of the principal.',
+  },
+  {
+    id: 33,
+    cat: 'Что с Энди?',
+    cat_en: "What's with Andy?",
+    q: 'КАК ЗОВУТ ШКОЛЬНОГО СПОРТСМЕНА, В КОТОРОГО ВЛЮБЛЕНА ДЖЕН ЛАРКИН?',
+    q_en: 'WHICH STAR JOCK AT EAST GACKLE HIGH DOES JEN HAVE A CRUSH ON?',
+    opts: ['КРЕЙГ БЕННЕТТ', 'ДЖЕРВИС КОЛТРЕЙН', 'МАРТИН БОНВИК', 'ФРЕДДИ ФЕЙ'],
+    opts_en: ['CRAIG BENNETT', 'JERVIS COLTRANE', 'MARTIN BONWICK', 'FREDDIE FAY'],
+    ans: 0,
+    fact: 'Самовлюбленный футболист Крейг не отходит от зеркала и почти не замечает попыток Джен привлечь его внимание.',
+    fact_en: "Vain football star Craig Bennett admires himself in every mirror and barely notices Jen's attention.",
+  },
+  {
+    id: 34,
+    cat: 'Что с Энди?',
+    cat_en: "What's with Andy?",
+    q: 'КТО ГЛАВНЫЙ СОПЕРНИК ЭНДИ В БОРЬБЕ ЗА ВНИМАНИЕ ЛОРИ?',
+    q_en: "WHO IS ANDY'S MAIN RIVAL FOR LORI MACKNEY'S AFFECTION?",
+    opts: ['ДЖЕРВИС КОЛТРЕЙН', 'АРТУР ВАНДЕРВОЛЛ', 'ВИКТОР', 'САЙМОН'],
+    opts_en: ['JERVIS COLTRANE', 'ARTHUR VANDERWALL', 'VICTOR', 'SIMON'],
+    ans: 0,
+    fact: 'Высокомерный подлиза Джервис при любом случае пытается выставить Энди дураком перед Лори и учителями.',
+    fact_en: 'Snooty overachiever Jervis Coltrane takes every chance to make Andy look foolish in front of Lori.',
+  },
+  {
+    id: 35,
+    cat: 'Что с Энди?',
+    cat_en: "What's with Andy?",
+    q: 'КАК ЗОВУТ ВСПЫЛЬЧИВОГО ДИРЕКТОРА ШКОЛЫ ИСТ-ГЕКЛА?',
+    q_en: 'WHO IS THE HOT-TEMPERED PRINCIPAL OF EAST GACKLE HIGH?',
+    opts: ['ДИРЕКТОР ДЕРОЗА', 'ДИРЕКТОР БЕССЕР', 'МИСТЕР ХАТЧИНС', 'МЭР РОТ'],
+    opts_en: ['PRINCIPAL DEROSA', 'PRINCIPAL BESSER', 'MR. HUTCHINS', 'MAYOR ROTH'],
+    ans: 0,
+    fact: 'Директор ДеРоза уверен, что за любым ЧП в школе стоит Ларкин, но Энди почти всегда успевает замести следы.',
+    fact_en: 'Principal DeRosa knows Larkin is behind every school disaster, yet Andy almost always covers his tracks.',
+  },
+  {
+    id: 36,
+    cat: 'Что с Энди?',
+    cat_en: "What's with Andy?",
+    q: 'КАК ЗОВУТ ДОСТАВЩИКА ПИЦЦЫ, ПОМОГАЮЩЕГО ЭНДИ С РЕКВИЗИТОМ?',
+    q_en: 'WHAT IS THE NAME OF THE PIZZA DELIVERY GUY WHO HELPS ANDY WITH PROPS?',
+    opts: ['МУШ', 'РОЙ', 'КЛАЙД', 'СТЭН'],
+    opts_en: ['MUSH', 'ROY', 'CLYDE', 'STAN'],
+    ans: 0,
+    fact: 'Невозмутимый доставщик пиццы Виктор по прозвищу Муш считает Энди своим учеником и выручает друзей транспортом.',
+    fact_en: 'Laid-back pizza guy Victor "Mush" treats Andy as his protege and helps haul props in his delivery car.',
+  },
+  {
+    id: 37,
+    cat: 'Что с Энди?',
+    cat_en: "What's with Andy?",
+    q: 'ЧТО ЖИТЕЛИ ИСТ-ГЕКЛА И ОТЕЦ ЭНДИ ОСОБЕННО БЕРЕГУТ НА СВОИХ ЛУЖАЙКАХ?',
+    q_en: 'WHAT LAWN ORNAMENTS DO EAST GACKLE ADULTS OBSESSIVELY TREASURE?',
+    opts: ['САДОВЫХ ГНОМОВ', 'НАДУВНЫЕ БАССЕЙНЫ', 'ЯБЛОНИ', 'ФЛЮГЕРЫ'],
+    opts_en: ['GARDEN GNOMES', 'INFLATABLE POOLS', 'APPLE TREES', 'WEATHERVANES'],
+    ans: 0,
+    fact: 'Для взрослых Ист-Гекла садовые гномы — предмет гордости, а для Энди — идеальный реквизит для новых шуток.',
+    fact_en: "Garden gnomes are every homeowner's pride in East Gackle and a staple prop in Andy's pranks.",
+  },
+  {
+    id: 38,
+    cat: 'Что с Энди?',
+    cat_en: "What's with Andy?",
+    q: 'КУДА РОДИТЕЛИ ПОСТОЯННО ГРОЗИЛИСЬ ОТПРАВИТЬ ЭНДИ ЗА ЕГО ВЫХОДКИ?',
+    q_en: "WHERE DID ANDY'S PARENTS CONSTANTLY THREATEN TO SEND HIM FOR HIS PRANKS?",
+    opts: ['В ВОЕННУЮ ШКОЛУ', 'В ЛЕТНИЙ ЛАГЕРЬ', 'В ШКОЛУ-ИНТЕРНАТ', 'НА ФЕРМУ К ДЕДУШКЕ'],
+    opts_en: ['MILITARY SCHOOL', 'SUMMER CAMP', 'BOARDING SCHOOL', "GRANDPA'S FARM"],
+    ans: 0,
+    fact: 'Военная школа была главным страхом Энди, а вот его дедушка Норман сам обожал шутки и всегда поддерживал внука.',
+    fact_en: 'Military school was Andy’s biggest fear, whereas his prankster Grandpa Norman always cheered him on.',
+  },
+  {
+    id: 39,
+    cat: 'Жизнь с Луи',
+    cat_en: 'Life with Louie',
+    q: 'КЕМ БЫЛ СОЗДАТЕЛЬ И РАССКАЗЧИК МУЛЬТСЕРИАЛА ЛУИ АНДЕРСОН?',
+    q_en: 'WHAT WAS THE REAL-LIFE PROFESSION OF CREATOR LOUIE ANDERSON?',
+    opts: ['СТЕНДАП-КОМИКОМ', 'ШКОЛЬНЫМ УЧИТЕЛЕМ', 'РАДИОВЕДУЩИМ', 'ТРЕНЕРОМ ПО БЕЙСБОЛУ'],
+    opts_en: ['STAND-UP COMEDIAN', 'HIGH SCHOOL TEACHER', 'RADIO HOST', 'BASEBALL COACH'],
+    ans: 0,
+    fact: 'Луи Андерсон снял мультсериал по историям из собственного детства в большой семье и получил за него две премии «Эмми».',
+    fact_en: 'Louie Anderson based the show on his own childhood in a huge family and won two Daytime Emmy Awards.',
+  },
+  {
+    id: 40,
+    cat: 'Жизнь с Луи',
+    cat_en: 'Life with Louie',
+    q: 'КАКУЮ КОРОННУЮ ФРАЗУ ПОСТОЯННО ВЫКРИКИВАЛ ОТЕЦ ЛУИ?',
+    q_en: "WHAT WAS LOUIE'S FATHER ANDY ANDERSON'S FAMOUS CATCHPHRASE?",
+    opts: ['«Я ВСЕ СЛЫШАЛ!»', '«ЭТО МОЙ ГАЗОН!»', '«БЕГОМ В КРОВАТЬ!»', '«ДЕНЕГ НЕТ!»'],
+    opts_en: ['"I HEARD THAT!"', '"GET OFF MY LAWN!"', '"GO TO BED!"', '"NO MONEY!"'],
+    ans: 0,
+    fact: 'Стоило кому-то шепнуть колкость в его адрес хоть из другой комнаты, как Энди тут же отзывался: «Я все слышал!»',
+    fact_en: 'Whenever anyone muttered a joke about him from another room, Andy instantly barked back: "I heard that!"',
+  },
+  {
+    id: 41,
+    cat: 'Жизнь с Луи',
+    cat_en: 'Life with Louie',
+    q: 'КАКОЙ МАРКИ БЫЛА СТАРЕНЬКАЯ ЛЮБИМАЯ МАШИНА ОТЦА ЛУИ?',
+    q_en: "WHAT MAKE WAS ANDY ANDERSON'S BELOVED OLD FAMILY CAR?",
+    opts: ['РАМБЛЕР', 'КАДИЛЛАК', 'ШЕВРОЛЕ', 'ФОРД'],
+    opts_en: ['RAMBLER', 'CADILLAC', 'CHEVROLET', 'FORD'],
+    ans: 0,
+    fact: 'Старый универсал Rambler постоянно ломался, но Энди обожал его и в серии «Рожденный для Рамблера» отказался менять даже на новое авто.',
+    fact_en: 'Andy’s old Rambler broke down constantly, yet in "Born a Rambler Man" he refused to trade it even for a brand-new car.',
+  },
+  {
+    id: 42,
+    cat: 'Жизнь с Луи',
+    cat_en: 'Life with Louie',
+    q: 'КАК ЗОВУТ МЛАДШЕГО БРАТА ЛУИ?',
+    q_en: "WHAT IS THE NAME OF LOUIE'S FIVE-YEAR-OLD YOUNGER BROTHER?",
+    opts: ['ТОММИ', 'МАЙКЛ', 'ЧАККИ', 'ДЭННИ'],
+    opts_en: ['TOMMY', 'MICHAEL', 'CHUCKY', 'DANNY'],
+    ans: 0,
+    fact: 'В реальной жизни Томми был самым младшим из одиннадцати детей в семье Андерсонов.',
+    fact_en: 'In real life, Tommy was the youngest of the eleven Anderson children.',
+  },
+  {
+    id: 43,
+    cat: 'Жизнь с Луи',
+    cat_en: 'Life with Louie',
+    q: 'КАК ЗОВУТ ДОБРУЮ И ТЕРПЕЛИВУЮ МАМУ ЛУИ?',
+    q_en: "WHAT IS THE NAME OF LOUIE'S KIND-HEARTED MOTHER?",
+    opts: ['ОРА АНДЕРСОН', 'МАРТА АНДЕРСОН', 'ХЕЛЕН АНДЕРСОН', 'ЭДНА АНДЕРСОН'],
+    opts_en: ['ORA ANDERSON', 'MARTHA ANDERSON', 'HELEN ANDERSON', 'EDNA ANDERSON'],
+    ans: 0,
+    fact: 'Ора была единственным человеком в доме, способным одним спокойным словом остудить горячий нрав Энди.',
+    fact_en: 'Ora was the only person in the house who could calm Andy down with a single quiet word.',
+  },
+  {
+    id: 44,
+    cat: 'Жизнь с Луи',
+    cat_en: 'Life with Louie',
+    q: 'В КАКОМ ШТАТЕ США НАХОДИТСЯ ГОРОДОК СИДАР-НОЛЛ, ГДЕ ЖИВЕТ ЛУИ?',
+    q_en: 'IN WHICH U.S. STATE IS THE TOWN OF CEDAR KNOLL LOCATED?',
+    opts: ['ВИСКОНСИН', 'ТЕХАС', 'КАЛИФОРНИЯ', 'ФЛОРИДА'],
+    opts_en: ['WISCONSIN', 'TEXAS', 'CALIFORNIA', 'FLORIDA'],
+    ans: 0,
+    fact: 'Снежные зимы Сидар-Нолла в Висконсине списаны с детства самого Луи Андерсона на Среднем Западе США.',
+    fact_en: "The snowy winters of Cedar Knoll, Wisconsin were inspired by Louie Anderson's real Midwest childhood.",
+  },
+  {
+    id: 45,
+    cat: 'Жизнь с Луи',
+    cat_en: 'Life with Louie',
+    q: 'КАК ЗОВУТ ШКОЛЬНОГО ХУЛИГАНА, ДРАЗНЯЩЕГО ЛУИ, ЧЬЯ МАМА КРИЧИТ ГРОМЧЕ ВСЕХ?',
+    q_en: 'WHO IS THE SCHOOL BULLY WHO PICKS ON LOUIE AND HAS AN EVEN LOUDER MOM?',
+    opts: ['ГЛЕН ГЛЕНН', 'ПИТЕР ЛИК', 'БИЗИ', 'КРЕЙГ БЕННЕТТ'],
+    opts_en: ['GLEN GLENN', 'PETER LIK', 'BEEZY', 'CRAIG BENNETT'],
+    ans: 0,
+    fact: 'Громогласная мама Глена держала в страхе всю округу — даже отец Луи предпочитал с ней не спорить.',
+    fact_en: "Glen's booming mother intimidated the whole neighborhood — even Andy preferred not to argue with her.",
+  },
+  {
+    id: 46,
+    cat: 'Жизнь с Луи',
+    cat_en: 'Life with Louie',
+    q: 'КАК ЗОВУТ ВЫСОКОГО САРКАСТИЧНОГО ЛУЧШЕГО ДРУГА ЛУИ?',
+    q_en: "WHO IS LOUIE'S TALL, DEADPAN SARCASTIC BEST FRIEND?",
+    opts: ['МАЙКЛ ГРЮНВАЛЬД', 'ДЭННИ ПИКЕТТ', 'АРТУР ВАНДЕРВОЛЛ', 'ФРЕДДИ ФЕЙ'],
+    opts_en: ['MICHAEL GRUNEWALD', 'DANNY PICKETT', 'ARTHUR VANDERWALL', 'FREDDIE FAY'],
+    ans: 0,
+    fact: 'Майкл Грюнвальд обожает подкалывать Луи с совершенно каменным лицом, но всегда готов его поддержать.',
+    fact_en: 'Michael Grunewald loves teasing Louie with a completely straight face, yet always has his back.',
+  },
+  {
+    id: 47,
+    cat: 'Жизнь с Луи',
+    cat_en: 'Life with Louie',
+    q: 'КАК ЗОВУТ ОДНОКЛАССНИЦУ, В КОТОРУЮ ВЛЮБЛЕН ЛУИ?',
+    q_en: 'WHO IS THE CLASSMATE LOUIE HAS A CRUSH ON?',
+    opts: ['ДЖИННИ ХАРПЕР', 'ЛОРИ МАКНИ', 'ПЕННИ ГРАНТ', 'НЭНСИ ФРЭНСИС'],
+    opts_en: ['JEANNIE HARPER', 'LORI MACKNEY', 'PENNY GRANT', 'NANCY FRANCIS'],
+    ans: 0,
+    fact: 'Джинни Харпер всегда заступалась за Луи, когда Глен Гленн и другие ребята начинали над ним смеяться.',
+    fact_en: 'Jeannie Harper always stood up for Louie whenever Glen Glenn or other kids picked on him.',
+  },
+  {
+    id: 48,
+    cat: 'Жизнь с Луи',
+    cat_en: 'Life with Louie',
+    q: 'ГДЕ РАБОТАЛ ОТЕЦ ЛУИ, ЭНДИ АНДЕРСОН?',
+    q_en: "WHERE DID LOUIE'S FATHER, ANDY ANDERSON, WORK?",
+    opts: ['НА ТРАКТОРНОМ ЗАВОДЕ', 'НА БУМАЖНОЙ ФАБРИКЕ', 'В АВТОМАСТЕРСКОЙ', 'НА ПОЧТЕ'],
+    opts_en: ['AT A TRACTOR FACTORY', 'AT A PAPER MILL', 'AT AN AUTO SHOP', 'AT THE POST OFFICE'],
+    ans: 0,
+    fact: 'Энди трудился на тракторном заводе, а дома любую мелочь превращал в поучительную историю про войну.',
+    fact_en: 'Andy worked at a tractor factory and turned every everyday annoyance at home into a dramatic war story.',
+  },
+  {
+    id: 49,
+    cat: 'Жизнь с Луи',
+    cat_en: 'Life with Louie',
+    q: 'КАКОГО ПИТОМЦА ЗАВЕЛ ЛУИ, КОГДА ОТЕЦ ЗАПРЕТИЛ ЕМУ СОБАКУ?',
+    q_en: 'WHAT PET DID LOUIE GET WHEN HIS DAD REFUSED TO LET HIM HAVE A DOG?',
+    opts: ['ЗОЛОТУЮ РЫБКУ ПЕРЕЦ', 'ПОПУГАЯ КЕШУ', 'ХОМЯКА ЧАККИ', 'ЧЕРЕПАХУ РОККИ'],
+    opts_en: ['A GOLDFISH NAMED PEPPER', 'A PARROT NAMED POLLY', 'A HAMSTER NAMED CHUCKY', 'A TURTLE NAMED ROCKY'],
+    ans: 0,
+    fact: 'В серии «Рыбка по имени Перец» Луи относился к золотой рыбке как к щенку и даже носил аквариум на прогулки.',
+    fact_en: 'In "A Fish Called Pepper", Louie treated his goldfish like a puppy and even took the fishbowl out for walks.',
+  },
+  {
+    id: 50,
+    cat: 'Жизнь с Луи',
+    cat_en: 'Life with Louie',
+    q: 'ЧТО ТРЕНЕР РОКУЭЛЛ ПОСТОЯННО КРИЧАЛ ЛУИ НА ФИЗКУЛЬТУРЕ?',
+    q_en: 'WHAT DID COACH ROCKWELL CONSTANTLY BARK AT LOUIE IN GYM CLASS?',
+    opts: [
+      '«АНДЕРСОН, ТРИ КРУГА!»',
+      '«АНДЕРСОН, ДВАДЦАТЬ ОТЖИМАНИЙ!»',
+      '«АНДЕРСОН, НА СКАМЕЙКУ!»',
+      '«АНДЕРСОН, НА КАНАТ!»',
+    ],
+    opts_en: [
+      '"ANDERSON, GIVE ME THREE LAPS!"',
+      '"ANDERSON, TWENTY PUSH-UPS!"',
+      '"ANDERSON, HIT THE BENCH!"',
+      '"ANDERSON, CLIMB THE ROPE!"',
+    ],
+    ans: 0,
+    fact: 'Суровый физрук Рокуэлл со свистком во рту отправлял Луи бегать круги за любое неосторожное слово.',
+    fact_en: 'Strict Coach Rockwell blew his whistle and made Louie run laps around the gym for every stray remark.',
+  },
+  {
+    id: 51,
+    cat: 'Детки из класса 402',
+    cat_en: 'The Kids from Room 402',
+    q: 'КАК ЗОВУТ ПРОНИЦАТЕЛЬНУЮ УЧИТЕЛЬНИЦУ КЛАССА 402?',
+    q_en: 'WHAT IS THE NAME OF THE SHARP-WITTED TEACHER OF ROOM 402?',
+    opts: ['МИСС ГРЕЙВС', 'МИССИС БЕССЕР', 'МИСС СТИВЕНС', 'МИСС ФРИЗЗЛ'],
+    opts_en: ['MISS GRAVES', 'MRS. BESSER', 'MISS STEVENS', 'MS. FRIZZLE'],
+    ans: 0,
+    fact: 'Мисс Грейси Грейвс видит учеников насквозь и срывает их хитрости еще до того, как они успеют что-то вытворить.',
+    fact_en: 'Miss Gracie Graves is always one step ahead of her students and sees right through every scheme.',
+  },
+  {
+    id: 52,
+    cat: 'Детки из класса 402',
+    cat_en: 'The Kids from Room 402',
+    q: 'КОРНЯМИ ИЗ КАКОЙ СТРАНЫ ПОСТОЯННО ГОРДИТСЯ ПОЛЛИ МАКШЕЙН?',
+    q_en: 'WHICH COUNTRY’S HERITAGE IS GOAT-LOVING POLLY MCSHANE PROUD OF?',
+    opts: ['ИЗ ЛИТВЫ', 'ИЗ ШОТЛАНДИИ', 'ИЗ ШВЕЦИИ', 'ИЗ КАНАДЫ'],
+    opts_en: ['LITHUANIA', 'SCOTLAND', 'SWEDEN', 'CANADA'],
+    ans: 0,
+    fact: 'Полли обожает литовские традиции, собирает ложки и души не чает в своей козочке по кличке Шница.',
+    fact_en: 'Polly is fiercely proud of her Lithuanian roots, collects spoons, and adores her pet goat Schnitzy.',
+  },
+  {
+    id: 53,
+    cat: 'Детки из класса 402',
+    cat_en: 'The Kids from Room 402',
+    q: 'КТО ИЗ УЧЕНИКОВ ПОСТОЯННО ПРИТВОРЯЕТСЯ БОЛЬНЫМ, ЧТОБЫ ПРОГУЛЯТЬ КОНТРОЛЬНУЮ?',
+    q_en: 'WHICH STUDENT CONSTANTLY FAKES BEING SICK TO SKIP TESTS?',
+    opts: ['ДЖЕССИ МАККОЙ', 'ВИННИ НАСТА', 'АРТУР ВАНДЕРВОЛЛ', 'ФРЕДДИ ФЕЙ'],
+    opts_en: ['JESSE MCCOY', 'VINNIE NASTA', 'ARTHUR VANDERWALL', 'FREDDIE FAY'],
+    ans: 0,
+    fact: 'Мама Джесси чрезмерно опекает сына и верит каждой его выдуманной простуде, чем он бессовестно пользуется.',
+    fact_en: "Jesse's overprotective mom falls for every fake fever he invents to stay home from school.",
+  },
+  {
+    id: 54,
+    cat: 'Детки из класса 402',
+    cat_en: 'The Kids from Room 402',
+    q: 'КТО В КЛАССЕ 402 ПОСТОЯННО ПРИДУМЫВАЕТ ХИТРЫЕ СПОСОБЫ ЗАРАБОТАТЬ В ШКОЛЕ?',
+    q_en: 'WHICH STUDENT IN ROOM 402 IS ALWAYS RUNNING SCHEMES TO MAKE MONEY AT SCHOOL?',
+    opts: ['АРТУР ВАНДЕРВОЛЛ', 'ДЖЕССИ МАККОЙ', 'ВИННИ НАСТА', 'ДЭННИ ПИКЕТТ'],
+    opts_en: ['ARTHUR VANDERWALL', 'JESSE MCCOY', 'VINNIE NASTA', 'DANNY PICKETT'],
+    ans: 0,
+    fact: 'Предприимчивый Артур успел открыть платную библиотеку, агентство нянь и даже продажу «страховок» от наказаний.',
+    fact_en: 'Enterprising Arthur launched everything from a paid lending library to a backyard daycare to make money.',
+  },
+  {
+    id: 55,
+    cat: 'Детки из класса 402',
+    cat_en: 'The Kids from Room 402',
+    q: 'КАКАЯ ДЕВОЧКА В КЛАССЕ 402 МЕЧТАЕТ СТАТЬ САМОЙ ПОПУЛЯРНОЙ В ШКОЛЕ?',
+    q_en: 'WHICH GIRL IN ROOM 402 IS OBSESSED WITH BEING THE MOST POPULAR KID IN SCHOOL?',
+    opts: ['НЭНСИ ФРЭНСИС', 'ПЕННИ ГРАНТ', 'ПОЛЛИ МАКШЕЙН', 'ГАББИ'],
+    opts_en: ['NANCY FRANCIS', 'PENNY GRANT', 'POLLY MCSHANE', 'GABRIELLE'],
+    ans: 0,
+    fact: 'Нэнси помешана на популярности, но из-за упрямого характера и зависти сама же попадает в неловкие ситуации.',
+    fact_en: 'Nancy is obsessed with social status, though her stubbornness constantly gets her into trouble.',
+  },
+  {
+    id: 56,
+    cat: 'Детки из класса 402',
+    cat_en: 'The Kids from Room 402',
+    q: 'КАК ЗОВУТ ЛУЧШЕГО ДРУГА И НАПАРНИКА ДЖЕССИ МАККОЯ?',
+    q_en: "WHO IS JESSE MCCOY'S BEST FRIEND AND PARTNER IN MISCHIEF?",
+    opts: ['ВИННИ НАСТА', 'ФРЕДДИ ФЕЙ', 'САНДЖЕЙ', 'ПИГГИ'],
+    opts_en: ['VINNIE NASTA', 'FREDDIE FAY', 'SANJAY', 'PIGGY'],
+    ans: 0,
+    fact: 'Винни и Джесси сидят на задних партах и вечно ищут способ сдать уроки, почти ничего не делая.',
+    fact_en: 'Vinnie and Jesse sit in the back row and always hunt for the easiest shortcut on every assignment.',
+  },
+  {
+    id: 57,
+    cat: 'Детки из класса 402',
+    cat_en: 'The Kids from Room 402',
+    q: 'КАК ЗОВУТ САМУЮ ДОБРУЮ И ЧЕСТНУЮ ПОДРУГУ НЭНСИ?',
+    q_en: "WHO IS NANCY'S KINDEST AND MOST HONEST FRIEND IN ROOM 402?",
+    opts: ['ПЕННИ ГРАНТ', 'ПОЛЛИ МАКШЕЙН', 'ДЖОРДАН', 'ЛОРИ МАКНИ'],
+    opts_en: ['PENNY GRANT', 'POLLY MCSHANE', 'JORDAN', 'LORI MACKNEY'],
+    ans: 0,
+    fact: 'Стоит Пенни совершить хоть крошечный проступок, как ее тут же начинает мучить совесть, пока она не признается.',
+    fact_en: 'Whenever Penny makes even the smallest slip-up, guilt eats at her until she confesses.',
+  },
+  {
+    id: 58,
+    cat: 'Детки из класса 402',
+    cat_en: 'The Kids from Room 402',
+    q: 'КАК ЗОВУТ СУЕТЛИВОГО ДИРЕКТОРА ШКОЛЫ?',
+    q_en: 'WHAT IS THE NAME OF THE FRAZZLED SCHOOL PRINCIPAL?',
+    opts: ['МИСТЕР БЕССЕР', 'МИСТЕР ДЕРОЗА', 'МИСТЕР ХАТЧИНС', 'МИСТЕР СМИТ'],
+    opts_en: ['MR. BESSER', 'MR. DEROSA', 'MR. HUTCHINS', 'MR. SMITH'],
+    ans: 0,
+    fact: 'Директор Стюарт Бессер вечно паникует при любых проблемах и на деле перекладывает все важные решения на мисс Грейвс.',
+    fact_en: 'Principal Stuart Besser panics over every crisis and leaves the real school management to Miss Graves.',
+  },
+  {
+    id: 59,
+    cat: 'Детки из класса 402',
+    cat_en: 'The Kids from Room 402',
+    q: 'КАК ЗОВУТ ШКОЛЬНОГО ХУЛИГАНА, КОТОРОГО БОЯТСЯ УЧЕНИКИ?',
+    q_en: 'WHAT IS THE NAME OF THE SCHOOLYARD BULLY FEARED BY THE KIDS?',
+    opts: ['ЗАК', 'ГЛЕН', 'БУТЧ', 'КРЕЙГ'],
+    opts_en: ['ZACK', 'GLEN', 'BUTCH', 'CRAIG'],
+    ans: 0,
+    fact: 'Зак держит в страхе школьные коридоры, из-за чего Джесси и Винни нередко приходится обходить его стороной.',
+    fact_en: 'Zack rules the hallways and playground, forcing Jesse and Vinnie to constantly plan detours.',
+  },
+  {
+    id: 60,
+    cat: 'Детки из класса 402',
+    cat_en: 'The Kids from Room 402',
+    q: 'КАКАЯ УЧЕНИЦА СКРЫВАЕТ ОТ ОДНОКЛАССНИКОВ, ЧТО ЕЕ СЕМЬЯ ОЧЕНЬ БОГАТА?',
+    q_en: 'WHICH STUDENT TRIES TO HIDE HOW WEALTHY HER FAMILY IS?',
+    opts: ['ДЖОРДАН', 'ГАББИ', 'ПЕННИ', 'МЭРИ-ЭНН'],
+    opts_en: ['JORDAN', 'GABRIELLE', 'PENNY', 'MARY-ANN'],
+    ans: 0,
+    fact: 'У семьи Джордан особняк с бассейном и лимузин, но она стесняется роскоши, пока Нэнси мечтает к ней напроситься.',
+    fact_en: 'Jordan lives in a mansion with a limousine and pool, which she hides so kids will not treat her differently.',
+  },
+  {
+    id: 61,
+    cat: 'Тотали Спайс!',
+    cat_en: 'Totally Spies!',
+    q: 'КАК ЗОВУТ ТРЕХ ГЛАВНЫХ ШПИОНОК?',
+    q_en: 'WHAT ARE THE NAMES OF THE THREE MAIN SPIES?',
+    opts: [
+      'СЭМ, КЛОВЕР И АЛЕКС',
+      'ВИЛЛ, ИРМА И КОРНЕЛИЯ',
+      'БЛУМ, СТЕЛЛА И ФЛОРА',
+      'МЭНДИ, КЭТ И ДОМИНИК',
+    ],
+    opts_en: [
+      'SAM, CLOVER, AND ALEX',
+      'WILL, IRMA, AND CORNELIA',
+      'BLOOM, STELLA, AND FLORA',
+      'MANDY, CAITLIN, AND DOMINIQUE',
+    ],
+    ans: 0,
+    fact: 'Первые четыре сезона подруги учатся в школе Беверли-Хиллз, а в пятом поступают в университет Малибу.',
+    fact_en: 'The trio attends Beverly Hills High for the first four seasons before enrolling at Mali-U in season five.',
+  },
+  {
+    id: 62,
+    cat: 'Тотали Спайс!',
+    cat_en: 'Totally Spies!',
+    q: 'КАК НАЗЫВАЕТСЯ СЕКРЕТНОЕ АГЕНТСТВО ДЖЕРРИ, НА КОТОРОЕ РАБОТАЮТ ДЕВУШКИ?',
+    q_en: 'WHAT IS THE NAME OF THE SECRET AGENCY LED BY JERRY?',
+    opts: ['ВОЗЛ', 'ЩИТ', 'МИ-6', 'АТОМ'],
+    opts_en: ['WOOHP', 'S.H.I.E.L.D.', 'MI6', 'A.T.O.M.'],
+    ans: 0,
+    fact: 'ВОЗЛ расшифровывается как Всемирная организация защиты людей — в английском оригинале это WOOHP.',
+    fact_en: 'WOOHP stands for the World Organization of Human Protection, founded and led by Jerry Lewis.',
+  },
+  {
+    id: 63,
+    cat: 'Тотали Спайс!',
+    cat_en: 'Totally Spies!',
+    q: 'КАКОЙ ПРЕДМЕТ КОСМЕТИКИ СЛУЖИТ ШПИОНКАМ ГЛАВНЫМ КОММУНИКАТОРОМ?',
+    q_en: "WHICH MAKEUP ITEM SERVES AS THE SPIES' MAIN COMMUNICATOR?",
+    opts: ['КОМПАКТ-ПУДРА', 'ГУБНАЯ ПОМАДА', 'ТУШЬ ДЛЯ РЕСНИЦ', 'ФЛАКОН ДУХОВ'],
+    opts_en: ['COMPOWDER', 'LASER LIPSTICK', 'MASCARA WAND', 'PERFUME BOTTLE'],
+    ans: 0,
+    fact: 'В русском дубляже ее называли «компакт-пудра» или «ксенопудра» — через нее Джерри выходит на связь и отправляет сканы.',
+    fact_en: 'Known as the Compowder, it works as a video phone, scanner, and tracker all hidden inside a powder compact.',
+  },
+  {
+    id: 64,
+    cat: 'Тотали Спайс!',
+    cat_en: 'Totally Spies!',
+    q: 'КАК ЗОВУТ ГЛАВНУЮ ШКОЛЬНУЮ СОПЕРНИЦУ КЛОВЕР?',
+    q_en: "WHAT IS THE NAME OF CLOVER'S ARCH-RIVAL AT SCHOOL?",
+    opts: ['МЭНДИ', 'БРИТНИ', 'ТИФФАНИ', 'НЭНСИ'],
+    opts_en: ['MANDY', 'BRITNEY', 'TIFFANY', 'NANCY'],
+    ans: 0,
+    fact: 'Пару раз Мэнди случайно попадала в штаб ВОЗЛ и даже успела побывать шпионкой в фиолетовом костюме.',
+    fact_en: 'Mandy accidentally stumbled into WOOHP a few times and even wore a purple spy catsuit on occasion.',
+  },
+  {
+    id: 65,
+    cat: 'Тотали Спайс!',
+    cat_en: 'Totally Spies!',
+    q: 'КАКОГО ЦВЕТА ШПИОНСКИЙ КОМБИНЕЗОН НОСИТ СЭМ?',
+    q_en: 'WHAT COLOR SPY CATSUIT DOES SAM WEAR?',
+    opts: ['ЗЕЛЕНОГО', 'КРАСНОГО', 'ЖЕЛТОГО', 'СИНЕГО'],
+    opts_en: ['GREEN', 'RED', 'YELLOW', 'BLUE'],
+    ans: 0,
+    fact: 'У каждой шпионки свой цвет: Сэм ходит в зеленом, Кловер — в красном, Алекс — в желтом, а Бритни — в синем.',
+    fact_en: 'Sam wears green, Clover wears red, Alex wears yellow, and recurring agent Britney wears blue.',
+  },
+  {
+    id: 66,
+    cat: 'Тотали Спайс!',
+    cat_en: 'Totally Spies!',
+    q: 'КАК ЗВАЛИ КОМПЬЮТЕР ВОЗЛ, ВЫДАВАВШИЙ ГАДЖЕТЫ В 3-М И 4-М СЕЗОНАХ?',
+    q_en: "WHAT WAS THE NAME OF WOOHP'S SASSY AI SYSTEM IN SEASONS 3 AND 4?",
+    opts: ['ГЛЭДИС', 'ДЖАРВИС', 'КАРЕН', 'СИРИУС'],
+    opts_en: ['G.L.A.D.I.S.', 'J.A.R.V.I.S.', 'K.A.R.E.N.', 'S.I.R.I.U.S.'],
+    ans: 0,
+    fact: 'Искусственный интеллект ГЛЭДИС отличался дерзким характером и вечно спорил с самим Джерри.',
+    fact_en: 'G.L.A.D.I.S. (Gadget Lending and Distribution Interactive System) had a sharp tongue and constantly argued with Jerry.',
+  },
+  {
+    id: 67,
+    cat: 'Тотали Спайс!',
+    cat_en: 'Totally Spies!',
+    q: 'КТО ОСНОВАЛ СИНДИКАТ ЛАМОС, ЧТОБЫ ОТОМСТИТЬ ДЖЕРРИ?',
+    q_en: 'WHO FOUNDED THE VILLAIN SYNDICATE L.A.M.O.S. TO GET REVENGE ON JERRY?',
+    opts: [
+      'ТЕРЕНС, БРАТ ДЖЕРРИ',
+      'ДИРЕКТОР ШКОЛЫ',
+      'ОТЕЦ МЭНДИ',
+      'МИЛЛИАРДЕР ИЗ МАЛИБУ',
+    ],
+    opts_en: [
       "TERENCE, JERRY'S TWIN",
-      "THE SCHOOL PRINCIPAL",
+      'THE SCHOOL PRINCIPAL',
       "MANDY'S FATHER",
-      "A ROGUE WOOHP AGENT"
+      'A MALIBU BILLIONAIRE',
     ],
-    "ans": 0,
-    "fact": "Теренс Льюис, брат-близнец Джерри, затаил на него обиду с детства и объединил старых врагов шпионок в одну организацию.",
-    "fact_en": "Terence Lewis held a grudge against his twin brother Jerry since childhood and united the spies' worst foes."
+    ans: 0,
+    fact: 'Брат-близнец Джерри Теренс Льюис затаил обиду с юности и собрал главных врагов шпионок в одну команду.',
+    fact_en: "Jerry's evil twin brother Terence Lewis held a lifelong grudge and united the spies' worst enemies.",
   },
   {
-    "id": 68,
-    "cat": "Чародейки",
-    "cat_en": "W.I.T.C.H.",
-    "q": "КАК НАЗЫВАЕТСЯ АРТЕФАКТ В ВИДЕ РОЗОВОГО КРИСТАЛЛА, КОТОРЫЙ ХРАНИТ ВИЛЛ ВАНДОМ?",
-    "q_en": "WHAT IS THE MAGICAL PENDANT ENTRUSTED TO WILL VANDOM?",
-    "opts": [
-      "СЕРДЦЕ КАНДРАКАРА",
-      "ОКО МЕРИДИАНА",
-      "ПЕЧАТЬ ФОБОСА",
-      "КРИСТАЛЛ ЭЛИОН"
-    ],
-    "opts_en": [
-      "THE HEART OF KANDRAKAR",
-      "THE EYE OF MERIDIAN",
-      "THE SEAL OF PHOBOS",
-      "THE CRYSTAL OF ELYON"
-    ],
-    "ans": 0,
-    "fact": "Сердце Кандракара объединяет силы пяти стихий, позволяет девочкам перевоплощаться в Стражниц и закрывать порталы в Завесе.",
-    "fact_en": "The Heart of Kandrakar unites the five elements, lets the girls transform into Guardians, and seals portals in the Veil."
+    id: 68,
+    cat: 'Чародейки',
+    cat_en: 'W.I.T.C.H.',
+    q: 'КАК НАЗЫВАЕТСЯ РОЗОВЫЙ КРИСТАЛЛ, КОТОРЫЙ ХРАНИТ ВИЛЛ ВАНДОМ?',
+    q_en: 'WHAT IS THE MAGICAL CRYSTAL PENDANT ENTRUSTED TO WILL VANDOM?',
+    opts: ['СЕРДЦЕ КАНДРАКАРА', 'ОКО МЕРИДИАНА', 'ПЕЧАТЬ ФОБОСА', 'КРИСТАЛЛ ЭЛИОН'],
+    opts_en: ['HEART OF KANDRAKAR', 'EYE OF MERIDIAN', 'SEAL OF PHOBOS', 'CRYSTAL OF ELYON'],
+    ans: 0,
+    fact: 'Сердце Кандракара объединяет все пять стихий, превращает девочек в Стражниц и помогает закрывать порталы.',
+    fact_en: 'The Heart of Kandrakar unites the five elements, transforms the girls into Guardians, and seals Veil portals.',
   },
   {
-    "id": 69,
-    "cat": "Чародейки",
-    "cat_en": "W.I.T.C.H.",
-    "q": "КАКОЙ СТИХИЕЙ УПРАВЛЯЕТ КОРНЕЛИЯ ХЕЙЛ?",
-    "q_en": "WHICH ELEMENT DOES CORNELIA HALE COMMAND?",
-    "opts": [
-      "ЗЕМЛЕЙ",
-      "ВОДОЙ",
-      "ОГНЕМ",
-      "ВОЗДУХОМ"
-    ],
-    "opts_en": [
-      "EARTH",
-      "WATER",
-      "FIRE",
-      "AIR"
-    ],
-    "ans": 0,
-    "fact": "Вода подчиняется Ирме, Огонь контролирует Тарани, Воздухом управляет Хай Лин, а Вилл владеет Квинтэссенцией.",
-    "fact_en": "Irma controls Water, Taranee commands Fire, Hay Lin rules Air, Cornelia controls Earth, and Will wields Quintessence."
+    id: 69,
+    cat: 'Чародейки',
+    cat_en: 'W.I.T.C.H.',
+    q: 'КАКОЙ СТИХИЕЙ УПРАВЛЯЕТ КОРНЕЛИЯ ХЕЙЛ?',
+    q_en: 'WHICH ELEMENT DOES CORNELIA HALE CONTROL?',
+    opts: ['ЗЕМЛЕЙ', 'ВОДОЙ', 'ОГНЕМ', 'ВОЗДУХОМ'],
+    opts_en: ['EARTH', 'WATER', 'FIRE', 'AIR'],
+    ans: 0,
+    fact: 'Земля слушается Корнелию, Вода — Ирму, Огонь — Тарани, Воздух — Хай Лин, а Вилл владеет Квинтэссенцией.',
+    fact_en: 'Cornelia commands Earth, Irma Water, Taranee Fire, Hay Lin Air, and Will wields Quintessence.',
   },
   {
-    "id": 70,
-    "cat": "Чародейки",
-    "cat_en": "W.I.T.C.H.",
-    "q": "КТО УЗУРПИРОВАЛ ВЛАСТЬ В МЕРИДИАНЕ В ПЕРВОМ СЕЗОНЕ И ОХОТИЛСЯ ЗА СВОЕЙ СЕСТРОЙ ЭЛИОН?",
-    "q_en": "WHO USURPED THE THRONE OF MERIDIAN IN SEASON 1 AND HUNTED HIS SISTER ELYON?",
-    "opts": [
-      "КНЯЗЬ ФОБОС",
-      "ЛОРД СЕДРИК",
-      "НЕРИССА",
-      "КАЛЕБ"
-    ],
-    "opts_en": [
-      "PRINCE PHOBOS",
-      "LORD CEDRIC",
-      "NERISSA",
-      "CALEB"
-    ],
-    "ans": 0,
-    "fact": "По законам Меридиана трон передается по женской линии, поэтому Фобос пытался лишить сил законную наследницу Элион.",
-    "fact_en": "Because Meridian's crown passes through the female line, Phobos sought to drain the power of the true heir, Elyon."
+    id: 70,
+    cat: 'Чародейки',
+    cat_en: 'W.I.T.C.H.',
+    q: 'КТО ЗАХВАТИЛ ТРОН МЕРИДИАНА В ПЕРВОМ СЕЗОНЕ И ОХОТИЛСЯ НА ЭЛИОН?',
+    q_en: 'WHO SEIZED THE THRONE OF MERIDIAN IN SEASON 1 AND HUNTED HIS SISTER ELYON?',
+    opts: ['КНЯЗЬ ФОБОС', 'ЛОРД СЕДРИК', 'НЕРИССА', 'КАЛЕБ'],
+    opts_en: ['PRINCE PHOBOS', 'LORD CEDRIC', 'NERISSA', 'CALEB'],
+    ans: 0,
+    fact: 'В Меридиане корона переходит по женской линии, поэтому Фобос пытался забрать магическую силу своей младшей сестры Элион.',
+    fact_en: "Meridian's throne passes through the female line, so Phobos schemed to steal the power of his younger sister Elyon.",
   },
   {
-    "id": 71,
-    "cat": "Чародейки",
-    "cat_en": "W.I.T.C.H.",
-    "q": "КАК ЗОВУТ ЛИДЕРА ПОВСТАНЦЕВ МЕРИДИАНА И ВОЗЛЮБЛЕННОГО КОРНЕЛИИ?",
-    "q_en": "WHAT IS THE NAME OF THE MERIDIAN REBEL LEADER AND CORNELIA'S LOVE INTEREST?",
-    "opts": [
-      "КАЛЕБ",
-      "МЭТТ ОЛСЕН",
-      "ОЛДАРН",
-      "ВАТЕК"
-    ],
-    "opts_en": [
-      "CALEB",
-      "MATT OLSEN",
-      "ALDARN",
-      "VATHEK"
-    ],
-    "ans": 0,
-    "fact": "В мультсериале Калеб возглавил повстанцев Меридиана против Фобоса, а во втором сезоне узнал, что его матерью была сама Нерисса.",
-    "fact_en": "In the animated series, Caleb led the Meridian rebellion against Phobos and later discovered in season two that Nerissa was his mother."
+    id: 71,
+    cat: 'Чародейки',
+    cat_en: 'W.I.T.C.H.',
+    q: 'КАК ЗОВУТ ЛИДЕРА ПОВСТАНЦЕВ МЕРИДИАНА И ВОЗЛЮБЛЕННОГО КОРНЕЛИИ?',
+    q_en: "WHO IS THE MERIDIAN REBEL LEADER AND CORNELIA'S LOVE INTEREST?",
+    opts: ['КАЛЕБ', 'МЭТТ ОЛСЕН', 'ОЛДАРН', 'ВАТЕК'],
+    opts_en: ['CALEB', 'MATT OLSEN', 'ALDARN', 'VATHEK'],
+    ans: 0,
+    fact: 'Калеб поднял восстание против Фобоса, а во втором сезоне узнал ошеломляющую правду: его мать — сама Нерисса.',
+    fact_en: 'Caleb led the rebellion against Phobos and later learned the shocking truth that Nerissa was his mother.',
   },
   {
-    "id": 72,
-    "cat": "Чародейки",
-    "cat_en": "W.I.T.C.H.",
-    "q": "КАК ЗОВУТ ЗЕЛЕНОГО ПРОВОДНИКА-ПАСЛИНГА, КОТОРЫЙ УМЕЕТ НАХОДИТЬ ПОРТАЛЫ В ЗАВЕСЕ ПО ЗАПАХУ?",
-    "q_en": "WHAT IS THE NAME OF THE SMELLY GREEN PASSLING WHO SNIFFS OUT PORTALS IN THE VEIL?",
-    "opts": [
-      "БЛАНК",
-      "ДЖИК",
-      "МИСТЕР ХАГГЛЗ",
-      "СНАК"
-    ],
-    "opts_en": [
-      "BLUNK",
-      "JEEK",
-      "MR. HUGGLES",
-      "SNUK"
-    ],
-    "ans": 0,
-    "fact": "Паслинг Бланк обожает земные свалки и говорит о себе исключительно в третьем лице.",
-    "fact_en": "Blunk loves scavenging Earth's trash heaps and always refers to himself in the third person."
+    id: 72,
+    cat: 'Чародейки',
+    cat_en: 'W.I.T.C.H.',
+    q: 'КАК ЗОВУТ ЗЕЛЕНОГО ПАСЛИНГА, КОТОРЫЙ ЧУЕТ ПОРТАЛЫ ПО ЗАПАХУ?',
+    q_en: 'WHAT IS THE NAME OF THE GREEN PASSLING WHO CAN SNIFF OUT PORTALS?',
+    opts: ['БЛАНК', 'ДЖИК', 'МИСТЕР ХАГГЛЗ', 'СНАК'],
+    opts_en: ['BLUNK', 'JEEK', 'MR. HUGGLES', 'SNUK'],
+    ans: 0,
+    fact: 'Паслинг Бланк обожает копаться на земных свалках и всегда говорит о себе в третьем лице.',
+    fact_en: "Blunk loves digging through Earth's junkyards and always speaks about himself in the third person.",
   },
   {
-    "id": 73,
-    "cat": "Чародейки",
-    "cat_en": "W.I.T.C.H.",
-    "q": "В КАКОЕ СУЩЕСТВО ТРАНСФОРМИРОВАЛСЯ ЛОРД СЕДРИК, ГЛАВНЫЙ ПОМОЩНИК КНЯЗЯ ФОБОСА?",
-    "q_en": "INTO WHAT CREATURE DID PRINCE PHOBOS'S GENERAL, LORD CEDRIC, TRANSFORM?",
-    "opts": [
-      "В ГИГАНТСКОГО ЗМЕЯ",
-      "В ЧЕРНОГО ДРАКОНА",
-      "В КАМЕННОГО ГОЛЕМА",
-      "В БОЛЬШОГО ОБОРОТНЯ"
-    ],
-    "opts_en": [
-      "A GIANT SERPENT",
-      "A BLACK DRAGON",
-      "A STONE GOLEM",
-      "A HUGE WEREWOLF"
-    ],
-    "ans": 0,
-    "fact": "На Земле Седрик маскировался под обычного владельца букинистического магазина в городе Хизерфилд.",
-    "fact_en": "On Earth, Cedric disguised himself as a polite antiquarian bookstore owner in Heatherfield."
+    id: 73,
+    cat: 'Чародейки',
+    cat_en: 'W.I.T.C.H.',
+    q: 'В КАКОЕ СУЩЕСТВО ПРЕВРАЩАЛСЯ ЛОРД СЕДРИК, ПРАВАЯ РУКА ФОБОСА?',
+    q_en: "WHAT CREATURE DID PHOBOS'S RIGHT-HAND MAN, LORD CEDRIC, TRANSFORM INTO?",
+    opts: ['В ГИГАНТСКОГО ЗМЕЯ', 'В ЧЕРНОГО ДРАКОНА', 'В КАМЕННОГО ГОЛЕМА', 'В ОБОРОТНЯ'],
+    opts_en: ['A GIANT SERPENT', 'A BLACK DRAGON', 'A STONE GOLEM', 'A WEREWOLF'],
+    ans: 0,
+    fact: 'На Земле Седрик прикидывался вежливым хозяином книжной лавки в Хизерфилде.',
+    fact_en: 'On Earth, Cedric posed as the polite owner of a bookshop in Heatherfield.',
   },
   {
-    "id": 74,
-    "cat": "Чародейки",
-    "cat_en": "W.I.T.C.H.",
-    "q": "КТО СТАЛ ГЛАВНЫМ АНТАГОНИСТОМ ВТОРОГО СЕЗОНА «ЧАРОДЕЕК»?",
-    "q_en": "WHO WAS THE MAIN ANTAGONIST OF THE SECOND SEASON OF 'W.I.T.C.H.'?",
-    "opts": [
-      "НЕРИССА",
-      "КАДМА",
-      "ГАЛИНОР",
-      "ОРАКУЛ"
-    ],
-    "opts_en": [
-      "NERISSA",
-      "KADMA",
-      "HALINOR",
-      "THE ORACLE"
-    ],
-    "ans": 0,
-    "fact": "Нерисса подчинила себе бывших Стражниц предыдущего поколения, чтобы вернуть власть над Сердцем Кандракара.",
-    "fact_en": "Nerissa corrupted her former fellow Guardians of Kandrakar in a bid to reclaim the Heart."
+    id: 74,
+    cat: 'Чародейки',
+    cat_en: 'W.I.T.C.H.',
+    q: 'КТО СТАЛ ГЛАВНОЙ ЗЛОДЕЙКОЙ ВТОРОГО СЕЗОНА?',
+    q_en: 'WHO WAS THE MAIN VILLAIN OF SEASON 2?',
+    opts: ['НЕРИССА', 'КАДМА', 'ГАЛИНОР', 'ОРАКУЛ'],
+    opts_en: ['NERISSA', 'KADMA', 'HALINOR', 'THE ORACLE'],
+    ans: 0,
+    fact: 'Бывшая хранительница Сердца Нерисса подчинила себе прежних Стражниц, чтобы вернуть утраченную власть.',
+    fact_en: 'Former Heart keeper Nerissa corrupted the previous generation of Guardians to reclaim her power.',
   },
   {
-    "id": 75,
-    "cat": "Галактический футбол",
-    "cat_en": "Galactik Football",
-    "q": "КАК НАЗЫВАЕТСЯ КОМАНДА С ПЛАНЕТЫ АКИЛЛИАНА, КОТОРУЮ СОБРАЛ ТРЕНЕР АРЧ?",
-    "q_en": "WHAT IS THE NAME OF THE TEAM FROM PLANET AKILLIAN ASSEMBLED BY COACH AARCH?",
-    "opts": [
-      "СНОУ КИДС (SNOW KIDS)",
-      "ШЭДОУС (SHADOWS)",
-      "ЛАЙТНИНГС (LIGHTNINGS)",
-      "РАЙКЕРС (RYKERS)"
-    ],
-    "opts_en": [
-      "SNOW KIDS",
-      "SHADOWS",
-      "LIGHTNINGS",
-      "RYKERS"
-    ],
-    "ans": 0,
-    "fact": "За 15 лет до начала сериала на Акиллиане произошел взрыв Мета-потока, вызвавший на планете ледниковый период.",
-    "fact_en": "Fifteen years before the series began, a Meta-Flux explosion plunged planet Akillian into an ice age."
+    id: 75,
+    cat: 'Галактический футбол',
+    cat_en: 'Galactik Football',
+    q: 'КАК НАЗЫВАЕТСЯ КОМАНДА С ПЛАНЕТЫ АКИЛЛИАНА, СОБРАННАЯ ТРЕНЕРОМ АРЧЕМ?',
+    q_en: 'WHAT IS THE NAME OF THE AKILLIAN TEAM ASSEMBLED BY COACH AARCH?',
+    opts: ['СНОУ КИДС', 'ШЭДОУС', 'ЛАЙТНИНГС', 'РАЙКЕРС'],
+    opts_en: ['SNOW KIDS', 'SHADOWS', 'LIGHTNINGS', 'RYKERS'],
+    ans: 0,
+    fact: 'Арч вернулся на замерзшую родную планету спустя 15 лет, чтобы собрать новую команду и вернуть Акиллиану в Кубок.',
+    fact_en: 'Aarch returned to his frozen homeworld after 15 years to build a new team and bring Akillian back to the Cup.',
   },
   {
-    "id": 76,
-    "cat": "Галактический футбол",
-    "cat_en": "Galactik Football",
-    "q": "КАК НАЗЫВАЕТСЯ ЭНЕРГИЯ ПЛАНЕТЫ АКИЛЛИАНА, ДАЮЩАЯ ИГРОКАМ СВЕРХСПОСОБНОСТИ?",
-    "q_en": "WHAT IS THE NAME OF AKILLIAN'S MAGICAL FLUX ENERGY USED BY THE SNOW KIDS?",
-    "opts": [
-      "ДЫХАНИЕ АКИЛЛИАНЫ",
-      "СМОГ",
-      "ЛУЧ КСЕНОНА",
-      "РЕВ (THE ROAR)"
-    ],
-    "opts_en": [
-      "THE BREATH OF AKILLIAN",
-      "THE SMOG",
-      "THE XENON RAY",
-      "THE ROAR"
-    ],
-    "ans": 0,
-    "fact": "У каждой планеты в сериале свой Поток: игроки Акиллианы используют голубое «Дыхание», а команда «Шэдоус» владеет темным «Смогом».",
-    "fact_en": "Each planet has its own Flux: the Snow Kids channel the blue Breath of Akillian, while the Shadows use the dark Smog."
+    id: 76,
+    cat: 'Галактический футбол',
+    cat_en: 'Galactik Football',
+    q: 'КАК НАЗЫВАЕТСЯ ПОТОК ПЛАНЕТЫ АКИЛЛИАНА, ДАЮЩИЙ ИГРОКАМ СВЕРХСИЛУ?',
+    q_en: "WHAT IS THE NAME OF AKILLIAN'S SPECIAL FLUX ENERGY?",
+    opts: ['ДЫХАНИЕ', 'СМОГ', 'ЛУЧ КСЕНОНА', 'РЕВ'],
+    opts_en: ['THE BREATH', 'THE SMOG', 'THE XENON RAY', 'THE ROAR'],
+    ans: 0,
+    fact: 'У каждой планеты свой Поток: «Сноу Кидс» владеют голубым Дыханием, а «Шэдоус» используют темный Смог.',
+    fact_en: 'Every planet has its own Flux: the Snow Kids wield the blue Breath, while the Shadows channel the dark Smog.',
   },
   {
-    "id": 77,
-    "cat": "Галактический футбол",
-    "cat_en": "Galactik Football",
-    "q": "ПОД КАКИМ НОМЕРОМ В НАПАДЕНИИ «СНОУ КИДС» ИГРАЛ ГЛАВНЫЙ БОМБАРДИР ДЖОК?",
-    "q_en": "WHAT JERSEY NUMBER DID STAR STRIKER D'JOK WEAR FOR THE SNOW KIDS?",
-    "opts": [
-      "ПОД НОМЕРОМ 9",
-      "ПОД НОМЕРОМ 10",
-      "ПОД НОМЕРОМ 7",
-      "ПОД НОМЕРОМ 11"
-    ],
-    "opts_en": [
-      "NUMBER 9",
-      "NUMBER 10",
-      "NUMBER 7",
-      "NUMBER 11"
-    ],
-    "ans": 0,
-    "fact": "Под номером 3 выступал его лучший друг Майкро-Айс, а под номером 5 играл капитан команды Рокет.",
-    "fact_en": "His best friend Micro-Ice wore number 3, while team captain Rocket wore number 5."
+    id: 77,
+    cat: 'Галактический футбол',
+    cat_en: 'Galactik Football',
+    q: 'ПОД КАКИМ НОМЕРОМ В «СНОУ КИДС» ИГРАЛ НАПАДАЮЩИЙ ДЖОК?',
+    q_en: "WHAT JERSEY NUMBER DID STRIKER D'JOK WEAR FOR THE SNOW KIDS?",
+    opts: ['ПОД НОМЕРОМ 9', 'ПОД НОМЕРОМ 10', 'ПОД НОМЕРОМ 7', 'ПОД НОМЕРОМ 11'],
+    opts_en: ['NUMBER 9', 'NUMBER 10', 'NUMBER 7', 'NUMBER 11'],
+    ans: 0,
+    fact: 'Джок выходил на поле под девятым номером, его друг Майкро-Айс — под третьим, а капитан Рокет — под пятым.',
+    fact_en: "D'Jok wore number 9, his best friend Micro-Ice wore number 3, and captain Rocket wore number 5.",
   },
   {
-    "id": 78,
-    "cat": "Галактический футбол",
-    "cat_en": "Galactik Football",
-    "q": "КАК ЗОВУТ ВРАТАРЯ «СНОУ КИДС», СПОСОБНОГО ОТБИВАТЬ МЯЧИ ДАЖЕ В ПОЛУСНЕ?",
-    "q_en": "WHAT IS THE NAME OF THE SNOW KIDS GOALKEEPER WHO OFTEN NAPS IN THE GOALPOST?",
-    "opts": [
-      "АХИТО",
-      "ТРАН",
-      "СИНЕД",
-      "КЛЭМП"
-    ],
-    "opts_en": [
-      "AHITO",
-      "THRAN",
-      "SINEDD",
-      "CLAMP"
-    ],
-    "ans": 0,
-    "fact": "Ахито и защитник Тран являются родными братьями-близнецами, а внезапная сонливость вратаря вызвана последствиями Великого Оледенения.",
-    "fact_en": "Ahito and defender Thran are twin brothers, and Ahito's narcolepsy is a side effect of the Great Freeze."
+    id: 78,
+    cat: 'Галактический футбол',
+    cat_en: 'Galactik Football',
+    q: 'КАК ЗОВУТ ВРАТАРЯ «СНОУ КИДС», СПОСОБНОГО ОТБИВАТЬ МЯЧИ ДАЖЕ СПРОСОНЬЯ?',
+    q_en: 'WHAT IS THE NAME OF THE SNOW KIDS GOALKEEPER WHO OFTEN NAPS IN GOAL?',
+    opts: ['АХИТО', 'ТРАН', 'СИНЕД', 'КЛЭМП'],
+    opts_en: ['AHITO', 'THRAN', 'SINEDD', 'CLAMP'],
+    ans: 0,
+    fact: 'Ахито и защитник Тран — родные братья-близнецы, а вечная сонливость вратаря не мешает ему тащить мертвые мячи.',
+    fact_en: 'Ahito and defender Thran are twin brothers, and Ahito’s sudden naps never stop him from making impossible saves.',
   },
   {
-    "id": 79,
-    "cat": "Галактический футбол",
-    "cat_en": "Galactik Football",
-    "q": "В КАКУЮ КОМАНДУ УШЕЛ ФОРВАРД СИНЕД ПОСЛЕ КОНФЛИКТА С АРЧЕМ В НАЧАЛЕ ПЕРВОГО СЕЗОНА?",
-    "q_en": "WHICH RIVAL TEAM DID SINEDD JOIN AFTER LEAVING THE SNOW KIDS?",
-    "opts": [
-      "ШЭДОУС (ТЕНИ)",
-      "САЙКЛОПС (ЦИКЛОПЫ)",
-      "ПИРАТС (ПИРАТЫ)",
-      "ВОМБАТС (ВОМБАТЫ)"
-    ],
-    "opts_en": [
-      "THE SHADOWS",
-      "THE CYCLOPS",
-      "THE PIRATES",
-      "THE WOMBATS"
-    ],
-    "ans": 0,
-    "fact": "В «Шэдоус» Синеда переманил бывший одноклубник и давний соперник Арча, тренер Артегор Нексус.",
-    "fact_en": "Sinedd was recruited to the Shadows by Aarch's former teammate and bitter rival, Coach Artegor Nexus."
+    id: 79,
+    cat: 'Галактический футбол',
+    cat_en: 'Galactik Football',
+    q: 'В КАКУЮ КОМАНДУ ПЕРЕШЕЛ СИНЕД ПОСЛЕ ССОРЫ С ТРЕНЕРОМ АРЧЕМ?',
+    q_en: 'WHICH RIVAL TEAM DID SINEDD JOIN AFTER CLASHING WITH COACH AARCH?',
+    opts: ['ШЭДОУС', 'САЙКЛОПС', 'ПИРАТС', 'ВОМБАТС'],
+    opts_en: ['THE SHADOWS', 'THE CYCLOPS', 'THE PIRATES', 'THE WOMBATS'],
+    ans: 0,
+    fact: 'В «Шэдоус» Синеда переманил бывший партнер и главный соперник Арча — тренер Артегор Нексус.',
+    fact_en: "Sinedd was lured to the Shadows by Aarch's former teammate and rival, Coach Artegor Nexus.",
   },
   {
-    "id": 80,
-    "cat": "Галактический футбол",
-    "cat_en": "Galactik Football",
-    "q": "КАК НАЗЫВАЕТСЯ КОСМИЧЕСКИЙ СТАДИОН, НА КОТОРОМ ПРОВОДЯТСЯ МАТЧИ КУБКА ГАЛАКТИЧЕСКОГО ФУТБОЛА?",
-    "q_en": "WHAT IS THE NAME OF THE GIANT SPACE STADIUM HOSTING THE GALACTIK FOOTBALL CUP?",
-    "opts": [
-      "СТАДИОН «ГЕНЕЗИС»",
-      "АРЕНА «ОЛИМП»",
-      "КУПОЛ «ОРИОН»",
-      "СТАНЦИЯ «НЕКСУС»"
-    ],
-    "opts_en": [
-      "GENESIS STADIUM",
-      "OLYMPUS ARENA",
-      "ORION DOME",
-      "NEXUS STATION"
-    ],
-    "ans": 0,
-    "fact": "Гигантский стадион-спутник «Генезис» является нейтральной территорией, где запрещено использовать Поток вне футбольного поля.",
-    "fact_en": "Orbital Genesis Stadium is neutral territory where using Flux outside official matches is strictly prohibited."
+    id: 80,
+    cat: 'Галактический футбол',
+    cat_en: 'Galactik Football',
+    q: 'КАК НАЗЫВАЕТСЯ КОСМИЧЕСКИЙ СТАДИОН, ГДЕ ПРОХОДИТ КУБОК ГАЛАКТИКИ?',
+    q_en: 'WHAT IS THE NAME OF THE SPACE STADIUM HOSTING THE GALACTIK FOOTBALL CUP?',
+    opts: ['ГЕНЕЗИС', 'ОЛИМП', 'ОРИОН', 'НЕКСУС'],
+    opts_en: ['GENESIS STADIUM', 'OLYMPUS ARENA', 'ORION DOME', 'NEXUS STATION'],
+    ans: 0,
+    fact: 'Орбитальный стадион «Генезис» считается нейтральной зоной: использовать Поток за пределами поля там строго запрещено.',
+    fact_en: 'Genesis Stadium is neutral orbital territory where using Flux outside official matches is strictly banned.',
   },
   {
-    "id": 81,
-    "cat": "Человек-паук (1994)",
-    "cat_en": "Spider-Man (1994)",
-    "q": "В КАКОЙ НЬЮ-ЙОРКСКОЙ ГАЗЕТЕ ПИТЕР ПАРКЕР РАБОТАЛ ВНЕШТАТНЫМ ФОТОГРАФОМ В МУЛЬТСЕРИАЛЕ «ЧЕЛОВЕК-ПАУК» (1994)?",
-    "q_en": "FOR WHICH NEW YORK NEWSPAPER DID PETER PARKER WORK AS A FREELANCE PHOTOGRAPHER IN 'SPIDER-MAN' (1994)?",
-    "opts": [
-      "«ДЕЙЛИ БЬЮГЛ»",
-      "«ДЕЙЛИ ПЛЭНЕТ»",
-      "«НЬЮ-ЙОРК СТАР»",
-      "«ГОТЭМ ГАЗЕТТ»"
-    ],
-    "opts_en": [
-      "THE DAILY BUGLE",
-      "THE DAILY PLANET",
-      "THE NEW YORK STAR",
-      "THE GOTHAM GAZETTE"
-    ],
-    "ans": 0,
-    "fact": "Главный редактор «Дейли Бьюгл» Джей Джона Джеймсон покупал у Питера снимки Человека-паука для разгромных статей.",
-    "fact_en": "Daily Bugle publisher J. Jonah Jameson bought Peter's Spider-Man photos to print front-page attacks against the hero."
+    id: 81,
+    cat: 'Человек-паук (1994)',
+    cat_en: 'Spider-Man (1994)',
+    q: 'В КАКОЙ НЬЮ-ЙОРКСКОЙ ГАЗЕТЕ ПИТЕР ПАРКЕР ПОДРАБАТЫВАЛ ФОТОГРАФОМ?',
+    q_en: 'FOR WHICH NEW YORK NEWSPAPER DID PETER PARKER WORK AS A PHOTOGRAPHER?',
+    opts: ['«ДЕЙЛИ БЬЮГЛ»', '«ДЕЙЛИ ПЛЭНЕТ»', '«НЬЮ-ЙОРК СТАР»', '«ГОТЭМ ГАЗЕТТ»'],
+    opts_en: ['THE DAILY BUGLE', 'THE DAILY PLANET', 'THE NEW YORK STAR', 'THE GOTHAM GAZETTE'],
+    ans: 0,
+    fact: 'Редактор «Дейли Бьюгл» Джей Джона Джеймсон скупал у Питера снимки Человека-паука для разгромных передовиц.',
+    fact_en: "Daily Bugle editor J. Jonah Jameson bought Peter's Spider-Man photos to print front-page attacks on the hero.",
   },
   {
-    "id": 82,
-    "cat": "Человек-паук (1994)",
-    "cat_en": "Spider-Man (1994)",
-    "q": "В КОГО ПРЕВРАТИЛСЯ РЕПОРТЕР ЭДДИ БРОК ПОСЛЕ СЛИЯНИЯ С ИНОПЛАНЕТНЫМ ЧЕРНЫМ СИМБИОТОМ В «ЧЕЛОВЕКЕ-ПАУКЕ» (1994)?",
-    "q_en": "WHO DID REPORTER EDDIE BROCK BECOME AFTER BONDING WITH THE ALIEN SYMBIOTE IN 'SPIDER-MAN' (1994)?",
-    "opts": [
-      "В ВЕНОМА",
-      "В КАРНАЖА",
-      "В ЯЩЕРА",
-      "В МИСТЕРИО"
-    ],
-    "opts_en": [
-      "VENOM",
-      "CARNAGE",
-      "THE LIZARD",
-      "MYSTERIO"
-    ],
-    "ans": 0,
-    "fact": "В культовом русском дубляже Венома также называли «Черной Смертью», а сам симбиот попал на Землю на шаттле Джона Джеймсона после экспедиции к астероиду.",
-    "fact_en": "In the classic Russian dub Venom was also called 'Black Death', after the symbiote reached Earth aboard John Jameson's space shuttle from an asteroid mission."
+    id: 82,
+    cat: 'Человек-паук (1994)',
+    cat_en: 'Spider-Man (1994)',
+    q: 'В КОГО ПРЕВРАТИЛСЯ РЕПОРТЕР ЭДДИ БРОК ПОСЛЕ СЛИЯНИЯ С ЧЕРНЫМ СИМБИОТОМ?',
+    q_en: 'WHO DID REPORTER EDDIE BROCK BECOME AFTER BONDING WITH THE BLACK SYMBIOTE?',
+    opts: ['В ВЕНОМА', 'В КАРНАЖА', 'В ЯЩЕРА', 'В МИСТЕРИО'],
+    opts_en: ['VENOM', 'CARNAGE', 'THE LIZARD', 'MYSTERIO'],
+    ans: 0,
+    fact: 'В классическом русском дубляже Венома также звали «Черной Смертью», а сам симбиот прилетел на Землю на шаттле Джона Джеймсона.',
+    fact_en: "In the classic Russian dub Venom was also called 'Black Death' after arriving on John Jameson's space shuttle.",
   },
   {
-    "id": 83,
-    "cat": "Вуншпунш",
-    "cat_en": "Wunschpunsch",
-    "q": "КАКИЕ ДВА ДОМАШНИХ ПИТОМЦА КАЖДУЮ СЕРИЮ СНИМАЮТ ЗАКЛЯТИЯ КОЛДУНОВ В МУЛЬТСЕРИАЛЕ «ВУНШПУНШ»?",
-    "q_en": "WHICH TWO PETS BREAK THE SORCERERS' CURSES IN EVERY EPISODE OF 'WUNSCHPUNSCH'?",
-    "opts": [
-      "КОТ МЯУРИЦИО И ВОРОН ЯКОБ",
-      "ПЕС БРЕЙН И КОТ ЛУКСОР",
-      "КРЫСА СНАК И КОТ ИК",
-      "ДВА РОБОТА-ШПИОНА"
+    id: 83,
+    cat: 'Вуншпунш',
+    cat_en: 'Wunschpunsch',
+    q: 'КАКИЕ ДВА ПИТОМЦА КАЖДУЮ СЕРИЮ СНИМАЮТ ЗАКЛЯТИЯ КОЛДУНОВ?',
+    q_en: "WHICH TWO PETS BREAK THE SORCERERS' CURSES IN EVERY EPISODE?",
+    opts: [
+      'КОТ МЯУРИЦИО И ВОРОН ЯКОБ',
+      'ПЕС БРЕЙН И КОТ ЛУКСОР',
+      'КРЫСА СНАК И КОТ ИК',
+      'ДВА РОБОТА-ШПИОНА',
     ],
-    "opts_en": [
-      "MAURIZIO THE CAT AND JACOB THE RAVEN",
-      "BRAIN THE DOG AND LUXOR THE CAT",
-      "SNUK THE RAT AND EEK THE CAT",
-      "TWO ROBOT SPIES"
+    opts_en: [
+      'MAURIZIO THE CAT AND JACOB THE RAVEN',
+      'BRAIN THE DOG AND LUXOR THE CAT',
+      'SNUK THE RAT AND EEK THE CAT',
+      'TWO ROBOT SPIES',
     ],
-    "ans": 0,
-    "fact": "Кот Мяурицио и ворон Якоб тайно работают на Совет животных и спасают город от проклятий Бубоника и Тирании.",
-    "fact_en": "Maurizio and Jacob are undercover agents of the High Council of Animals assigned to thwart their masters."
+    ans: 0,
+    fact: 'Кот Мяурицио и ворон Якоб тайно работают на Совет животных и спасают Мегалополис от козней Бубоника и Тирании.',
+    fact_en: 'Maurizio and Jacob secretly work for the High Council of Animals to foil Bubonic and Tyrannia.',
   },
   {
-    "id": 84,
-    "cat": "Кот Ик",
-    "cat_en": "Eek! The Cat",
-    "q": "КАКОЙ КОРОННОЙ ФРАЗОЙ ФИОЛЕТОВЫЙ КОТ ИК ОПРАВДЫВАЕТ СВОЕ ЖЕЛАНИЕ ВСЕМ ПОМОЧЬ?",
-    "q_en": "WHAT IS EEK THE CAT'S FAMOUS OPTIMISTIC MOTTO?",
-    "opts": [
-      "«ПОМОГАТЬ НИКОГДА НЕ БОЛЬНО!»",
-      "«У КОШКИ ДЕВЯТЬ ЖИЗНЕЙ!»",
-      "«ДОБРО ВСЕГДА ВЕРНЕТСЯ!»",
-      "«ГЛАВНОЕ — НЕ УНЫВАТЬ!»"
+    id: 84,
+    cat: 'Кот Ик',
+    cat_en: 'Eek! The Cat',
+    q: 'КАКОЙ КОРОННОЙ ФРАЗОЙ КОТ ИК ОПРАВДЫВАЕТ СВОЕ ЖЕЛАНИЕ ВСЕМ ПОМОЧЬ?',
+    q_en: "WHAT IS EEK THE CAT'S FAMOUS MOTTO?",
+    opts: [
+      '«ПОМОГАТЬ НИКОГДА НЕ БОЛЬНО!»',
+      '«У КОШКИ ДЕВЯТЬ ЖИЗНЕЙ!»',
+      '«ДОБРО ВСЕГДА ВЕРНЕТСЯ!»',
+      '«ГЛАВНОЕ — НЕ УНЫВАТЬ!»',
     ],
-    "opts_en": [
-      "IT NEVER HURTS TO HELP!",
-      "A CAT HAS NINE LIVES!",
-      "KINDNESS ALWAYS PAYS OFF!",
-      "NEVER GIVE UP ON FRIENDS!"
+    opts_en: [
+      '"IT NEVER HURTS TO HELP!"',
+      '"A CAT HAS NINE LIVES!"',
+      '"KINDNESS ALWAYS PAYS OFF!"',
+      '"NEVER GIVE UP!"',
     ],
-    "ans": 0,
-    "fact": "В оригинале фраза звучит как «It never hurts to help!», после чего на Ика неизменно обрушивается очередная катастрофа.",
-    "fact_en": "Every time Eek says 'It never hurts to help!', his good deed immediately results in slapstick disaster for him."
+    ans: 0,
+    fact: 'Стоило Ику произнести «Помогать никогда не больно!», как на него тут же сваливалась очередная катастрофа.',
+    fact_en: 'Right after Eek said "It never hurts to help!", slapstick disaster inevitably flattened him.',
   },
   {
-    "id": 85,
-    "cat": "Кот Ик",
-    "cat_en": "Eek! The Cat",
-    "q": "КАК ЗОВУТ СТОРОЖЕВОГО ПСА С АКУЛЬЕЙ ПАСТЬЮ, ОХРАНЯЮЩЕГО ДВОР КОШКИ АННАБЕЛЬ?",
-    "q_en": "WHAT IS THE NAME OF ANNABELLE'S FEROCIOUS GUARD DOG WHO IS HALF-SHARK?",
-    "opts": [
-      "ШАРКИ",
-      "СПАЙК",
-      "БУТЧ",
-      "РЕКС"
-    ],
-    "opts_en": [
-      "SHARKY",
-      "SPIKE",
-      "BUTCH",
-      "REX"
-    ],
-    "ans": 0,
-    "fact": "Пес-акула Шарки (Sharky the Sharkdog) живет в будке у дома розовой кошки Аннабель и устраивает на Ика настоящую охоту.",
-    "fact_en": "Sharky the Sharkdog guards the yard of Eek's girlfriend Annabelle and relentlessly chases Eek."
+    id: 85,
+    cat: 'Кот Ик',
+    cat_en: 'Eek! The Cat',
+    q: 'КАК ЗОВУТ СТОРОЖЕВОГО ПСА-АКУЛУ, ОХРАНЯЮЩЕГО ДОМ КОШКИ АННАБЕЛЬ?',
+    q_en: "WHAT IS THE NAME OF ANNABELLE'S FEROCIOUS GUARD SHARKDOG?",
+    opts: ['ШАРКИ', 'СПАЙК', 'БУТЧ', 'РЕКС'],
+    opts_en: ['SHARKY', 'SPIKE', 'BUTCH', 'REX'],
+    ans: 0,
+    fact: 'Шарки живет в будке у дома розовой кошки Аннабель и устраивает на Ика охоту при каждой встрече.',
+    fact_en: "Sharky the Sharkdog guards Annabelle's yard and launches an all-out chase whenever Eek drops by.",
   },
   {
-    "id": 86,
-    "cat": "Бешеный Джек Пират",
-    "cat_en": "Mad Jack the Pirate",
-    "q": "КАК ЗОВУТ КРЫСУ, ЕДИНСТВЕННОГО МАТРОСА И ПОМОЩНИКА БЕШЕНОГО ДЖЕКА ПИРАТА?",
-    "q_en": "WHAT IS THE NAME OF CAPTAIN MAD JACK'S LOYAL RAT FIRST MATE?",
-    "opts": [
-      "СНАК",
-      "СКРЭТ",
-      "РИККИ",
-      "ПИНК"
-    ],
-    "opts_en": [
-      "SNUK",
-      "SCRAT",
-      "RIKKI",
-      "PINKY"
-    ],
-    "ans": 0,
-    "fact": "Мультсериал создан Биллом Коппом (автором «Кота Ика») и отличается фирменным абсурдным юмором и разрушением четвертой стены.",
-    "fact_en": "Created by Bill Kopp (who also made 'Eek! The Cat'), the show is famous for its fourth-wall breaks and dry humor."
+    id: 86,
+    cat: 'Бешеный Джек Пират',
+    cat_en: 'Mad Jack the Pirate',
+    q: 'КАК ЗОВУТ КРЫСУ — ЕДИНСТВЕННОГО МАТРОСА И ПОМОЩНИКА БЕШЕНОГО ДЖЕКА?',
+    q_en: "WHAT IS THE NAME OF CAPTAIN MAD JACK'S LOYAL RAT FIRST MATE?",
+    opts: ['СНАК', 'СКРЭТ', 'РИККИ', 'ПИНКИ'],
+    opts_en: ['SNUK', 'SCRAT', 'RIKKI', 'PINKY'],
+    ans: 0,
+    fact: 'Сериал придумал Билл Копп, создатель «Кота Ика», наполнив его абсурдным юмором и шутками в адрес зрителей.',
+    fact_en: "Created by Bill Kopp (who also made 'Eek! The Cat'), the show is famous for dry humor and fourth-wall breaks.",
   },
   {
-    "id": 87,
-    "cat": "Кид vs Кэт",
-    "cat_en": "Kid vs. Kat",
-    "q": "КЕМ НА САМОМ ДЕЛЕ ЯВЛЯЕТСЯ ЛЫСЫЙ ФИОЛЕТОВЫЙ КОТ МИСТЕР КЭТ В МУЛЬТСЕРИАЛЕ «КИД VS КЭТ»?",
-    "q_en": "WHAT IS MR. KAT'S TRUE IDENTITY IN 'KID VS. KAT'?",
-    "opts": [
-      "ИНОПЛАНЕТНЫМ АГЕНТОМ",
-      "СЕКРЕТНЫМ РОБОТОМ",
-      "МУТАНТОМ ИЗ ЛАБОРАТОРИИ",
-      "ЗАКОЛДОВАННЫМ УЧЕНЫМ"
-    ],
-    "opts_en": [
-      "AN ALIEN AGENT",
-      "A SECRET ROBOT",
-      "A LAB MUTANT",
-      "A CURSED SCIENTIST"
-    ],
-    "ans": 0,
-    "fact": "Мистер Кэт был отправлен на Землю, чтобы наладить поставки рыбных хлопьев «Fishy Frisky Bits» на родную планету.",
-    "fact_en": "Mr. Kat is an alien soldier sent to Earth to secure a supply of Fishy Frisky Bits for his home planet."
+    id: 87,
+    cat: 'Кид vs Кэт',
+    cat_en: 'Kid vs. Kat',
+    q: 'КТО НА САМОМ ДЕЛЕ ЛЫСЫЙ ФИОЛЕТОВЫЙ КОТ МИСТЕР КЭТ?',
+    q_en: "WHAT IS MR. KAT'S TRUE IDENTITY?",
+    opts: ['ИНОПЛАНЕТНЫЙ АГЕНТ', 'СЕКРЕТНЫЙ РОБОТ', 'МУТАНТ ИЗ ЛАБОРАТОРИИ', 'ЗАКОЛДОВАННЫЙ УЧЕНЫЙ'],
+    opts_en: ['AN ALIEN AGENT', 'A SECRET ROBOT', 'A LAB MUTANT', 'A CURSED SCIENTIST'],
+    ans: 0,
+    fact: 'Корабль мистера Кэта потерпел крушение на Земле, после чего кот-пришелец поселился у Бартонбургеров и объявил войну Купу.',
+    fact_en: "After crash-landing on Earth, alien soldier Mr. Kat moved into the Burtonburger home and declared war on Coop.",
   },
   {
-    "id": 88,
-    "cat": "Кид vs Кэт",
-    "cat_en": "Kid vs. Kat",
-    "q": "КАК ЗОВУТ ГЛАВНОГО ГЕРОЯ «КИД VS КЭТ», КОТОРОГО РОДИТЕЛИ И СЕСТРА МИЛЛИ ВИНЯТ ВО ВСЕХ ПРОДЕЛКАХ КОТА?",
-    "q_en": "WHAT IS THE NAME OF THE BOY IN 'KID VS. KAT' WHO GETS BLAMED FOR ALL OF MR. KAT'S SCHEMES?",
-    "opts": [
-      "КУП БАРТОНБУРГЕР",
-      "ДЕННИС ЧАН",
-      "ДЖИММИ КУЛ",
-      "ЭНДИ ЛАРКИН"
-    ],
-    "opts_en": [
-      "COOP BURTONBURGER",
-      "DENNIS CHAN",
-      "JIMMY TWO-SHOES",
-      "ANDY LARKIN"
-    ],
-    "ans": 0,
-    "fact": "«Кид vs Кэт» стал одним из самых популярных хитов финальной эпохи российского телеканала Jetix перед его переходом в Канал Disney 10 августа 2010 года.",
-    "fact_en": "'Kid vs. Kat' became one of the biggest hits of Jetix Russia's final era before the channel rebranded to Disney Channel on August 10, 2010."
+    id: 88,
+    cat: 'Кид vs Кэт',
+    cat_en: 'Kid vs. Kat',
+    q: 'КАК ЗОВУТ МАЛЬЧИКА, КОТОРОГО ВИНЯТ ВО ВСЕХ ПРОДЕЛКАХ МИСТЕРА КЭТА?',
+    q_en: "WHAT IS THE NAME OF THE BOY BLAMED FOR ALL OF MR. KAT'S CHAOS?",
+    opts: ['КУП БАРТОНБУРГЕР', 'ДЕННИС ЧАН', 'ДЖИММИ КУЛ', 'ЭНДИ ЛАРКИН'],
+    opts_en: ['COOP BURTONBURGER', 'DENNIS CHAN', 'JIMMY TWO-SHOES', 'ANDY LARKIN'],
+    ans: 0,
+    fact: '«Кид vs Кэт» стал одним из главных хитов последних лет российского Jetix перед сменой канала на Disney в 2010 году.',
+    fact_en: "'Kid vs. Kat' was one of the biggest hits of Jetix Russia's final era before the 2010 rebrand to Disney Channel.",
   },
   {
-    "id": 89,
-    "cat": "Тутенштейн",
-    "cat_en": "Tutenstein",
-    "q": "В КАКОМ ЗДАНИИ ОТ УДАРА МОЛНИИ ОЖИЛА МУМИЯ ЮНОГО ФАРАОНА В МУЛЬТСЕРИАЛЕ «ТУТЕНШТЕЙН»?",
-    "q_en": "IN WHICH BUILDING DID A LIGHTNING STRIKE AWAKEN THE BOY PHARAOH MUMMY IN 'TUTENSTEIN'?",
-    "opts": [
-      "В ИСТОРИЧЕСКОМ МУЗЕЕ",
-      "В ШКОЛЬНОЙ БИБЛИОТЕКЕ",
-      "В НАУЧНОЙ ЛАБОРАТОРИИ",
-      "В ГОРОДСКОМ ТЕАТРЕ"
-    ],
-    "opts_en": [
-      "AT THE MUSEUM",
-      "IN THE SCHOOL LIBRARY",
-      "IN A SCIENCE LAB",
-      "AT THE CITY THEATER"
-    ],
-    "ans": 0,
-    "fact": "Школьница Клео Картер случайно разбудила мумию юного фараона Тутанхенсетамуна (Тутенштейна) в зале музея во время грозы.",
-    "fact_en": "Student Cleo Carter accidentally awakened the mummy of young Pharaoh Tutankhensetamun (Tutenstein) inside the museum during a storm."
+    id: 89,
+    cat: 'Тутенштейн',
+    cat_en: 'Tutenstein',
+    q: 'ГДЕ ОТ УДАРА МОЛНИИ ОЖИЛА МУМИЯ ЮНОГО ФАРАОНА ТУТЕНШТЕЙНА?',
+    q_en: 'WHERE DID A LIGHTNING BOLT AWAKEN THE BOY PHARAOH TUTENSTEIN?',
+    opts: ['В МУЗЕЕ', 'В ШКОЛЬНОЙ БИБЛИОТЕКЕ', 'В ЛАБОРАТОРИИ', 'В ГОРОДСКОМ ТЕАТРЕ'],
+    opts_en: ['IN A MUSEUM', 'IN A SCHOOL LIBRARY', 'IN A SCIENCE LAB', 'IN A CITY THEATER'],
+    ans: 0,
+    fact: 'Во время грозы школьница Клео Картер случайно разбудила мумию древнего фараона прямо в зале египетского музея.',
+    fact_en: 'During a thunderstorm, Cleo Carter accidentally awakened the young pharaoh inside the local museum.',
   },
   {
-    "id": 90,
-    "cat": "Тутенштейн",
-    "cat_en": "Tutenstein",
-    "q": "КАКОЙ ДРЕВНЕЕГИПЕТСКИЙ БОГ ПЫТАЕТСЯ ОТОБРАТЬ У ТУТЕНШТЕЙНА МАГИЧЕСКИЙ СКИПЕТР УАС?",
-    "q_en": "WHICH ANCIENT EGYPTIAN GOD OF CHAOS TRIES TO STEAL TUTENSTEIN'S SCEPTER OF WAS?",
-    "opts": [
-      "СЕТ",
-      "ОСИРИС",
-      "РА",
-      "ТОТ"
-    ],
-    "opts_en": [
-      "SET",
-      "OSIRIS",
-      "RA",
-      "THOTH"
-    ],
-    "ans": 0,
-    "fact": "Вместе с Клео и получившим дар речи котом Луксором Тутенштейн защищает Скипетр Уас от бога хаоса Сета.",
-    "fact_en": "Alongside Cleo and her talking cat Luxor, Tutenstein protects the Scepter of Was from Set, the god of chaos."
+    id: 90,
+    cat: 'Тутенштейн',
+    cat_en: 'Tutenstein',
+    q: 'КАКОЙ ЕГИПЕТСКИЙ БОГ ПЫТАЕТСЯ ОТОБРАТЬ У ТУТЕНШТЕЙНА СКИПЕТР УАС?',
+    q_en: "WHICH EGYPTIAN GOD TRIES TO STEAL TUTENSTEIN'S SCEPTER OF WAS?",
+    opts: ['СЕТ', 'ОСИРИС', 'РА', 'ТОТ'],
+    opts_en: ['SET', 'OSIRIS', 'RA', 'THOTH'],
+    ans: 0,
+    fact: 'Вместе с Клео и заговорившим котом Луксором Тутенштейн защищает магический Скипетр Уас от бога хаоса Сета.',
+    fact_en: 'With Cleo and her talking cat Luxor, Tutenstein guards the Scepter of Was from Set, the god of chaos.',
   },
   {
-    "id": 91,
-    "cat": "Соник Икс",
-    "cat_en": "Sonic X",
-    "q": "СКОЛЬКО ИЗУМРУДОВ ХАОСА НУЖНО СОБРАТЬ В «СОНИК ИКС» ДЛЯ ПЕРЕХОДА В СУПЕРФОРМУ?",
-    "q_en": "HOW MANY CHAOS EMERALDS ARE NEEDED TO TRANSFORM INTO SUPER SONIC IN 'SONIC X'?",
-    "opts": [
-      "СЕМЬ",
-      "ПЯТЬ",
-      "ДЕСЯТЬ",
-      "ДВЕНАДЦАТЬ"
-    ],
-    "opts_en": [
-      "SEVEN",
-      "FIVE",
-      "TEN",
-      "TWELVE"
-    ],
-    "ans": 0,
-    "fact": "Семь Изумрудов Хаоса дают Сонику золотую неуязвимую форму Супер-Соника и способность управлять пространством.",
-    "fact_en": "Collecting all seven Chaos Emeralds unlocks the golden Super Sonic form and powers Chaos Control."
+    id: 91,
+    cat: 'Соник Икс',
+    cat_en: 'Sonic X',
+    q: 'СКОЛЬКО ИЗУМРУДОВ ХАОСА НУЖНО СОБРАТЬ ДЛЯ ПЕРЕХОДА В СУПЕР-СОНИКА?',
+    q_en: 'HOW MANY CHAOS EMERALDS ARE NEEDED TO TRANSFORM INTO SUPER SONIC?',
+    opts: ['СЕМЬ', 'ПЯТЬ', 'ДЕСЯТЬ', 'ДВЕНАДЦАТЬ'],
+    opts_en: ['SEVEN', 'FIVE', 'TEN', 'TWELVE'],
+    ans: 0,
+    fact: 'Семь Изумрудов Хаоса открывают золотую неуязвимую форму Супер-Соника и силу Хаос Контроля.',
+    fact_en: 'All seven Chaos Emeralds unlock the golden Super Sonic form and power Chaos Control.',
   },
   {
-    "id": 92,
-    "cat": "Соник Икс",
-    "cat_en": "Sonic X",
-    "q": "КАК ЗОВУТ МАЛЬЧИКА, В ДОМЕ КОТОРОГО ПОСЕЛИЛИСЬ СОНИК И ЕГО ДРУЗЬЯ ПОСЛЕ ПЕРЕМЕЩЕНИЯ НА ЗЕМЛЮ?",
-    "q_en": "WHAT IS THE NAME OF THE HUMAN BOY WHO LET SONIC AND HIS FRIENDS LIVE IN HIS MANSION?",
-    "opts": [
-      "КРИС ТОРНДАЙК",
-      "СЭМ СПИД",
-      "ДЭННИ",
-      "БИЛЛИ"
-    ],
-    "opts_en": [
-      "CHRIS THORNDYKE",
-      "SAM SPEED",
-      "DANNY",
-      "BILLY"
-    ],
-    "ans": 0,
-    "fact": "Дедушка Криса, профессор Чак Торндайк, помогал Тейлзу модернизировать самолет «Торнадо».",
-    "fact_en": "Chris's grandfather, scientist Chuck Thorndyke, helped Tails upgrade the X-Tornado biplane."
+    id: 92,
+    cat: 'Соник Икс',
+    cat_en: 'Sonic X',
+    q: 'КАК ЗОВУТ МАЛЬЧИКА, ПРИЮТИВШЕГО СОНИКА И ЕГО ДРУЗЕЙ НА ЗЕМЛЕ?',
+    q_en: 'WHAT IS THE NAME OF THE BOY WHO TOOK SONIC AND HIS FRIENDS IN ON EARTH?',
+    opts: ['КРИС ТОРНДАЙК', 'СЭМ СПИД', 'ДЭННИ', 'БИЛЛИ'],
+    opts_en: ['CHRIS THORNDYKE', 'SAM SPEED', 'DANNY', 'BILLY'],
+    ans: 0,
+    fact: 'Дедушка Криса, ученый Чак Торндайк, помогал Тейлзу собирать и улучшать самолет «Икс-Торнадо».',
+    fact_en: "Chris's grandfather, scientist Chuck Thorndyke, helped Tails upgrade the X-Tornado.",
   },
   {
-    "id": 93,
-    "cat": "Инспектор Гаджет",
-    "cat_en": "Inspector Gadget",
-    "q": "КТО НА САМОМ ДЕЛЕ РАСКРЫВАЕТ ПРЕСТУПЛЕНИЯ ДОКТОРА КЛО ВМЕСТО РАССЕЯННОГО ИНСПЕКТОРА ГАДЖЕТА?",
-    "q_en": "WHO ACTUALLY SOLVES EVERY M.A.D. CASE BEHIND CLUELESS INSPECTOR GADGET'S BACK?",
-    "opts": [
-      "ПЕННИ И ПЕС БРЕЙН",
-      "ШЕФ КУИМБИ",
-      "КАПРАЛ КЕЙПМЕН",
-      "ПРОФЕССОР ФОН СЛИКШТЕЙН"
-    ],
-    "opts_en": [
-      "PENNY AND BRAIN",
-      "CHIEF QUIMBY",
-      "CORPORAL CAPEMAN",
-      "PROFESSOR VON SLICKSTEIN"
-    ],
-    "ans": 0,
-    "fact": "Пенни координирует пса Брейна с помощью высокотехнологичной компьютерной книги и наручных часов.",
-    "fact_en": "Penny uses her high-tech computer book and utility watch to guide Brain while Gadget takes the credit."
+    id: 93,
+    cat: 'Инспектор Гаджет',
+    cat_en: 'Inspector Gadget',
+    q: 'КТО НА САМОМ ДЕЛЕ РАСКРЫВАЕТ ВСЕ ДЕЛА ЗА РАССЕЯННОГО ИНСПЕКТОРА ГАДЖЕТА?',
+    q_en: "WHO ACTUALLY SOLVES EVERY CASE BEHIND CLUELESS INSPECTOR GADGET'S BACK?",
+    opts: ['ПЕННИ И ПЕС БРЕЙН', 'ШЕФ КУИМБИ', 'КАПРАЛ КЕЙПМЕН', 'ПРОФЕССОР СЛИКШТЕЙН'],
+    opts_en: ['PENNY AND BRAIN', 'CHIEF QUIMBY', 'CORPORAL CAPEMAN', 'PROFESSOR VON SLICKSTEIN'],
+    ans: 0,
+    fact: 'Племянница Пенни руководит псом Брейном через компьютерную книгу и часы, а вся слава достается дяде Гаджету.',
+    fact_en: 'Penny guides Brain using her computer book and utility watch while Uncle Gadget accidentally takes the credit.',
   },
   {
-    "id": 94,
-    "cat": "Обан: Звездные гонки",
-    "cat_en": "Oban Star-Racers",
-    "q": "КАКОЙ ПСЕВДОНИМ ВЗЯЛА ЕВА ВЭЙ В МУЛЬТСЕРИАЛЕ «ОБАН: ЗВЕЗДНЫЕ ГОНКИ», ПОПАВ В КОМАНДУ СВОЕГО ОТЦА?",
-    "q_en": "WHAT ALIAS DID EVA WEI USE WHEN JOINING HER FATHER'S RACING TEAM IN 'OBAN STAR-RACERS'?",
-    "opts": [
-      "МОЛЛИ",
-      "АЙКА",
-      "ДЖОРДАН",
-      "МИРА"
-    ],
-    "opts_en": [
-      "MOLLY",
-      "AIKKA",
-      "JORDAN",
-      "MIRA"
-    ],
-    "ans": 0,
-    "fact": "Франко-японский сериал создавался в Токио студиями Sav! The World и Hal Film Maker в течение пяти лет.",
-    "fact_en": "This French-Japanese co-production was developed in Tokyo by Sav! The World and Hal Film Maker."
+    id: 94,
+    cat: 'Обан: Звездные гонки',
+    cat_en: 'Oban Star-Racers',
+    q: 'ПОД КАКИМ ИМЕНЕМ ЕВА ВЭЙ ПОПАЛА В ГОНОЧНУЮ КОМАНДУ СВОЕГО ОТЦА?',
+    q_en: "WHAT ALIAS DID EVA WEI USE TO JOIN HER FATHER'S RACING TEAM?",
+    opts: ['МОЛЛИ', 'АЙКА', 'ДЖОРДАН', 'МИРА'],
+    opts_en: ['MOLLY', 'AIKKA', 'JORDAN', 'MIRA'],
+    ans: 0,
+    fact: 'Отец не узнал сбежавшую из интерната дочь, и Ева под именем Молли сама стала пилотом земного звездолета.',
+    fact_en: "Unrecognized by her estranged father, Eva went by Molly and became Earth's star-racer pilot.",
   },
   {
-    "id": 95,
-    "cat": "A.T.O.M.",
-    "cat_en": "A.T.O.M.",
-    "q": "КТО ВОЗГЛАВЛЯЛ ПЯТЕРКУ ИСПЫТАТЕЛЕЙ В МУЛЬТСЕРИАЛЕ «A.T.O.M.» (ALPHA TEENS ON MACHINES)?",
-    "q_en": "WHO WAS THE LEADER OF THE FIVE TEEN TESTERS IN 'A.T.O.M. (ALPHA TEENS ON MACHINES)'?",
-    "opts": [
-      "АКСЕЛЬ",
-      "ШАРК",
-      "ХОУК",
-      "КИНГ"
-    ],
-    "opts_en": [
-      "AXEL",
-      "SHARK",
-      "HAWK",
-      "KING"
-    ],
-    "ans": 0,
-    "fact": "Мультсериал производился специально по заказу телеканала Jetix в сотрудничестве с компанией Hasbro.",
-    "fact_en": "The action series was commissioned directly by Jetix Europe in partnership with toy manufacturer Hasbro."
+    id: 95,
+    cat: 'A.T.O.M.',
+    cat_en: 'A.T.O.M.',
+    q: 'КТО ВОЗГЛАВЛЯЕТ ПЯТЕРКУ ИСПЫТАТЕЛЕЙ В «A.T.O.M.»?',
+    q_en: 'WHO LEADS THE FIVE TEEN TESTERS IN "A.T.O.M."?',
+    opts: ['АКСЕЛЬ', 'ШАРК', 'ХОУК', 'КИНГ'],
+    opts_en: ['AXEL', 'SHARK', 'HAWK', 'KING'],
+    ans: 0,
+    fact: 'Мультсериал «A.T.O.M.» (Alpha Teens on Machines) создавался специально для телеканала Jetix вместе с Hasbro.',
+    fact_en: 'A.T.O.M. (Alpha Teens on Machines) was commissioned directly by Jetix Europe together with Hasbro.',
   },
   {
-    "id": 96,
-    "cat": "Инь Янь Йо!",
-    "cat_en": "Yin Yang Yo!",
-    "q": "К КАКОМУ ВИДУ ЖИВОТНЫХ ПРИНАДЛЕЖИТ МАСТЕР ЙО, НАСТАВНИК КРОЛИКОВ ИНЬ И ЯНЬ?",
-    "q_en": "WHAT KIND OF ANIMAL IS MASTER YO, THE WOO FOO TEACHER OF YIN AND YANG?",
-    "opts": [
-      "ПАНДА",
-      "БАРСУК",
-      "КОАЛА",
-      "МЕДВЕДЬ ГРИЗЛИ"
-    ],
-    "opts_en": [
-      "A PANDA",
-      "A BADGER",
-      "A KOALA",
-      "A GRIZZLY BEAR"
-    ],
-    "ans": 0,
-    "fact": "«Инь Янь Йо!» стал одним из самых рейтинговых проектов собственного производства Jetix Animation Concepts.",
-    "fact_en": "Created by Bob Boyle, 'Yin Yang Yo!' had the highest-rated premiere in Jetix Animation Concepts history."
+    id: 96,
+    cat: 'Инь Янь Йо!',
+    cat_en: 'Yin Yang Yo!',
+    q: 'КТО ТАКОЙ МАСТЕР ЙО, НАСТАВНИК КРОЛИКОВ ИНЬ И ЯНЬ?',
+    q_en: 'WHAT ANIMAL IS MASTER YO, THE WOO FOO TEACHER OF YIN AND YANG?',
+    opts: ['ПАНДА', 'БАРСУК', 'КОАЛА', 'МЕДВЕДЬ ГРИЗЛИ'],
+    opts_en: ['A PANDA', 'A BADGER', 'A KOALA', 'A GRIZZLY BEAR'],
+    ans: 0,
+    fact: 'Ворчливая панда Мастер Йо обучает кроликов искусству Ву-Фу и постоянно жалуется на их бесконечные споры.',
+    fact_en: 'Grumpy panda Master Yo trains the twin rabbits in Woo Foo while constantly losing patience with their bickering.',
   },
   {
-    "id": 97,
-    "cat": "Джимми Кул",
-    "cat_en": "Jimmy Two-Shoes",
-    "q": "КАК НАЗЫВАЕТСЯ ГОРОД, В КОТОРОМ РАЗВОРАЧИВАЕТСЯ ДЕЙСТВИЕ МУЛЬТСЕРИАЛА «ДЖИММИ КУЛ»?",
-    "q_en": "WHAT IS THE NAME OF THE GLOOMY TOWN WHERE 'JIMMY TWO-SHOES' TAKES PLACE?",
-    "opts": [
-      "МИЗЕРИВИЛЛЬ",
-      "ХИЗЕРФИЛД",
-      "ИСТ-ГЕКЛ",
-      "ШУГАДЗУМ"
-    ],
-    "opts_en": [
-      "MISERYVILLE",
-      "HEATHERFIELD",
-      "EAST GACKLE",
-      "SHUGAZOOM"
-    ],
-    "ans": 0,
-    "fact": "В оригинале сериал называется «Jimmy Two-Shoes», а городом уныния Мизеривиллем правит Люциус Ужасный VII.",
-    "fact_en": "Miseryville is run by Lucius Heinous VII, whose mission to keep everyone miserable is constantly ruined by cheerful Jimmy."
+    id: 97,
+    cat: 'Джимми Кул',
+    cat_en: 'Jimmy Two-Shoes',
+    q: 'КАК НАЗЫВАЕТСЯ МРАЧНЫЙ ГОРОД, ГДЕ ЖИВЕТ ОПТИМИСТ ДЖИММИ КУЛ?',
+    q_en: 'WHAT IS THE NAME OF THE GLOOMY TOWN WHERE JIMMY TWO-SHOES LIVES?',
+    opts: ['МИЗЕРИВИЛЛЬ', 'ХИЗЕРФИЛД', 'ИСТ-ГЕКЛ', 'ШУГАДЗУМ'],
+    opts_en: ['MISERYVILLE', 'HEATHERFIELD', 'EAST GACKLE', 'SHUGAZOOM'],
+    ans: 0,
+    fact: 'Городом уныния Мизеривиллем правит Люциус Ужасный VII, но неунывающий Джимми каждый день портит ему настроение.',
+    fact_en: 'Lucius Heinous VII rules Miseryville to keep everyone gloomy, only for cheerful Jimmy to ruin his plans daily.',
   },
   {
-    "id": 98,
-    "cat": "Пукка",
-    "cat_en": "Pucca",
-    "q": "КАК ЗОВУТ МОЛЧАЛИВОГО НИНДЗЯ, В КОТОРОГО ВЛЮБЛЕНА ГЛАВНАЯ ГЕРОИНЯ МУЛЬТСЕРИАЛА «ПУККА»?",
-    "q_en": "WHAT IS THE NAME OF THE SILENT NINJA WHOM PUCCA IS MADLY IN LOVE WITH?",
-    "opts": [
-      "ГАРУ",
-      "ТОБЕ",
-      "АБИО",
-      "ЧИНГ"
-    ],
-    "opts_en": [
-      "GARU",
-      "TOBE",
-      "ABYO",
-      "CHING"
-    ],
-    "ans": 0,
-    "fact": "Изначально «Пукка» появилась в 2000 году в Южной Корее как серия коротких интернет-роликов и открыток.",
-    "fact_en": "Pucca originated in South Korea in 2000 as a series of Flash animated e-cards created by VOOZ."
+    id: 98,
+    cat: 'Пукка',
+    cat_en: 'Pucca',
+    q: 'КАК ЗОВУТ МОЛЧАЛИВОГО НИНДЗЯ, В КОТОРОГО БЕЗУМНО ВЛЮБЛЕНА ПУККА?',
+    q_en: 'WHAT IS THE NAME OF THE SILENT NINJA WHOM PUCCA IS MADLY IN LOVE WITH?',
+    opts: ['ГАРУ', 'ТОБЕ', 'АБИО', 'ЧИНГ'],
+    opts_en: ['GARU', 'TOBE', 'ABYO', 'CHING'],
+    ans: 0,
+    fact: 'Гару мечтает вернуть честь своему клану, но вместо тренировок почти все время убегает от поцелуев Пукки.',
+    fact_en: 'Garu wants to restore honor to his ninja clan, yet spends most of his time sprinting away from Pucca’s kisses.',
   },
   {
-    "id": 99,
-    "cat": "H2O: Просто добавь воды",
-    "cat_en": "H2O: Just Add Water",
-    "q": "КАК НАЗЫВАЕТСЯ ВУЛКАНИЧЕСКИЙ ОСТРОВ С ЛУННЫМ ПРУДОМ В СЕРИАЛЕ «H2O: ПРОСТО ДОБАВЬ ВОДЫ»?",
-    "q_en": "WHAT IS THE NAME OF THE VOLCANIC ISLAND WITH THE MOON POOL IN 'H2O: JUST ADD WATER'?",
-    "opts": [
-      "ОСТРОВ МАКО",
-      "ОСТРОВ КАКО",
-      "ОСТРОВ РИКО",
-      "ОСТРОВ ТИКИ"
-    ],
-    "opts_en": [
-      "MAKO ISLAND",
-      "KAKO ISLAND",
-      "RIKO ISLAND",
-      "TIKI ISLAND"
-    ],
-    "ans": 0,
-    "fact": "Австралийский сериал выходил в вечернем эфире Jetix и снимался на реальном побережье Голд-Кост в Квинсленде.",
-    "fact_en": "The hit Australian teen series aired on Jetix and was filmed on location along Queensland's Gold Coast."
+    id: 99,
+    cat: 'H2O: Просто добавь воды',
+    cat_en: 'H2O: Just Add Water',
+    q: 'КАК НАЗЫВАЕТСЯ ОСТРОВ С ЛУННЫМ ПРУДОМ, ГДЕ ДЕВУШКИ СТАЛИ РУСАЛКАМИ?',
+    q_en: 'WHAT IS THE NAME OF THE ISLAND WITH THE MOON POOL WHERE THE GIRLS BECAME MERMAIDS?',
+    opts: ['ОСТРОВ МАКО', 'ОСТРОВ КАКО', 'ОСТРОВ РИКО', 'ОСТРОВ ТИКИ'],
+    opts_en: ['MAKO ISLAND', 'KAKO ISLAND', 'RIKO ISLAND', 'TIKI ISLAND'],
+    ans: 0,
+    fact: 'Австралийский сериал стал хитом вечернего эфира Jetix, а снимали его на реальном побережье Голд-Кост.',
+    fact_en: 'The hit Australian series aired in Jetix’s evening block and was filmed along Queensland’s Gold Coast.',
   },
   {
-    "id": 100,
-    "cat": "Телеканал Jetix",
-    "cat_en": "Jetix Channel",
-    "q": "КАКОЙ ТЕЛЕКАНАЛ ВЕЩАЛ НА ЧАСТОТЕ JETIX ДО ЕГО РЕБРЕНДИНГА В ЯНВАРЕ 2005 ГОДА?",
-    "q_en": "WHICH TELEVISION CHANNEL PRECEDED JETIX BEFORE ITS REBRANDING IN 2004-2005?",
-    "opts": [
-      "FOX KIDS",
-      "CARTOON NETWORK",
-      "NICKELODEON",
-      "DISNEY CHANNEL"
-    ],
-    "opts_en": [
-      "FOX KIDS",
-      "CARTOON NETWORK",
-      "NICKELODEON",
-      "DISNEY CHANNEL"
-    ],
-    "ans": 0,
-    "fact": "После покупки медиагруппы Fox Family компанией Disney канал Fox Kids переименовали в Jetix, а 10 августа 2010 года его сменил Канал Disney.",
-    "fact_en": "Following Disney's acquisition of Fox Family Worldwide, Fox Kids was rebranded into Jetix."
-  }
+    id: 100,
+    cat: 'Телеканал Jetix',
+    cat_en: 'Jetix Channel',
+    q: 'КАКОЙ КАНАЛ ВЕЩАЛ НА МЕСТЕ JETIX ДО РЕБРЕНДИНГА В 2005 ГОДУ?',
+    q_en: 'WHICH CHANNEL AIRED BEFORE JETIX REBRANDED IN 2004-2005?',
+    opts: ['FOX KIDS', 'CARTOON NETWORK', 'NICKELODEON', 'DISNEY CHANNEL'],
+    opts_en: ['FOX KIDS', 'CARTOON NETWORK', 'NICKELODEON', 'DISNEY CHANNEL'],
+    ans: 0,
+    fact: 'В январе 2005 года российский Fox Kids стал телеканалом Jetix, а 10 августа 2010 года его сменил Канал Disney.',
+    fact_en: 'After Disney acquired Fox Family Worldwide, Fox Kids rebranded into Jetix before eventually becoming Disney Channel.',
+  },
 ];
 
 export const QUESTIONS_DB: QuizQuestion[] = [...BASE_QUESTIONS, ...EXTRA_QUESTIONS];
